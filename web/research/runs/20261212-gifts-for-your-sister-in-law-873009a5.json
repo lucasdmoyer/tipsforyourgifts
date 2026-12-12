@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0.0",
+  "runId": "20261212-gifts-for-your-sister-in-law-873009a5",
+  "ideaId": "gifts-for-your-sister-in-law",
+  "contentType": "editorial",
+  "status": "validated",
+  "topic": "Thoughtful Gifts for Your Sister-in-Law at Any Level of Closeness",
+  "audience": "Someone shopping for a sister-in-law, from a new family connection to a close friend",
+  "occasion": "Birthday, holidays, or a thank-you",
+  "budgetBands": [
+    "No-purchase thanks",
+    "Modest gift",
+    "Prepaid outing"
+  ],
+  "riskClass": "low",
+  "draftAuthor": "codex-family-guide-writer",
+  "startedAt": "2026-12-12T17:00:00Z",
+  "researchPasses": [
+    {
+      "pass": 1,
+      "materialNoveltyRate": 1,
+      "newCandidates": 0,
+      "newDecisionFactors": 3
+    },
+    {
+      "pass": 2,
+      "materialNoveltyRate": 0.4,
+      "newCandidates": 0,
+      "newDecisionFactors": 2
+    },
+    {
+      "pass": 3,
+      "materialNoveltyRate": 0.17,
+      "newCandidates": 0,
+      "newDecisionFactors": 1
+    },
+    {
+      "pass": 4,
+      "materialNoveltyRate": 0,
+      "newCandidates": 0,
+      "newDecisionFactors": 0
+    },
+    {
+      "pass": 5,
+      "materialNoveltyRate": 0,
+      "newCandidates": 0,
+      "newDecisionFactors": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-host-gift",
+      "url": "https://emilypost.com/advice/should-i-bring-a-hostess-gift",
+      "publisher": "Emily Post Institute",
+      "title": "Should I Bring a Hostess Gift?",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "etiquette-guidance",
+      "trustTier": "B",
+      "independenceGroup": "emily-post"
+    },
+    {
+      "id": "src-feasible",
+      "url": "https://academic.oup.com/jcr/article-abstract/41/1/169/1810280",
+      "publisher": "Journal of Consumer Research",
+      "title": "Why Feasibility Matters More to Gift Receivers than to Givers",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "research",
+      "trustTier": "A",
+      "independenceGroup": "baskin-et-al"
+    },
+    {
+      "id": "src-experience",
+      "url": "https://www.anderson.ucla.edu/sites/default/files/documents/areas/fac/marketing/mogilner/Chan%20Mogilner%20JCR%202016%20Experiential%20Gifts.pdf",
+      "publisher": "UCLA Anderson",
+      "title": "Experiential Gifts Foster Stronger Social Relationships than Material Gifts",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "research",
+      "trustTier": "A",
+      "independenceGroup": "chan-mogilner"
+    },
+    {
+      "id": "src-card",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2019/12/tips-holiday-gift-card-shopping",
+      "publisher": "Federal Trade Commission",
+      "title": "Tips for Holiday Gift Card Shopping",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "regulator",
+      "trustTier": "A",
+      "independenceGroup": "ftc"
+    },
+    {
+      "id": "src-print",
+      "url": "https://guides.loc.gov/family-history-for-kids/preservation",
+      "publisher": "Library of Congress",
+      "title": "Preserving Family Documents, Artifacts and More",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "public-institution",
+      "trustTier": "A",
+      "independenceGroup": "loc"
+    },
+    {
+      "id": "src-originals",
+      "url": "https://www.archives.gov/preservation/family-archives/digitizing",
+      "publisher": "National Archives",
+      "title": "Digitizing Family Papers and Photographs",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "public-institution",
+      "trustTier": "A",
+      "independenceGroup": "nara"
+    },
+    {
+      "id": "src-activation",
+      "url": "https://www.dallasarboretum.org/support/gift-membership/",
+      "publisher": "Dallas Arboretum",
+      "title": "Gift Memberships",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "venue-policy",
+      "trustTier": "A",
+      "independenceGroup": "dallas-arboretum"
+    },
+    {
+      "id": "src-purchase",
+      "url": "https://www.fernbankmuseum.org/membership/member-faqs/",
+      "publisher": "Fernbank Museum of Natural History",
+      "title": "Member FAQs",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "venue-policy",
+      "trustTier": "A",
+      "independenceGroup": "fernbank"
+    },
+    {
+      "id": "src-usav-coach-academy",
+      "url": "https://usavolleyball.org/resources-for-coaches/coach-academy/",
+      "publisher": "USA Volleyball",
+      "title": "Coach Academy curriculum",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "sport-governing-body",
+      "trustTier": "A",
+      "independenceGroup": "usa-volleyball"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-host-gift",
+      "kind": "recipient_friction",
+      "text": "Emily Post recommends giving hosts a small token of appreciation that is easy to receive while they greet guests.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "src-host-gift"
+      ]
+    },
+    {
+      "id": "claim-feasibility",
+      "kind": "recipient_friction",
+      "text": "Gift recipients and givers can weigh ease of use differently when choosing a gift.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "src-feasible"
+      ]
+    },
+    {
+      "id": "claim-experiences",
+      "kind": "product_benefit",
+      "text": "In the cited gift exchanges, experiential gifts improved recipients’ reported relationship strength on average.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "src-experience"
+      ]
+    },
+    {
+      "id": "claim-redemption",
+      "kind": "compatibility",
+      "text": "Gift card shoppers should check restrictions and retain the receipt.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "src-card"
+      ]
+    },
+    {
+      "id": "claim-photo-copies",
+      "kind": "product_benefit",
+      "text": "Family photographs can be shared as copies while the originals remain with their owner.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "src-print",
+        "src-originals"
+      ]
+    },
+    {
+      "id": "claim-member-terms",
+      "kind": "compatibility",
+      "text": "Gift membership start dates vary by venue and may depend on purchase or recipient activation.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "src-activation",
+        "src-purchase"
+      ]
+    },
+    {
+      "id": "claim-volleyball-practice-planning",
+      "kind": "recipient_friction",
+      "text": "USA Volleyball includes practice planning and rotations in its coaching curriculum. A reusable diagram is an editorial suggestion for a coach who already sketches drills.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "src-usav-coach-academy"
+      ]
+    }
+  ],
+  "candidates": [],
+  "finalists": [],
+  "affiliateLinks": [],
+  "article": {
+    "slug": "gifts-for-your-sister-in-law",
+    "editorialScore": 78,
+    "evidenceConfidence": 75,
+    "evidenceMode": "desk_research",
+    "status": "publication_ready"
+  },
+  "qa": {
+    "passed": true,
+    "reviewerRole": "independent-editor",
+    "reviewerId": "codex-independent-editor",
+    "receiptPath": "research/reviews/20261212-gifts-for-your-sister-in-law-873009a5.qa.v1.json",
+    "blockers": [],
+    "warnings": []
+  },
+  "completedAt": "2026-12-12T22:26:59.918Z"
+}

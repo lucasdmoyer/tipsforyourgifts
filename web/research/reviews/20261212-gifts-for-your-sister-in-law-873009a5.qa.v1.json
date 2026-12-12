@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "receiptId": "20261212-gifts-for-your-sister-in-law-873009a5-qa",
+  "runId": "20261212-gifts-for-your-sister-in-law-873009a5",
+  "articleSlug": "gifts-for-your-sister-in-law",
+  "reviewedAt": "2026-12-12T22:26:59.918Z",
+  "reviewerRole": "independent-editor",
+  "reviewerId": "codex-independent-editor",
+  "workflowRunId": "local-independent-review",
+  "verdict": "passed",
+  "evidenceSha256": "cd921d883a07a8ecc1ff2ee6ddbdb9407ef13728ae6e77551c21eab2f223111a",
+  "articleSha256": "0bb15ae5fb9b6ad82b3112cb9e0cbd08ff1aa542affdd21c5e9685049cf47904",
+  "socialSha256": null,
+  "blockers": [],
+  "warnings": []
+}

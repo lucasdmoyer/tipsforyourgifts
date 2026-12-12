@@ -1,0 +1,521 @@
+{
+  "schemaVersion": "1.0.0",
+  "runId": "20261212-phone-birdwatching-gifts-c2bb1950",
+  "ideaId": "founder-request-phone-birdwatching-gifts",
+  "contentType": "comparison",
+  "status": "validated",
+  "topic": "Compare phone-mounted and wireless ways to watch birds live without using an eyepiece.",
+  "audience": "Someone shopping for a birdwatcher who prefers a screen to an eyepiece",
+  "occasion": "Holiday, birthday, or retirement",
+  "budgetBands": [
+    "modest accessory",
+    "starter kit",
+    "premium wireless scope"
+  ],
+  "riskClass": "low",
+  "draftAuthor": "codex-editorial-writer",
+  "startedAt": "2026-12-12T17:00:00.000Z",
+  "researchPasses": [
+    {
+      "materialNoveltyRate": 1,
+      "newCandidates": 4,
+      "newDecisionFactors": 5,
+      "pass": 1
+    },
+    {
+      "materialNoveltyRate": 0.3,
+      "newCandidates": 0,
+      "newDecisionFactors": 3,
+      "pass": 2
+    },
+    {
+      "materialNoveltyRate": 0.2,
+      "newCandidates": 0,
+      "newDecisionFactors": 2,
+      "pass": 3
+    },
+    {
+      "materialNoveltyRate": 0,
+      "newCandidates": 0,
+      "newDecisionFactors": 0,
+      "pass": 4
+    },
+    {
+      "materialNoveltyRate": 0,
+      "newCandidates": 0,
+      "newDecisionFactors": 0,
+      "pass": 5
+    }
+  ],
+  "sources": [
+    {
+      "id": "landscout",
+      "url": "https://www.celestron.com/products/landscout-12-36x60mm-angled-zoom-spotting-scope-with-table-top-tripod-and-smartphone-adapter",
+      "publisher": "Celestron",
+      "title": "LandScout 12–36×60 kit",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "manufacturer",
+      "trustTier": "A",
+      "independenceGroup": "celestron"
+    },
+    {
+      "id": "landscout-manual",
+      "url": "https://celestron-site-support-files.s3.us-east-1.amazonaws.com/support_files/LandScout_Series%20Spotting%20Scopes_Manual_5lang_F.pdf",
+      "publisher": "Celestron",
+      "title": "LandScout Series Spotting Scopes Manual",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "manual",
+      "trustTier": "A",
+      "independenceGroup": "celestron"
+    },
+    {
+      "id": "bh-photo",
+      "url": "https://www.bhphotovideo.com/c/product/1493237-REG/celestron_52422_landscout_12_36x60_spotting_scope.html/reviews",
+      "publisher": "B&H",
+      "title": "LandScout 52422 kit listing",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "retailer",
+      "trustTier": "B",
+      "independenceGroup": "bh-photo"
+    },
+    {
+      "id": "homedepot",
+      "url": "https://www.homedepot.com/p/310782926",
+      "publisher": "The Home Depot",
+      "title": "LandScout kit 52422",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "retailer",
+      "trustTier": "B",
+      "independenceGroup": "home-depot"
+    },
+    {
+      "id": "nexyz",
+      "url": "https://www.celestron.com/products/nexyz-3-axis-universal-smartphone-adapter",
+      "publisher": "Celestron",
+      "title": "NexYZ 3-Axis Universal Smartphone Adapter",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "manufacturer",
+      "trustTier": "A",
+      "independenceGroup": "celestron"
+    },
+    {
+      "id": "dcw-review",
+      "url": "https://www.digitalcameraworld.com/reviews/celestron-nexyz-3-axis-universal-smartphone-adapter-review",
+      "publisher": "Digital Camera World",
+      "title": "NexYZ independent review",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "independent-review",
+      "trustTier": "B",
+      "independenceGroup": "future"
+    },
+    {
+      "id": "audubon",
+      "url": "https://www.audubon.org/magazine/digiscoping-gear",
+      "publisher": "Audubon",
+      "title": "Digiscoping Gear",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "nonprofit-education",
+      "trustTier": "B",
+      "independenceGroup": "audubon"
+    },
+    {
+      "id": "dwarf-manual",
+      "url": "https://help.dwarflab.com/docs/DWARF-3-Smart-Telescope-User-Manual-Part1-App-Interface-Introduction",
+      "publisher": "DWARFLAB",
+      "title": "DWARF 3 User Manual",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "manual",
+      "trustTier": "A",
+      "independenceGroup": "dwarflab"
+    },
+    {
+      "id": "dwarf-faq",
+      "url": "https://help.dwarflab.com/docs/Trouble-Shooting-Guide-For-DWARF-3-Users",
+      "publisher": "DWARFLAB",
+      "title": "FAQ & Troubleshooting Guide for DWARF Users",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "support",
+      "trustTier": "A",
+      "independenceGroup": "dwarflab"
+    },
+    {
+      "id": "space",
+      "url": "https://www.space.com/stargazing/skywatching-kit/dwarflab-dwarf-3-smart-telescope-review",
+      "publisher": "Space.com",
+      "title": "DWARF 3 smart telescope review",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "independent-review",
+      "trustTier": "B",
+      "independenceGroup": "future"
+    },
+    {
+      "id": "astronomy",
+      "url": "https://www.astronomy.com/observing/review-dwarflabs-dwarf-3-smart-telescope/",
+      "publisher": "Astronomy",
+      "title": "Review of the DWARF 3",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "independent-review",
+      "trustTier": "B",
+      "independenceGroup": "astronomy"
+    },
+    {
+      "id": "birdbuddy-live",
+      "url": "https://support.mybirdbuddy.com/hc/en-us/articles/24282718966033-Birdbuddy-Live",
+      "publisher": "Birdbuddy",
+      "title": "Birdbuddy Live",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "support",
+      "trustTier": "A",
+      "independenceGroup": "birdbuddy"
+    },
+    {
+      "id": "birdbuddy-membership",
+      "url": "https://support.mybirdbuddy.com/hc/en-us/articles/31848755922705-The-Birdbuddy-Membership",
+      "publisher": "Birdbuddy",
+      "title": "The Birdbuddy Membership",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "support",
+      "trustTier": "A",
+      "independenceGroup": "birdbuddy"
+    },
+    {
+      "id": "wired",
+      "url": "https://www.wired.com/review/bird-buddy/",
+      "publisher": "WIRED",
+      "title": "Bird Buddy review",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "independent-review",
+      "trustTier": "B",
+      "independenceGroup": "conde-nast"
+    },
+    {
+      "id": "birdbuddy-wifi",
+      "url": "https://support.mybirdbuddy.com/hc/en-us/articles/4404418339985-Connectivity-and-Wi-Fi-requirements",
+      "publisher": "Birdbuddy",
+      "title": "Connectivity and Wi-Fi requirements",
+      "accessedAt": "2026-12-12",
+      "sourceClass": "support",
+      "trustTier": "A",
+      "independenceGroup": "birdbuddy"
+    }
+  ],
+  "claims": [
+    {
+      "id": "landscout-kit",
+      "kind": "product_benefit",
+      "text": "Model 52422 contains a 12–36×60 scope, tabletop tripod, and physical phone adapter.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "landscout",
+        "landscout-manual",
+        "bh-photo",
+        "homedepot"
+      ]
+    },
+    {
+      "id": "landscout-focus",
+      "kind": "product_drawback",
+      "text": "The field of view narrows as magnification increases and specified close focus is 33 feet.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "landscout",
+        "landscout-manual"
+      ]
+    },
+    {
+      "id": "optical-preview",
+      "kind": "product_benefit",
+      "text": "Mounting the phone camera over an eyepiece provides a magnified view on the phone camera display.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "audubon",
+        "landscout-manual",
+        "dcw-review"
+      ]
+    },
+    {
+      "id": "adapter-fit",
+      "kind": "compatibility",
+      "text": "NexYZ aligns along three axes and requires checking both the phone and optic dimensions.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "nexyz",
+        "dcw-review"
+      ]
+    },
+    {
+      "id": "adapter-effort",
+      "kind": "product_drawback",
+      "text": "An independent reviewer found the NexYZ sturdy and precise but described alignment as tricky.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "dcw-review"
+      ]
+    },
+    {
+      "id": "dwarf-view",
+      "kind": "product_benefit",
+      "text": "Daytime mode provides wide and telephoto views, and the app lets the user select a subject for tracking.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "dwarf-manual",
+        "space"
+      ]
+    },
+    {
+      "id": "dwarf-connect",
+      "kind": "compatibility",
+      "text": "DWARF supports direct device Wi-Fi. Activation requires an internet connection.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "dwarf-manual",
+        "dwarf-faq"
+      ]
+    },
+    {
+      "id": "dwarf-effort",
+      "kind": "product_drawback",
+      "text": "Daytime observation requires aiming and app setup. Independent reviews mostly inform general setup and usability, rather than bird tracking reliability.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "dwarf-manual",
+        "space",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "feeder-view",
+      "kind": "product_benefit",
+      "text": "Birdbuddy provides an app view from the feeder perch; personal live-stream access can depend on account history.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "birdbuddy-live",
+        "birdbuddy-membership",
+        "wired"
+      ]
+    },
+    {
+      "id": "feeder-effort",
+      "kind": "product_drawback",
+      "text": "The feeder needs mounting, refilling, and routine cleaning at the viewing site.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "wired"
+      ]
+    },
+    {
+      "id": "recipient-screen",
+      "kind": "recipient_friction",
+      "text": "A mounted or wireless screen offers another way to use magnification when a recipient prefers to avoid binocular eyepieces.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "audubon",
+        "landscout-manual",
+        "dwarf-manual"
+      ]
+    },
+    {
+      "id": "feeder-connectivity",
+      "kind": "compatibility",
+      "text": "Check the exact camera model’s Wi-Fi requirements and verify coverage at the feeder mounting spot.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "birdbuddy-wifi"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "celestron-landscout-52422",
+      "name": "Celestron LandScout 12–36×60 kit, 52422",
+      "editorialScore": 85,
+      "evidenceConfidence": 81,
+      "drawbacks": [
+        "Tabletop support and manual aiming are required; minimum focus is about 33 feet."
+      ],
+      "primarySourceIds": [
+        "landscout",
+        "landscout-manual"
+      ],
+      "independentSourceIds": [
+        "bh-photo",
+        "homedepot",
+        "audubon"
+      ],
+      "claimIds": [
+        "landscout-kit",
+        "landscout-focus",
+        "optical-preview"
+      ],
+      "evidenceMode": "desk_research"
+    },
+    {
+      "id": "celestron-nexyz-81055",
+      "name": "Celestron NexYZ 3-Axis Smartphone Adapter",
+      "editorialScore": 83,
+      "evidenceConfidence": 80,
+      "drawbacks": [
+        "Check phone and eyepiece fit; alignment takes practice."
+      ],
+      "primarySourceIds": [
+        "nexyz"
+      ],
+      "independentSourceIds": [
+        "audubon",
+        "dcw-review"
+      ],
+      "claimIds": [
+        "adapter-fit",
+        "adapter-effort",
+        "optical-preview"
+      ],
+      "evidenceMode": "desk_research"
+    },
+    {
+      "id": "dwarflab-dwarf-3",
+      "name": "DWARFLAB DWARF 3",
+      "editorialScore": 76,
+      "evidenceConfidence": 76,
+      "drawbacks": [
+        "Requires initial internet activation and a more involved app setup."
+      ],
+      "primarySourceIds": [
+        "dwarf-manual",
+        "dwarf-faq"
+      ],
+      "independentSourceIds": [
+        "space",
+        "astronomy"
+      ],
+      "claimIds": [
+        "dwarf-view",
+        "dwarf-connect",
+        "dwarf-effort"
+      ],
+      "evidenceMode": "desk_research"
+    },
+    {
+      "id": "birdbuddy-camera-feeder",
+      "name": "Birdbuddy camera feeder",
+      "editorialScore": 72,
+      "evidenceConfidence": 74,
+      "drawbacks": [
+        "Only covers the feeder perch; verify account eligibility for live viewing."
+      ],
+      "primarySourceIds": [
+        "birdbuddy-live",
+        "birdbuddy-membership",
+        "birdbuddy-wifi"
+      ],
+      "independentSourceIds": [
+        "wired"
+      ],
+      "claimIds": [
+        "feeder-view",
+        "feeder-effort",
+        "feeder-connectivity"
+      ],
+      "evidenceMode": "desk_research"
+    }
+  ],
+  "finalists": [
+    {
+      "id": "celestron-landscout-52422",
+      "name": "Celestron LandScout 12–36×60 kit, 52422",
+      "editorialScore": 85,
+      "evidenceConfidence": 81,
+      "drawbacks": [
+        "Tabletop support and manual aiming are required; minimum focus is about 33 feet."
+      ],
+      "primarySourceIds": [
+        "landscout",
+        "landscout-manual"
+      ],
+      "independentSourceIds": [
+        "bh-photo",
+        "homedepot",
+        "audubon"
+      ],
+      "claimIds": [
+        "landscout-kit",
+        "landscout-focus",
+        "optical-preview"
+      ],
+      "evidenceMode": "desk_research"
+    },
+    {
+      "id": "celestron-nexyz-81055",
+      "name": "Celestron NexYZ 3-Axis Smartphone Adapter",
+      "editorialScore": 83,
+      "evidenceConfidence": 80,
+      "drawbacks": [
+        "Check phone and eyepiece fit; alignment takes practice."
+      ],
+      "primarySourceIds": [
+        "nexyz"
+      ],
+      "independentSourceIds": [
+        "audubon",
+        "dcw-review"
+      ],
+      "claimIds": [
+        "adapter-fit",
+        "adapter-effort",
+        "optical-preview"
+      ],
+      "evidenceMode": "desk_research"
+    },
+    {
+      "id": "dwarflab-dwarf-3",
+      "name": "DWARFLAB DWARF 3",
+      "editorialScore": 76,
+      "evidenceConfidence": 76,
+      "drawbacks": [
+        "Requires initial internet activation and a more involved app setup."
+      ],
+      "primarySourceIds": [
+        "dwarf-manual",
+        "dwarf-faq"
+      ],
+      "independentSourceIds": [
+        "space",
+        "astronomy"
+      ],
+      "claimIds": [
+        "dwarf-view",
+        "dwarf-connect",
+        "dwarf-effort"
+      ],
+      "evidenceMode": "desk_research"
+    }
+  ],
+  "affiliateLinks": [],
+  "article": {
+    "slug": "phone-birdwatching-gifts",
+    "editorialScore": 82,
+    "evidenceConfidence": 76,
+    "evidenceMode": "desk_research",
+    "status": "publication_ready"
+  },
+  "qa": {
+    "passed": true,
+    "reviewerRole": "independent-editor",
+    "reviewerId": "codex-independent-editor",
+    "receiptPath": "research/reviews/20261212-phone-birdwatching-gifts-c2bb1950.qa.v1.json",
+    "blockers": [],
+    "warnings": []
+  },
+  "completedAt": "2026-12-12T22:27:00.016Z"
+}
