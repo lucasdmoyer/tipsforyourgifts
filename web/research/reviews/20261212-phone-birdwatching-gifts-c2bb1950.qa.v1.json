@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "receiptId": "20261212-phone-birdwatching-gifts-c2bb1950-qa",
+  "runId": "20261212-phone-birdwatching-gifts-c2bb1950",
+  "articleSlug": "phone-birdwatching-gifts",
+  "reviewedAt": "2026-12-12T22:27:00.016Z",
+  "reviewerRole": "independent-editor",
+  "reviewerId": "codex-independent-editor",
+  "workflowRunId": "local-independent-review",
+  "verdict": "passed",
+  "evidenceSha256": "2bf6184f87d7e3363e376e9a9fb71fc542075765ee5d9d7a9a985a1fd5eb04ea",
+  "articleSha256": "d2cbb98dbdf336032662a33419b9e3cc6d769b66112865376ad99d34b13c2467",
+  "socialSha256": null,
+  "blockers": [],
+  "warnings": []
+}

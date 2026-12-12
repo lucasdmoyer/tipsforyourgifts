@@ -1,20 +1,20 @@
 {
   "schemaVersion": "1.0.0",
   "receiptId": "gift-thread-v1-independent-visual-qa",
-  "reviewedAt": "2026-09-07T04:43:38Z",
+  "reviewedAt": "2026-12-12T22:28:38.354Z",
   "reviewerRole": "independent-visual-editor",
-  "reviewerId": "codex-popper-independent-visual-editor-20260906",
-  "workflowRunId": "local-recipient-specialty-visual-review-20260906",
+  "reviewerId": "codex-independent-visual-editor-20261212",
+  "workflowRunId": "local-three-guides-visual-review-20261212",
   "verdict": "passed",
   "registryPath": "visuals/article-visuals.json",
-  "registrySha256": "18eab9efa2f8590a9569d9734c90cc36e95a01d7d0780c7cf7ff2f6213336b3a",
+  "registrySha256": "cc3995833ca6598fdf68fbe0a54c7acc3c4d5198b78203ff54bfe9c6b6eaa543",
   "promptBookPath": "visuals/PROMPTS.md",
-  "promptBookSha256": "9c2d4f043b3f6250b2044913abf72f6c84d0e537fc907972cca12ec68035a3f6",
+  "promptBookSha256": "2566b28706681f638cb53fcdb24cc993f8defaefccfe28a97a56ef9457ad46fd",
   "scope": {
-    "sourceAssetsReviewed": 22,
-    "publicAssetsReviewed": 19,
+    "sourceAssetsReviewed": 25,
+    "publicAssetsReviewed": 22,
     "draftOnlyAssetsReviewed": 3,
-    "articleMappingsReviewed": 13,
+    "articleMappingsReviewed": 16,
     "productMappingsReviewed": 75,
     "pairMappingsReviewed": 29
   },
@@ -29,7 +29,7 @@
   },
   "blockers": [],
   "warnings": [
-    "This receipt certifies visual QA only and does not certify the three draft articles' editorial evidence, affiliate links, deployment, or production state.",
-    "PROMPTS.md is hash-bound as one versioned prompt book; individual prompt sections are not independently hashed."
+    "This receipt certifies the illustration package and responsive evidence. The article evidence has its own independent review receipts.",
+    "The new covers are original generic illustrations and are not intended to depict exact products."
   ]
 }

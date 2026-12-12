@@ -15,7 +15,7 @@
   },
   "responsivePreviewPassed": true,
   "responsiveEvidence": {
-    "testedAt": "2026-08-24T03:42:12Z",
+    "testedAt": "2026-12-12T22:28:08.157842+00:00",
     "viewports": [
       "1440x1000",
       "390x844"
@@ -24,7 +24,10 @@
       "/blog",
       "/blog/read-it-then-play-it-gift-pairs",
       "/blog/one-photo-one-story-gift-pairs",
-      "/blog/gifts-for-a-golf-friend"
+      "/blog/gifts-for-a-golf-friend",
+      "/blog/phone-birdwatching-gifts",
+      "/blog/gifts-for-your-sister-in-law",
+      "/blog/gifts-for-your-sister-in-laws-parents"
     ],
     "result": "passed",
     "brokenPublicAssets": 0,
@@ -229,19 +232,76 @@
       "sourceSha256": "4f534a7b7a6e265773ab6d101863fde0c928cd2d4a64d518aafdb0e016113ca1",
       "fileSha256": "26947853ca35c33f141e319082949843b384ebe80a451c4934928cd50eac4272",
       "promptSummary": "Exactly two hands keep fingers on the record edge and the brush on grooves outside a center label protector while a second record dries."
+    },
+    {
+      "id": "phone-birdwatching-gifts",
+      "src": "/blog-images/phone-birdwatching-gifts/hero.webp",
+      "alt": "A birdwatcher uses a mounted smartphone and spotting scope beside a pond with a heron.",
+      "caption": "A phone screen can bring the view from a favorite birdwatching spot into reach.",
+      "sourceSha256": "88992560cb8246336c322fb564686925feed4c0e758c5406b6c28314fadf98c7",
+      "fileSha256": "80a076d1210c6f3e07c5c950b2250c0d91e92e1a4a804c8941ba77c1a8c0301f",
+      "promptSummary": "An adult woman on a park bench watches a distant heron across a pond on the rear screen of a smartphone clipped to the eyepiece of a small angled spotting scope on a stable picnic table. Show clear plausible physical alignment and no readable device text."
+    },
+    {
+      "id": "gifts-for-your-sister-in-law",
+      "src": "/blog-images/gifts-for-your-sister-in-law/hero.webp",
+      "alt": "A volleyball coach stands by a gym bench with a court clipboard, a notebook, and a small gift.",
+      "caption": "A courtside gift fits when it matches a habit she already has.",
+      "sourceSha256": "8e228753a7fcef7033aef0daf2e110ddf501f6632970a48414c53a5bfdefe02d",
+      "fileSha256": "5aa508b3c7971285c45e558a07d1d24e27349bd68caf7d91214f74dbbd5a3db2",
+      "promptSummary": "After volleyball practice, an adult woman coach stands by a gym bench with a generic dry-erase volleyball court clipboard with believable net and court lines, a simple closed notebook, and one small wrapped gift. Empty understated court in background. No readable text."
+    },
+    {
+      "id": "gifts-for-your-sister-in-laws-parents",
+      "src": "/blog-images/gifts-for-your-sister-in-laws-parents/hero.webp",
+      "alt": "A guest brings a small gift bag and a card as two hosts welcome them at the front door.",
+      "caption": "A small gift and a warm thank-you suit a first dinner together.",
+      "sourceSha256": "2ff9e899508193b5a72c8505a0d4fe0a492523621d7a8e50eae85446cf31acd5",
+      "fileSha256": "f70b593a3f6796c14b6ca965560a84459dcf16eaaaca50556316f1ab63733ff4",
+      "promptSummary": "First dinner visit at a family home. A warmly amused adult guest outside the front doorway holds one small kraft gift bag and a handwritten card with no readable text as two adults welcome them into the warmly lit home. Show the exchange at the threshold, natural friendly expressions."
     }
   ],
   "articles": [
-    { "slug": "gifts-for-a-golf-friend", "heroId": "golf-friction-kit" },
-    { "slug": "how-we-research-gifts", "heroId": "research-evidence-desk" },
-    { "slug": "knitting-crochet-project-bag-row-counter-gift-pairs", "heroId": "fiber-art-pause-resume" },
-    { "slug": "language-learning-gifts-read-a-scene-say-it-aloud", "heroId": "language-read-retell" },
-    { "slug": "miniature-painting-wet-palette-recipe-pairs", "heroId": "miniature-paint-palette-recipe" },
-    { "slug": "muddy-paw-washer-drying-towel-gift-pairs", "heroId": "muddy-paw-rinse-dry" },
-    { "slug": "neighborhood-tree-walk-field-guide-loupe-gift-pairs", "heroId": "tree-walk-guide-loupe" },
-    { "slug": "night-sky-planisphere-red-light-gift-pairs", "heroId": "night-sky-chart-red-light" },
-    { "slug": "one-photo-one-story-gift-pairs", "heroId": "family-one-photo-one-story" },
-    { "slug": "puzzle-board-sorting-tray-gift-pairs", "heroId": "puzzle-pause-sort-resume" },
+    {
+      "slug": "gifts-for-a-golf-friend",
+      "heroId": "golf-friction-kit"
+    },
+    {
+      "slug": "how-we-research-gifts",
+      "heroId": "research-evidence-desk"
+    },
+    {
+      "slug": "knitting-crochet-project-bag-row-counter-gift-pairs",
+      "heroId": "fiber-art-pause-resume"
+    },
+    {
+      "slug": "language-learning-gifts-read-a-scene-say-it-aloud",
+      "heroId": "language-read-retell"
+    },
+    {
+      "slug": "miniature-painting-wet-palette-recipe-pairs",
+      "heroId": "miniature-paint-palette-recipe"
+    },
+    {
+      "slug": "muddy-paw-washer-drying-towel-gift-pairs",
+      "heroId": "muddy-paw-rinse-dry"
+    },
+    {
+      "slug": "neighborhood-tree-walk-field-guide-loupe-gift-pairs",
+      "heroId": "tree-walk-guide-loupe"
+    },
+    {
+      "slug": "night-sky-planisphere-red-light-gift-pairs",
+      "heroId": "night-sky-chart-red-light"
+    },
+    {
+      "slug": "one-photo-one-story-gift-pairs",
+      "heroId": "family-one-photo-one-story"
+    },
+    {
+      "slug": "puzzle-board-sorting-tray-gift-pairs",
+      "heroId": "puzzle-pause-sort-resume"
+    },
     {
       "slug": "read-it-then-play-it-gift-pairs",
       "heroId": "read-it-big-history",
@@ -258,7 +318,25 @@
         "temperature-to-measurement": "read-it-temperature-loop"
       }
     },
-    { "slug": "useful-gifts-for-hard-to-shop-for-adults", "heroId": "useful-friction-five" },
-    { "slug": "vinyl-record-cleaner-inner-sleeve-gift-pairs", "heroId": "vinyl-clean-dry-resleeve" }
+    {
+      "slug": "useful-gifts-for-hard-to-shop-for-adults",
+      "heroId": "useful-friction-five"
+    },
+    {
+      "slug": "vinyl-record-cleaner-inner-sleeve-gift-pairs",
+      "heroId": "vinyl-clean-dry-resleeve"
+    },
+    {
+      "slug": "phone-birdwatching-gifts",
+      "heroId": "phone-birdwatching-gifts"
+    },
+    {
+      "slug": "gifts-for-your-sister-in-law",
+      "heroId": "gifts-for-your-sister-in-law"
+    },
+    {
+      "slug": "gifts-for-your-sister-in-laws-parents",
+      "heroId": "gifts-for-your-sister-in-laws-parents"
+    }
   ]
 }
