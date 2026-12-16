@@ -231,6 +231,42 @@
       "promptSummary": "Exactly two hands keep fingers on the record edge and the brush on grooves outside a center label protector while a second record dries."
     },
     {
+      "id": "cruise-whale-watch",
+      "src": "/blog-images/alaska-cruise-binoculars/hero.webp",
+      "alt": "A traveler watches a whale through binoculars from a ship’s railing, with snowy mountains behind the fluke.",
+      "caption": "For a quick sighting, keep the binoculars handy and leave the phone in your pocket.",
+      "sourceSha256": "3d09bbb0b8bf5737c779eddc295c0c0eee0520e945840d3d7b8499d2899d2a08",
+      "fileSha256": "7ed7bd86243df8f46275b76f3f909be200a64a4bc94c6629c447e697ca260c37",
+      "promptSummary": "A traveler watches a whale through binoculars from a ship’s railing, with snowy mountains behind the fluke."
+    },
+    {
+      "id": "pond-heron-screen",
+      "src": "/blog-images/phone-birdwatching-gifts/hero.webp",
+      "alt": "A woman watches a heron on a phone mounted to a spotting scope on her patio table.",
+      "caption": "A steady table can turn a familiar view of the pond into a place to watch birds together.",
+      "sourceSha256": "afe45cc4ea558c1fb3420305fe67eac6206260d1690e66a3beb8f1061d63068b",
+      "fileSha256": "fc4ca76787ec773f0325a1b6dede5aa0c88a8123ed720e13c0ec4ef1f32b8a57",
+      "promptSummary": "A woman watches a heron on a phone mounted to a spotting scope on her patio table."
+    },
+    {
+      "id": "coach-on-the-bench",
+      "src": "/blog-images/gifts-for-your-sister-in-law/hero.webp",
+      "alt": "A volleyball coach sketches in a notebook beside a ball on the gym bench.",
+      "caption": "A few minutes watching how she plans practice can tell you whether she’d use a new notebook.",
+      "sourceSha256": "2562e5114fdf0ac3d5ed7e94394ea0ee4ffe8953975b6bd6ac914b21a06bdebb",
+      "fileSha256": "47b3a8f69b68d48fd238875cd059b459b7269ecb49fd1268132b23343fb6444b",
+      "promptSummary": "A volleyball coach sketches in a notebook beside a ball on the gym bench."
+    },
+    {
+      "id": "thank-you-at-the-door",
+      "src": "/blog-images/gifts-for-your-sister-in-laws-parents/hero.webp",
+      "alt": "A guest offers a small envelope tied with a gold ribbon to an older couple at their front door.",
+      "caption": "A small thank-you leaves your hosts free to welcome you in.",
+      "sourceSha256": "ead6ec2854904e380c8e6311b72e8855c07cf4cc95e6706d206f8f0225f0732f",
+      "fileSha256": "b1ef9ccb4b10d297011cac6bd19678c4d444b412d28da7ecdf4020e6c00beb92",
+      "promptSummary": "A guest offers a small envelope tied with a gold ribbon to an older couple at their front door."
+    },
+    {
       "id": "holiday-glow-accessories",
       "src": "/blog-images/light-up-christmas-earrings-or-led-scrunchies/hero.webp",
       "alt": "A pair of red Christmas bulb earrings and a glowing mint scrunchie sit beside a fir sprig and a curled gold ribbon.",
@@ -250,16 +286,46 @@
     }
   ],
   "articles": [
-    { "slug": "gifts-for-a-golf-friend", "heroId": "golf-friction-kit" },
-    { "slug": "how-we-research-gifts", "heroId": "research-evidence-desk" },
-    { "slug": "knitting-crochet-project-bag-row-counter-gift-pairs", "heroId": "fiber-art-pause-resume" },
-    { "slug": "language-learning-gifts-read-a-scene-say-it-aloud", "heroId": "language-read-retell" },
-    { "slug": "miniature-painting-wet-palette-recipe-pairs", "heroId": "miniature-paint-palette-recipe" },
-    { "slug": "muddy-paw-washer-drying-towel-gift-pairs", "heroId": "muddy-paw-rinse-dry" },
-    { "slug": "neighborhood-tree-walk-field-guide-loupe-gift-pairs", "heroId": "tree-walk-guide-loupe" },
-    { "slug": "night-sky-planisphere-red-light-gift-pairs", "heroId": "night-sky-chart-red-light" },
-    { "slug": "one-photo-one-story-gift-pairs", "heroId": "family-one-photo-one-story" },
-    { "slug": "puzzle-board-sorting-tray-gift-pairs", "heroId": "puzzle-pause-sort-resume" },
+    {
+      "slug": "gifts-for-a-golf-friend",
+      "heroId": "golf-friction-kit"
+    },
+    {
+      "slug": "how-we-research-gifts",
+      "heroId": "research-evidence-desk"
+    },
+    {
+      "slug": "knitting-crochet-project-bag-row-counter-gift-pairs",
+      "heroId": "fiber-art-pause-resume"
+    },
+    {
+      "slug": "language-learning-gifts-read-a-scene-say-it-aloud",
+      "heroId": "language-read-retell"
+    },
+    {
+      "slug": "miniature-painting-wet-palette-recipe-pairs",
+      "heroId": "miniature-paint-palette-recipe"
+    },
+    {
+      "slug": "muddy-paw-washer-drying-towel-gift-pairs",
+      "heroId": "muddy-paw-rinse-dry"
+    },
+    {
+      "slug": "neighborhood-tree-walk-field-guide-loupe-gift-pairs",
+      "heroId": "tree-walk-guide-loupe"
+    },
+    {
+      "slug": "night-sky-planisphere-red-light-gift-pairs",
+      "heroId": "night-sky-chart-red-light"
+    },
+    {
+      "slug": "one-photo-one-story-gift-pairs",
+      "heroId": "family-one-photo-one-story"
+    },
+    {
+      "slug": "puzzle-board-sorting-tray-gift-pairs",
+      "heroId": "puzzle-pause-sort-resume"
+    },
     {
       "slug": "read-it-then-play-it-gift-pairs",
       "heroId": "read-it-big-history",
@@ -276,9 +342,37 @@
         "temperature-to-measurement": "read-it-temperature-loop"
       }
     },
-    { "slug": "useful-gifts-for-hard-to-shop-for-adults", "heroId": "useful-friction-five" },
-    { "slug": "vinyl-record-cleaner-inner-sleeve-gift-pairs", "heroId": "vinyl-clean-dry-resleeve" },
-    {"slug":"light-up-christmas-earrings-or-led-scrunchies","heroId":"holiday-glow-accessories"},
-    {"slug":"telescoping-magnetic-flashlight-gift","heroId":"workbench-magnetic-pickup"}
+    {
+      "slug": "useful-gifts-for-hard-to-shop-for-adults",
+      "heroId": "useful-friction-five"
+    },
+    {
+      "slug": "vinyl-record-cleaner-inner-sleeve-gift-pairs",
+      "heroId": "vinyl-clean-dry-resleeve"
+    },
+    {
+      "slug": "alaska-cruise-binoculars",
+      "heroId": "cruise-whale-watch"
+    },
+    {
+      "slug": "phone-birdwatching-gifts",
+      "heroId": "pond-heron-screen"
+    },
+    {
+      "slug": "gifts-for-your-sister-in-law",
+      "heroId": "coach-on-the-bench"
+    },
+    {
+      "slug": "gifts-for-your-sister-in-laws-parents",
+      "heroId": "thank-you-at-the-door"
+    },
+    {
+      "slug": "light-up-christmas-earrings-or-led-scrunchies",
+      "heroId": "holiday-glow-accessories"
+    },
+    {
+      "slug": "telescoping-magnetic-flashlight-gift",
+      "heroId": "workbench-magnetic-pickup"
+    }
   ]
 }

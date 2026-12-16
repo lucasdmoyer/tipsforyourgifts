@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "receiptId": "20261215-alaska-cruise-binoculars-9b1dd9cc-qa",
+  "runId": "20261215-alaska-cruise-binoculars-9b1dd9cc",
+  "articleSlug": "alaska-cruise-binoculars",
+  "reviewedAt": "2026-12-16T02:19:10.082Z",
+  "reviewerRole": "independent-editor",
+  "reviewerId": "independent-editor-cruise-9b1dd9cc-release",
+  "workflowRunId": "local-independent-review",
+  "verdict": "passed",
+  "evidenceSha256": "8a1242f230dbb2d56abfd8b3d3121e71238e9c34a846494988e02f4085304747",
+  "articleSha256": "6e070ed4898b7985a5419a24b366951a1f0c35e98fd2d48185e74cd3789c733b",
+  "socialSha256": null,
+  "blockers": [],
+  "warnings": []
+}

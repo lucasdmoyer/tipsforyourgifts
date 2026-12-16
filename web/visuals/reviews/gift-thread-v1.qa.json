@@ -1,21 +1,21 @@
 {
   "schemaVersion": "1.0.0",
   "receiptId": "gift-thread-v1-independent-visual-qa",
-  "reviewedAt": "2026-12-16T02:22:14.692Z",
+  "reviewedAt": "2026-12-16T03:20:56.945Z",
   "reviewerRole": "independent-visual-editor",
-  "reviewerId": "codex-independent-visual-editor-holiday-lights-20261215",
-  "workflowRunId": "local-holiday-lights-visual-review-20261215",
+  "reviewerId": "codex-independent-visual-editor-lights-integration-20261215",
+  "workflowRunId": "local-integrated-visual-review-holiday-and-family-20261215",
   "verdict": "passed",
   "registryPath": "visuals/article-visuals.json",
-  "registrySha256": "12261a69e0c09235fb557b286e98cc35647fae7bd760494ba5b5db49ec093b55",
+  "registrySha256": "22d778cfa00a070c036300276ff008987cdc09fea8e3b78ae9ece50e8b4e5934",
   "promptBookPath": "visuals/PROMPTS.md",
-  "promptBookSha256": "2a9f8a4ac9bb30216348c543424a064aa7ee4ff5402e36bca6a87a8632af8aed",
+  "promptBookSha256": "9179218557697d55e40f66085282433ba01f960d2c0da309063a132512e654d8",
   "scope": {
-    "sourceAssetsReviewed": 24,
-    "publicAssetsReviewed": 21,
+    "sourceAssetsReviewed": 28,
+    "publicAssetsReviewed": 25,
     "draftOnlyAssetsReviewed": 3,
-    "articleMappingsReviewed": 15,
-    "productMappingsReviewed": 79,
+    "articleMappingsReviewed": 19,
+    "productMappingsReviewed": 83,
     "pairMappingsReviewed": 29
   },
   "checks": {
@@ -29,9 +29,9 @@
   },
   "blockers": [],
   "warnings": [
-    "The review covers the public layout for both holiday guides. Both guides must pass editorial promotion and visual validation together before release.",
-    "The 22 prior illustrations and 13 mappings retain the reviewed source and prompt content. The two new WebPs match their retained PNGs re-encoded at quality 84.",
-    "Responsive review covers composition and the existing 3:2 hero and card layouts. Check the final rendered routes separately before release.",
-    "The illustrations show generic categories. Editorial claims and publication authorization require separate review."
+    "Visual review only. Editorial claims, affiliate approval and release authorization are separate.",
+    "The combined registry preserves all reviewed asset records, prompt sections, files and article mappings from independent-visual-editor-family-cruise-20261215 and codex-independent-visual-editor-holiday-lights-20261215. The prompt book count includes both additions.",
+    "The responsive hero and card layout is unchanged. This integration review compared existing visuals, mapping integrity and template styles. It did not make new browser measurements. Check the six integrated routes on the hosted preview.",
+    "The four family and cruise illustrations use resized crops. All six additions illustrate gift categories, not exact product details."
   ]
 }

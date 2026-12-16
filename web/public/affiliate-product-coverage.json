@@ -4,8 +4,8 @@
   "registryUpdatedAt": "2026-11-07T23:25:53.490Z",
   "definition": "Program assignments are research queues only. They do not assert exact-product availability, account acceptance, tracking validity, or commission eligibility.",
   "counts": {
-    "publicationReadyProductLinksCataloged": 64,
-    "productsAssignedToPartnerResearch": 64,
+    "publicationReadyProductLinksCataloged": 68,
+    "productsAssignedToPartnerResearch": 68,
     "productsWithoutPartnerResearch": 0,
     "productsWithVerifiedPaidDestination": 1
   },
@@ -26,8 +26,8 @@
       "priority": 2,
       "status": "proposed",
       "selectionMode": "all_publication_ready_products",
-      "eligibleArticleCount": 11,
-      "productResearchCandidates": 64,
+      "eligibleArticleCount": 13,
+      "productResearchCandidates": 68,
       "verifiedPaidLinks": 0
     },
     {
@@ -36,8 +36,8 @@
       "priority": 3,
       "status": "proposed",
       "selectionMode": "all_publication_ready_products",
-      "eligibleArticleCount": 11,
-      "productResearchCandidates": 64,
+      "eligibleArticleCount": 13,
+      "productResearchCandidates": 68,
       "verifiedPaidLinks": 0
     },
     {
@@ -46,8 +46,8 @@
       "priority": 4,
       "status": "proposed",
       "selectionMode": "all_publication_ready_products",
-      "eligibleArticleCount": 11,
-      "productResearchCandidates": 64,
+      "eligibleArticleCount": 13,
+      "productResearchCandidates": 68,
       "verifiedPaidLinks": 0
     },
     {
@@ -56,12 +56,28 @@
       "priority": 5,
       "status": "proposed",
       "selectionMode": "all_publication_ready_products",
-      "eligibleArticleCount": 11,
-      "productResearchCandidates": 64,
+      "eligibleArticleCount": 13,
+      "productResearchCandidates": 68,
       "verifiedPaidLinks": 0
     }
   ],
   "products": [
+    {
+      "articleSlug": "alaska-cruise-binoculars",
+      "productId": "veo-ed-kit",
+      "productName": "Vanguard VEO ED 1042BDL N",
+      "ordinaryUrl": "https://www.bhphotovideo.com/c/product/1846984-REG/vanguard_veo_ed_1042bdl_n_10x42_veo_ed_binoculars.html",
+      "ordinaryHostname": "www.bhphotovideo.com",
+      "candidateProgramIds": [
+        "amazon-associates-us",
+        "target-partners-us",
+        "walmart-creator-us",
+        "ebay-partner-network-us"
+      ],
+      "preferredResearchProgramId": "amazon-associates-us",
+      "verifiedPaidProgramId": null,
+      "status": "ordinary_link_research_assigned"
+    },
     {
       "articleSlug": "gifts-for-a-golf-friend",
       "productId": "club-glove-caddy-towel",
@@ -564,6 +580,54 @@
       "productName": "What's Your Story? Memory Sharing Game",
       "ordinaryUrl": "https://www.chroniclebooks.com/products/whats-your-story-memory-sharing-game",
       "ordinaryHostname": "www.chroniclebooks.com",
+      "candidateProgramIds": [
+        "amazon-associates-us",
+        "target-partners-us",
+        "walmart-creator-us",
+        "ebay-partner-network-us"
+      ],
+      "preferredResearchProgramId": "amazon-associates-us",
+      "verifiedPaidProgramId": null,
+      "status": "ordinary_link_research_assigned"
+    },
+    {
+      "articleSlug": "phone-birdwatching-gifts",
+      "productId": "celestron-landscout-52422",
+      "productName": "Celestron LandScout 12–36×60 kit, 52422",
+      "ordinaryUrl": "https://www.celestron.com/products/landscout-12-36x60mm-angled-zoom-spotting-scope-with-table-top-tripod-and-smartphone-adapter",
+      "ordinaryHostname": "www.celestron.com",
+      "candidateProgramIds": [
+        "amazon-associates-us",
+        "target-partners-us",
+        "walmart-creator-us",
+        "ebay-partner-network-us"
+      ],
+      "preferredResearchProgramId": "amazon-associates-us",
+      "verifiedPaidProgramId": null,
+      "status": "ordinary_link_research_assigned"
+    },
+    {
+      "articleSlug": "phone-birdwatching-gifts",
+      "productId": "celestron-nexyz-81055",
+      "productName": "Celestron NexYZ 3-Axis Smartphone Adapter",
+      "ordinaryUrl": "https://www.celestron.com/products/nexyz-3-axis-universal-smartphone-adapter",
+      "ordinaryHostname": "www.celestron.com",
+      "candidateProgramIds": [
+        "amazon-associates-us",
+        "target-partners-us",
+        "walmart-creator-us",
+        "ebay-partner-network-us"
+      ],
+      "preferredResearchProgramId": "amazon-associates-us",
+      "verifiedPaidProgramId": null,
+      "status": "ordinary_link_research_assigned"
+    },
+    {
+      "articleSlug": "phone-birdwatching-gifts",
+      "productId": "dwarflab-dwarf-3",
+      "productName": "DWARFLAB DWARF 3",
+      "ordinaryUrl": "https://dwarflab.com/products/dwarf-3-smart-telescope",
+      "ordinaryHostname": "dwarflab.com",
       "candidateProgramIds": [
         "amazon-associates-us",
         "target-partners-us",

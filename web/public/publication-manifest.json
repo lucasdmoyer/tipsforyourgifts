@@ -1,31 +1,41 @@
 {
   "schemaVersion": "1.2.0",
-  "manifestId": "publication-set-6ab017dd35dda59e",
+  "manifestId": "publication-set-e43f376b10b62c99",
   "generatedAt": "2026-12-16T02:22:05.953Z",
   "status": "release_candidate",
   "projectId": "tipsforyourgifts",
   "siteId": "tipsforyourgifts",
   "publicBaseUrl": "https://tipsforyourgifts.web.app",
-  "contentSetSha256": "6ab017dd35dda59e316eedffc20680683d961a65437a44ae283b43995a5d8079",
+  "contentSetSha256": "e43f376b10b62c9940983b92feb585ba1747c450bec4fba6a361ff2792e14312",
   "counts": {
-    "articles": 12,
-    "researchRuns": 12,
-    "independentReviews": 12,
+    "articles": 16,
+    "researchRuns": 16,
+    "independentReviews": 16,
     "socialLaunchPacks": 9,
     "socialDrafts": 60,
     "missionBoundArticles": 0,
-    "preMissionValidatedArticles": 12,
+    "preMissionValidatedArticles": 16,
     "affiliateLinks": 1,
-    "visualAssets": 21
+    "visualAssets": 25
   },
   "visualPosture": {
     "styleVersion": "gift-thread-editorial-cartoon-v1.0",
     "registryPath": "visuals/article-visuals.json",
-    "registrySha256": "12261a69e0c09235fb557b286e98cc35647fae7bd760494ba5b5db49ec093b55",
+    "registrySha256": "22d778cfa00a070c036300276ff008987cdc09fea8e3b78ae9ece50e8b4e5934",
     "founderApproved": true,
     "generator": "openai-built-in-imagegen",
     "rightsPosture": "founder-approved-original-ai-generated",
     "assets": [
+      {
+        "id": "coach-on-the-bench",
+        "path": "blog-images/gifts-for-your-sister-in-law/hero.webp",
+        "sha256": "47b3a8f69b68d48fd238875cd059b459b7269ecb49fd1268132b23343fb6444b"
+      },
+      {
+        "id": "cruise-whale-watch",
+        "path": "blog-images/alaska-cruise-binoculars/hero.webp",
+        "sha256": "7ed7bd86243df8f46275b76f3f909be200a64a4bc94c6629c447e697ca260c37"
+      },
       {
         "id": "family-one-photo-one-story",
         "path": "blog-images/one-photo-one-story-gift-pairs/hero.webp",
@@ -55,6 +65,11 @@
         "id": "night-sky-chart-red-light",
         "path": "blog-images/night-sky-planisphere-red-light-gift-pairs/hero.webp",
         "sha256": "a2c2f91a9b062b57333544fe3fba601efb3acfb2f261bc79011f6a635040df04"
+      },
+      {
+        "id": "pond-heron-screen",
+        "path": "blog-images/phone-birdwatching-gifts/hero.webp",
+        "sha256": "fc4ca76787ec773f0325a1b6dede5aa0c88a8123ed720e13c0ec4ef1f32b8a57"
       },
       {
         "id": "puzzle-pause-sort-resume",
@@ -117,6 +132,11 @@
         "sha256": "67fff6a45e7da5767a0deed03e2e06d0b994209008d4dbe5b9abb06b79e38922"
       },
       {
+        "id": "thank-you-at-the-door",
+        "path": "blog-images/gifts-for-your-sister-in-laws-parents/hero.webp",
+        "sha256": "b1ef9ccb4b10d297011cac6bd19678c4d444b412d28da7ecdf4020e6c00beb92"
+      },
+      {
         "id": "tree-walk-guide-loupe",
         "path": "blog-images/neighborhood-tree-walk-field-guide-loupe-gift-pairs/hero.webp",
         "sha256": "5120bda56fadfe1bafb2427c44bae91b1cd0f9797c3c0de334fc278078175b14"
@@ -166,6 +186,43 @@
   },
   "articles": [
     {
+      "articleSlug": "alaska-cruise-binoculars",
+      "title": "Binoculars for an Alaska Cruise, With a Way to Share the View",
+      "route": "/blog/alaska-cruise-binoculars",
+      "updatedAt": "2026-12-15T00:00:00.000Z",
+      "articlePath": "src/data/blog/alaska-cruise-binoculars.md",
+      "articleSha256": "c13b3fe6ea433fa6fc9a5585927aeb611f8f23f6388d56d92ba6023a933398ae",
+      "reviewedArticleSha256": "6e070ed4898b7985a5419a24b366951a1f0c35e98fd2d48185e74cd3789c733b",
+      "researchRunId": "20261215-alaska-cruise-binoculars-9b1dd9cc",
+      "researchRunPath": "research/runs/20261215-alaska-cruise-binoculars-9b1dd9cc.json",
+      "researchRunSha256": "1a60b6c1725fe495243d1d09384dedd8abd9fb403b43f6af29e46833dfe616c7",
+      "independentReviewPath": "research/reviews/20261215-alaska-cruise-binoculars-9b1dd9cc.qa.v1.json",
+      "independentReviewSha256": "4f850901e45096dcddf994a66b0e084324ed1d628379d1c74e00ed76c45ea093",
+      "reviewedEvidenceSha256": "8a1242f230dbb2d56abfd8b3d3121e71238e9c34a846494988e02f4085304747",
+      "mission": null,
+      "socialPack": null,
+      "editorialScore": 80,
+      "evidenceConfidence": 82,
+      "evidenceMode": "desk_research",
+      "finalistCount": 1,
+      "productCount": 1,
+      "pairCount": 0,
+      "visualAssetIds": [
+        "cruise-whale-watch"
+      ],
+      "affiliateLinkCount": 0,
+      "affiliateLinks": [],
+      "quality": {
+        "researchValidated": true,
+        "independentReviewPassed": true,
+        "articlePublicationReady": true,
+        "socialLaunchPackReviewed": null,
+        "affiliateRegistryEnforced": true,
+        "affiliateLinkApprovalEnforced": true,
+        "allArtifactsHashBound": true
+      }
+    },
+    {
       "articleSlug": "gifts-for-a-golf-friend",
       "title": "Gifts for a Golf Friend Who Has Everything: Fix the Little Annoyances",
       "route": "/blog/gifts-for-a-golf-friend",
@@ -203,6 +260,80 @@
         "independentReviewPassed": true,
         "articlePublicationReady": true,
         "socialLaunchPackReviewed": true,
+        "affiliateRegistryEnforced": true,
+        "affiliateLinkApprovalEnforced": true,
+        "allArtifactsHashBound": true
+      }
+    },
+    {
+      "articleSlug": "gifts-for-your-sister-in-law",
+      "title": "Gifts for a Busy Sister-in-Law Who Coaches, Works and Has Kids",
+      "route": "/blog/gifts-for-your-sister-in-law",
+      "updatedAt": "2026-12-15T00:00:00.000Z",
+      "articlePath": "src/data/blog/gifts-for-your-sister-in-law.md",
+      "articleSha256": "df66df0d7137ae1101505cf4622fb6a73e1ad17c1d194e964226f9da632503b4",
+      "reviewedArticleSha256": "a70b1b0eb4287812240899b8db851e9bfe170462d5515c3117cd9d94f2e70192",
+      "researchRunId": "20261212-gifts-for-your-sister-in-law-873009a5",
+      "researchRunPath": "research/runs/20261212-gifts-for-your-sister-in-law-873009a5.json",
+      "researchRunSha256": "96a6a6f822448ce574764b27d3e6643e110408f0aeacda13d0a8d60101797c36",
+      "independentReviewPath": "research/reviews/20261212-gifts-for-your-sister-in-law-873009a5.qa.v1.json",
+      "independentReviewSha256": "074048d669ca415f57ecf5540f9d0c858981b3e6640c3b3ca162973afbbe6fe0",
+      "reviewedEvidenceSha256": "93fcb398087914887746b9d9d03f4bcd9d15e5e7fc139519462d5cc10c351d53",
+      "mission": null,
+      "socialPack": null,
+      "editorialScore": 78,
+      "evidenceConfidence": 80,
+      "evidenceMode": "desk_research",
+      "finalistCount": 0,
+      "productCount": 0,
+      "pairCount": 0,
+      "visualAssetIds": [
+        "coach-on-the-bench"
+      ],
+      "affiliateLinkCount": 0,
+      "affiliateLinks": [],
+      "quality": {
+        "researchValidated": true,
+        "independentReviewPassed": true,
+        "articlePublicationReady": true,
+        "socialLaunchPackReviewed": null,
+        "affiliateRegistryEnforced": true,
+        "affiliateLinkApprovalEnforced": true,
+        "allArtifactsHashBound": true
+      }
+    },
+    {
+      "articleSlug": "gifts-for-your-sister-in-laws-parents",
+      "title": "What to Give Your Sister-in-Law’s Parents, From the First Dinner On",
+      "route": "/blog/gifts-for-your-sister-in-laws-parents",
+      "updatedAt": "2026-12-15T00:00:00.000Z",
+      "articlePath": "src/data/blog/gifts-for-your-sister-in-laws-parents.md",
+      "articleSha256": "cee2189fa51477363bb56937054d4afa8c4a176ca706988dd1f142a64f238c96",
+      "reviewedArticleSha256": "4373da77fe845d8f90002c74a471234adf98a9f2a2d83058b8460dd758c87862",
+      "researchRunId": "20261212-gifts-for-your-sister-in-laws-parents-32a0e905",
+      "researchRunPath": "research/runs/20261212-gifts-for-your-sister-in-laws-parents-32a0e905.json",
+      "researchRunSha256": "54a42db572548b43bf17ce43afd221e7c266b753ceebe6e36e6907a840214cde",
+      "independentReviewPath": "research/reviews/20261212-gifts-for-your-sister-in-laws-parents-32a0e905.qa.v1.json",
+      "independentReviewSha256": "18cf9e397f85fc097ee03cef7956199cb3c3862cd68cdaf1e4c9a508e8b2756d",
+      "reviewedEvidenceSha256": "0d19469dd7b16b4da5c37b3d2b1ae76e72a64eaf6a8ed26d5875874856bcb43a",
+      "mission": null,
+      "socialPack": null,
+      "editorialScore": 78,
+      "evidenceConfidence": 80,
+      "evidenceMode": "desk_research",
+      "finalistCount": 0,
+      "productCount": 0,
+      "pairCount": 0,
+      "visualAssetIds": [
+        "thank-you-at-the-door"
+      ],
+      "affiliateLinkCount": 0,
+      "affiliateLinks": [],
+      "quality": {
+        "researchValidated": true,
+        "independentReviewPassed": true,
+        "articlePublicationReady": true,
+        "socialLaunchPackReviewed": null,
         "affiliateRegistryEnforced": true,
         "affiliateLinkApprovalEnforced": true,
         "allArtifactsHashBound": true
@@ -492,6 +623,43 @@
         "independentReviewPassed": true,
         "articlePublicationReady": true,
         "socialLaunchPackReviewed": true,
+        "affiliateRegistryEnforced": true,
+        "affiliateLinkApprovalEnforced": true,
+        "allArtifactsHashBound": true
+      }
+    },
+    {
+      "articleSlug": "phone-birdwatching-gifts",
+      "title": "Birdwatching Gifts That Put the View on Their Phone",
+      "route": "/blog/phone-birdwatching-gifts",
+      "updatedAt": "2026-12-15T00:00:00.000Z",
+      "articlePath": "src/data/blog/phone-birdwatching-gifts.md",
+      "articleSha256": "36a7af60e574774b274bb7b450054b1af071b569764d4b4caa9a87e307a417cc",
+      "reviewedArticleSha256": "6a4dc9396ba61e2472a2e28a78a19930aeef3097de1d41f90b4cd3463bf6cd88",
+      "researchRunId": "20261212-phone-birdwatching-gifts-c2bb1950",
+      "researchRunPath": "research/runs/20261212-phone-birdwatching-gifts-c2bb1950.json",
+      "researchRunSha256": "0e3a0d2f0a1e6de1b9a98d9bfc0dd05c8913fa9d352283fe845ebc392bb898af",
+      "independentReviewPath": "research/reviews/20261212-phone-birdwatching-gifts-c2bb1950.qa.v1.json",
+      "independentReviewSha256": "d8e5120ffd179b9923920e4b62906bedcb357ef3d6c39190192fe70aa3213c06",
+      "reviewedEvidenceSha256": "60a647173eefc4cdd9e75ba9a9f539d50b7be86d67fbe8ab3a0de592cffa0191",
+      "mission": null,
+      "socialPack": null,
+      "editorialScore": 82,
+      "evidenceConfidence": 76,
+      "evidenceMode": "desk_research",
+      "finalistCount": 3,
+      "productCount": 3,
+      "pairCount": 0,
+      "visualAssetIds": [
+        "pond-heron-screen"
+      ],
+      "affiliateLinkCount": 0,
+      "affiliateLinks": [],
+      "quality": {
+        "researchValidated": true,
+        "independentReviewPassed": true,
+        "articlePublicationReady": true,
+        "socialLaunchPackReviewed": null,
         "affiliateRegistryEnforced": true,
         "affiliateLinkApprovalEnforced": true,
         "allArtifactsHashBound": true

@@ -59,6 +59,8 @@ const adultAudience: Record<Exclude<Recipient, 'kids'>, Audience> = {
 // Relationships are starting points, not assumptions about taste. Spouses
 // and parents share categories. For kids, only specific shared activities match.
 export const browseRules: Readonly<Record<string, BrowseRule>> = {
+  'alaska-cruise-binoculars': { topics: ['outdoors', 'practical'], audiences: ['partner', 'parent', 'grandparent', 'friend'] },
+  'phone-birdwatching-gifts': { topics: ['outdoors'], audiences: ['partner', 'parent', 'grandparent', 'friend'] },
   'gifts-for-a-golf-friend': { topics: ['sports', 'outdoors'], audiences: ['partner', 'parent', 'friend'] },
   'language-learning-gifts-read-a-scene-say-it-aloud': {
     topics: ['books'], audiences: ['partner', 'niece-nephew', 'friend'],
