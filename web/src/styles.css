@@ -301,6 +301,14 @@ h3 { font-size: 1.35rem; }
 }
 
 @media (max-width: 620px) {
+  .article-shell h1 { overflow-wrap: anywhere; }
+  .article-explainer .prose table, .article-explainer .prose tbody { display: block; }
+  .article-explainer .prose thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .article-explainer .prose tr { display: grid; margin: 1rem 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .article-explainer .prose td { border: 0; padding: 0.6rem 0.9rem; }
+  .article-explainer .prose td:first-child { font-weight: bold; color: var(--evergreen); background: #f1f8f3; }
+  .article-explainer .prose td:last-child { font-size: 1rem; color: var(--ink-soft); }
+
   .shell { width: min(100% - 28px, 1180px); }
   .nav { min-height: 68px; }
   .brand span:last-child { display: none; }

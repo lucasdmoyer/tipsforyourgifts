@@ -15,6 +15,7 @@
     "sensitiveDataPolicy": "Account credentials, legal identity, tax details, payout details, and private contact information are entered only in the partner portal by Lucas and are never stored in Git."
   },
   "productResearchProductKeys": [
+    "alaska-cruise-binoculars:veo-ed-kit",
     "gifts-for-a-golf-friend:club-glove-caddy-towel",
     "gifts-for-a-golf-friend:footjoy-raingrip-pair",
     "gifts-for-a-golf-friend:grooveit-minig",
@@ -45,6 +46,9 @@
     "one-photo-one-story-gift-pairs:meaningful-conversations-grandparents",
     "one-photo-one-story-gift-pairs:print-file-4x6-foldflap-sleeves",
     "one-photo-one-story-gift-pairs:whats-your-story-memory-game",
+    "phone-birdwatching-gifts:celestron-landscout-52422",
+    "phone-birdwatching-gifts:celestron-nexyz-81055",
+    "phone-birdwatching-gifts:dwarflab-dwarf-3",
     "puzzle-board-sorting-tray-gift-pairs:buffalo-jigsaw-pro-trays-9212",
     "puzzle-board-sorting-tray-gift-pairs:jumbo-portapuzzle-deluxe-1000",
     "puzzle-board-sorting-tray-gift-pairs:jumbo-portapuzzle-standard-1000",
@@ -86,7 +90,7 @@
     "awaitingFounderProgramApproval": 4,
     "externallyEnrolled": 1,
     "enabledPrograms": 1,
-    "productResearchCandidates": 60,
+    "productResearchCandidates": 64,
     "verifiedPaidLinks": 1
   },
   "programs": [
@@ -180,6 +184,7 @@
       "externalAccountEstablished": false,
       "trackingIdentityConfigured": false,
       "productResearchProductKeys": [
+        "alaska-cruise-binoculars:veo-ed-kit",
         "gifts-for-a-golf-friend:club-glove-caddy-towel",
         "gifts-for-a-golf-friend:footjoy-raingrip-pair",
         "gifts-for-a-golf-friend:grooveit-minig",
@@ -210,6 +215,9 @@
         "one-photo-one-story-gift-pairs:meaningful-conversations-grandparents",
         "one-photo-one-story-gift-pairs:print-file-4x6-foldflap-sleeves",
         "one-photo-one-story-gift-pairs:whats-your-story-memory-game",
+        "phone-birdwatching-gifts:celestron-landscout-52422",
+        "phone-birdwatching-gifts:celestron-nexyz-81055",
+        "phone-birdwatching-gifts:dwarflab-dwarf-3",
         "puzzle-board-sorting-tray-gift-pairs:buffalo-jigsaw-pro-trays-9212",
         "puzzle-board-sorting-tray-gift-pairs:jumbo-portapuzzle-deluxe-1000",
         "puzzle-board-sorting-tray-gift-pairs:jumbo-portapuzzle-standard-1000",
@@ -242,7 +250,7 @@
         "useful-gifts-for-hard-to-shop-for-adults:thermoworks-thermopop-2"
       ],
       "verifiedPaidProductKeys": [],
-      "productResearchCandidates": 60,
+      "productResearchCandidates": 64,
       "verifiedPaidLinks": 0,
       "programHomepageUrl": "https://affiliate-program.amazon.com/",
       "termsUrl": "https://affiliate-program.amazon.com/help/operating/agreement",
@@ -282,6 +290,7 @@
       "externalAccountEstablished": false,
       "trackingIdentityConfigured": false,
       "productResearchProductKeys": [
+        "alaska-cruise-binoculars:veo-ed-kit",
         "gifts-for-a-golf-friend:club-glove-caddy-towel",
         "gifts-for-a-golf-friend:footjoy-raingrip-pair",
         "gifts-for-a-golf-friend:grooveit-minig",
@@ -312,6 +321,9 @@
         "one-photo-one-story-gift-pairs:meaningful-conversations-grandparents",
         "one-photo-one-story-gift-pairs:print-file-4x6-foldflap-sleeves",
         "one-photo-one-story-gift-pairs:whats-your-story-memory-game",
+        "phone-birdwatching-gifts:celestron-landscout-52422",
+        "phone-birdwatching-gifts:celestron-nexyz-81055",
+        "phone-birdwatching-gifts:dwarflab-dwarf-3",
         "puzzle-board-sorting-tray-gift-pairs:buffalo-jigsaw-pro-trays-9212",
         "puzzle-board-sorting-tray-gift-pairs:jumbo-portapuzzle-deluxe-1000",
         "puzzle-board-sorting-tray-gift-pairs:jumbo-portapuzzle-standard-1000",
@@ -344,7 +356,7 @@
         "useful-gifts-for-hard-to-shop-for-adults:thermoworks-thermopop-2"
       ],
       "verifiedPaidProductKeys": [],
-      "productResearchCandidates": 60,
+      "productResearchCandidates": 64,
       "verifiedPaidLinks": 0,
       "programHomepageUrl": "https://partners.target.com/",
       "termsUrl": "https://partners.target.com/faqs",
@@ -386,6 +398,7 @@
       "externalAccountEstablished": false,
       "trackingIdentityConfigured": false,
       "productResearchProductKeys": [
+        "alaska-cruise-binoculars:veo-ed-kit",
         "gifts-for-a-golf-friend:club-glove-caddy-towel",
         "gifts-for-a-golf-friend:footjoy-raingrip-pair",
         "gifts-for-a-golf-friend:grooveit-minig",
@@ -416,6 +429,9 @@
         "one-photo-one-story-gift-pairs:meaningful-conversations-grandparents",
         "one-photo-one-story-gift-pairs:print-file-4x6-foldflap-sleeves",
         "one-photo-one-story-gift-pairs:whats-your-story-memory-game",
+        "phone-birdwatching-gifts:celestron-landscout-52422",
+        "phone-birdwatching-gifts:celestron-nexyz-81055",
+        "phone-birdwatching-gifts:dwarflab-dwarf-3",
         "puzzle-board-sorting-tray-gift-pairs:buffalo-jigsaw-pro-trays-9212",
         "puzzle-board-sorting-tray-gift-pairs:jumbo-portapuzzle-deluxe-1000",
         "puzzle-board-sorting-tray-gift-pairs:jumbo-portapuzzle-standard-1000",
@@ -448,7 +464,7 @@
         "useful-gifts-for-hard-to-shop-for-adults:thermoworks-thermopop-2"
       ],
       "verifiedPaidProductKeys": [],
-      "productResearchCandidates": 60,
+      "productResearchCandidates": 64,
       "verifiedPaidLinks": 0,
       "programHomepageUrl": "https://creator.walmart.com/",
       "termsUrl": "https://creator.walmart.com/terms",
@@ -489,6 +505,7 @@
       "externalAccountEstablished": false,
       "trackingIdentityConfigured": false,
       "productResearchProductKeys": [
+        "alaska-cruise-binoculars:veo-ed-kit",
         "gifts-for-a-golf-friend:club-glove-caddy-towel",
         "gifts-for-a-golf-friend:footjoy-raingrip-pair",
         "gifts-for-a-golf-friend:grooveit-minig",
@@ -519,6 +536,9 @@
         "one-photo-one-story-gift-pairs:meaningful-conversations-grandparents",
         "one-photo-one-story-gift-pairs:print-file-4x6-foldflap-sleeves",
         "one-photo-one-story-gift-pairs:whats-your-story-memory-game",
+        "phone-birdwatching-gifts:celestron-landscout-52422",
+        "phone-birdwatching-gifts:celestron-nexyz-81055",
+        "phone-birdwatching-gifts:dwarflab-dwarf-3",
         "puzzle-board-sorting-tray-gift-pairs:buffalo-jigsaw-pro-trays-9212",
         "puzzle-board-sorting-tray-gift-pairs:jumbo-portapuzzle-deluxe-1000",
         "puzzle-board-sorting-tray-gift-pairs:jumbo-portapuzzle-standard-1000",
@@ -551,7 +571,7 @@
         "useful-gifts-for-hard-to-shop-for-adults:thermoworks-thermopop-2"
       ],
       "verifiedPaidProductKeys": [],
-      "productResearchCandidates": 60,
+      "productResearchCandidates": 64,
       "verifiedPaidLinks": 0,
       "programHomepageUrl": "https://partnernetwork.ebay.com/",
       "termsUrl": "https://partnernetwork.ebay.com/page/network-agreement",

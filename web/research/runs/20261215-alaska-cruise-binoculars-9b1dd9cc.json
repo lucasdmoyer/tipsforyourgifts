@@ -1,0 +1,466 @@
+{
+  "schemaVersion": "1.0.0",
+  "runId": "20261215-alaska-cruise-binoculars-9b1dd9cc",
+  "ideaId": "founder-request-alaska-cruise-binoculars",
+  "contentType": "single-product",
+  "status": "validated",
+  "topic": "Check a waterproof, fog-resistant binocular kit with iPhone mount for an Alaska cruise under 500 USD and distinguish stabilization and delivery limits.",
+  "audience": "Someone buying binoculars for a traveler who wants to share wildlife sightings on an Alaska cruise",
+  "occasion": "Christmas before an Alaska cruise",
+  "budgetBands": [
+    "Under USD 500 including mount"
+  ],
+  "riskClass": "low",
+  "draftAuthor": "cruise-kit-writer",
+  "startedAt": "2026-12-16T01:38:00.000Z",
+  "researchPasses": [
+    {
+      "pass": 1,
+      "materialNoveltyRate": 1,
+      "newCandidates": 1,
+      "newDecisionFactors": 3
+    },
+    {
+      "pass": 2,
+      "materialNoveltyRate": 0.75,
+      "newCandidates": 1,
+      "newDecisionFactors": 2
+    },
+    {
+      "pass": 3,
+      "materialNoveltyRate": 0.2,
+      "newCandidates": 0,
+      "newDecisionFactors": 1
+    },
+    {
+      "pass": 4,
+      "materialNoveltyRate": 0,
+      "newCandidates": 0,
+      "newDecisionFactors": 0
+    },
+    {
+      "pass": 5,
+      "materialNoveltyRate": 0,
+      "newCandidates": 0,
+      "newDecisionFactors": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "veo-kit",
+      "url": "https://www.vanguardworld.com/products/veo-ed-10x42-ed-glass-binocular-bundle-w-deluxe-strap-lifetime-warranty",
+      "publisher": "Vanguard",
+      "title": "VEO ED 10x42 binocular bundle",
+      "sourceClass": "manufacturer",
+      "trustTier": "A",
+      "independenceGroup": "vanguard",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "pa62",
+      "url": "https://www.vanguardworld.com/products/veo-pa-62",
+      "publisher": "Vanguard",
+      "title": "VEO PA-62 digiscoping adapter kit",
+      "sourceClass": "manufacturer",
+      "trustTier": "A",
+      "independenceGroup": "vanguard",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "bh-kit",
+      "url": "https://www.bhphotovideo.com/c/product/1846984-REG/vanguard_veo_ed_1042bdl_n_10x42_veo_ed_binoculars.html",
+      "publisher": "B&H",
+      "title": "VEO ED 1042BDL N contents and specifications",
+      "sourceClass": "retailer",
+      "trustTier": "B",
+      "independenceGroup": "bh",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "field-test",
+      "url": "https://irelandswildlife.com/vanguard-veo-ed-10x42-binocular-review/",
+      "publisher": "Ireland’s Wildlife",
+      "title": "Vanguard VEO ED 10×42 binocular review",
+      "sourceClass": "independent-review",
+      "trustTier": "B",
+      "independenceGroup": "irelands-wildlife",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "shipping",
+      "url": "https://www.bhphotovideo.com/c/find/HelpCenter/Shipping.jsp",
+      "publisher": "B&H",
+      "title": "Shipping estimates and delivery terms",
+      "sourceClass": "shipping-policy",
+      "trustTier": "A",
+      "independenceGroup": "bh",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "kite-apc",
+      "url": "https://usa.kiteoptics.com/product/kite-optics-apc-stabilized-12x42/",
+      "publisher": "KITE Optics USA",
+      "title": "APC Stabilized 12x42 specifications",
+      "sourceClass": "manufacturer",
+      "trustTier": "A",
+      "independenceGroup": "kite",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "veo-optics",
+      "url": "https://www.vanguardworld.com/collections/hunting/products/veo-ed-1042-10x42-ed-glass-binoculars-1",
+      "publisher": "Vanguard",
+      "title": "VEO ED 1042 optical specifications",
+      "sourceClass": "manufacturer",
+      "trustTier": "A",
+      "independenceGroup": "vanguard",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "digiscoping",
+      "url": "https://www.audubon.org/magazine/digiscoping-gear",
+      "publisher": "Audubon",
+      "title": "Digiscoping Gear",
+      "sourceClass": "educational-guide",
+      "trustTier": "B",
+      "independenceGroup": "audubon",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "bh-apc",
+      "url": "https://www.bhphotovideo.com/c/product/1721744-REG/kite_optics_ko1242_12x42_apc_stabilized_binoculars.html",
+      "publisher": "B&H",
+      "title": "KITE APC 12x42 stabilization and pricing",
+      "sourceClass": "retailer",
+      "trustTier": "B",
+      "independenceGroup": "bh",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "kite-manual",
+      "url": "https://usa.kiteoptics.com/wp-content/uploads/2024/01/KO_APC42-30_manual.pdf",
+      "publisher": "KITE Optics",
+      "title": "APC 30 and 42 binocular manual",
+      "sourceClass": "manual",
+      "trustTier": "A",
+      "independenceGroup": "kite",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "nikon-is",
+      "url": "https://www.nikonusa.com/sport-optics/binoculars?facets%5Bvariants.attributes.features%5D%5Bterms%5D%5B0%5D=Stabilization&limit=12&sortBy=featured",
+      "publisher": "Nikon USA",
+      "title": "Stabilized binocular models and prices",
+      "sourceClass": "manufacturer",
+      "trustTier": "A",
+      "independenceGroup": "nikon",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "mono-is",
+      "url": "https://www.opticronusa.com/our-products/monoculars/image-stabilised-monoculars/imagic-is-10x30-monocular",
+      "publisher": "Opticron",
+      "title": "Imagic IS 10x30 monocular",
+      "sourceClass": "manufacturer",
+      "trustTier": "A",
+      "independenceGroup": "opticron",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "veo-eight",
+      "url": "https://www.vanguardworld.com/products/veo-ed-8420-8x42-ed-glass-binoculars",
+      "publisher": "Vanguard",
+      "title": "VEO ED 8420 optical specifications",
+      "sourceClass": "manufacturer",
+      "trustTier": "A",
+      "independenceGroup": "vanguard",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "bh-eight",
+      "url": "https://www.bhphotovideo.com/c/product/1846985-REG/vanguard_veo_ed_8420bdl_n_8x42_veo_ed_binoculars.html/overview",
+      "publisher": "B&H",
+      "title": "VEO ED 8420BDL N bundle contents and specifications",
+      "sourceClass": "retailer",
+      "trustTier": "B",
+      "independenceGroup": "bh",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "rei-optics",
+      "url": "https://www.rei.com/learn/expert-advice/binoculars.html",
+      "publisher": "REI",
+      "title": "How to Choose Binoculars",
+      "sourceClass": "educational-guide",
+      "trustTier": "B",
+      "independenceGroup": "rei",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "cornell-fov",
+      "url": "https://www.allaboutbirds.org/news/choosing-binoculars-field-of-view-and-close-focus/",
+      "publisher": "Cornell Lab of Ornithology",
+      "title": "Field of View Is Important in Birdwatching Binoculars. Here’s Why",
+      "sourceClass": "educational-guide",
+      "trustTier": "B",
+      "independenceGroup": "cornell",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "kenko-wp",
+      "url": "https://kenkoimagingusa.com/products/vc-smart-10x30-cellarto-wp-image-stabilization-binoculars",
+      "publisher": "Kenko Imaging USA",
+      "title": "VcSMART 10x30 Cellarto WP Image Stabilized Binocular",
+      "sourceClass": "manufacturer",
+      "trustTier": "A",
+      "independenceGroup": "kenko",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "canon-walmart",
+      "url": "https://www.walmart.com/ip/Canon-8x20-IS-Image-Stabilized-Binocular-Sold-without-manufacturer-warranty/19985914902",
+      "publisher": "Walmart",
+      "title": "Canon 8x20 IS marketplace offer without manufacturer warranty",
+      "sourceClass": "retailer",
+      "trustTier": "B",
+      "independenceGroup": "walmart",
+      "accessedAt": "2026-12-15"
+    }
+  ],
+  "claims": [
+    {
+      "id": "weather",
+      "kind": "product_benefit",
+      "text": "Vanguard rates the binoculars waterproof and fogproof. B&H specifies resistance to internal fogging.",
+      "sourceIds": [
+        "veo-kit",
+        "bh-kit",
+        "veo-optics"
+      ],
+      "risk": "low",
+      "status": "supported"
+    },
+    {
+      "id": "kit-fit",
+      "kind": "compatibility",
+      "text": "This bundle includes a PA-62 phone adapter and harness. The adapter accepts phones up to 3.6 inches wide and its remote supports iOS.",
+      "sourceIds": [
+        "veo-kit",
+        "pa62",
+        "bh-kit"
+      ],
+      "risk": "low",
+      "status": "supported"
+    },
+    {
+      "id": "shake",
+      "kind": "product_drawback",
+      "text": "The VEO kit lists no active image stabilization. A Bluetooth shutter avoids a screen tap, but does not stabilize the binocular view.",
+      "sourceIds": [
+        "veo-kit",
+        "pa62",
+        "bh-kit"
+      ],
+      "risk": "low",
+      "status": "supported"
+    },
+    {
+      "id": "setup",
+      "kind": "recipient_friction",
+      "text": "The phone camera needs alignment with the eyepiece, so practice on a stationary subject before attempting a fleeting sighting.",
+      "sourceIds": [
+        "pa62",
+        "digiscoping"
+      ],
+      "risk": "low",
+      "status": "supported"
+    },
+    {
+      "id": "focus",
+      "kind": "product_drawback",
+      "text": "The reviewer for Ireland’s Wildlife found it easy to turn the focus wheel past the sharpest point.",
+      "sourceIds": [
+        "field-test"
+      ],
+      "risk": "low",
+      "status": "supported"
+    },
+    {
+      "id": "transit",
+      "kind": "distribution",
+      "text": "B&H describes expected delivery dates as estimates. Do not promise a specific arrival.",
+      "sourceIds": [
+        "shipping"
+      ],
+      "risk": "low",
+      "status": "supported"
+    },
+    {
+      "id": "apc-cost",
+      "kind": "product_drawback",
+      "text": "The stabilized KITE APC 12x42 exceeds the shopping budget at the US manufacturer.",
+      "sourceIds": [
+        "kite-apc",
+        "bh-apc",
+        "kite-manual"
+      ],
+      "risk": "low",
+      "status": "supported"
+    },
+    {
+      "id": "screening",
+      "kind": "product_drawback",
+      "text": "The Nikon 10x25 S exceeds the budget at Nikon USA. The Opticron Imagic IS monocular has a single viewing tube and IPX5 weather protection.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "nikon-is",
+        "mono-is"
+      ]
+    },
+    {
+      "id": "view-choice",
+      "kind": "recipient_friction",
+      "text": "The 10×42 shows more distant detail but magnifies hand movement more than 8×. At 1,000 yards the VEO ED 10×42 covers 314 feet versus 330 feet for the 8×42. More width helps locate moving wildlife.",
+      "sourceIds": [
+        "veo-kit",
+        "veo-eight",
+        "rei-optics",
+        "cornell-fov"
+      ],
+      "risk": "low",
+      "status": "supported"
+    },
+    {
+      "id": "eye-room",
+      "kind": "compatibility",
+      "text": "Vanguard specifies 16 mm eye relief for the 10×42 and 19 mm for the 8×42. The extra room can help someone wearing glasses. B&H lists the PA-62 in both bundles.",
+      "sourceIds": [
+        "veo-kit",
+        "veo-eight",
+        "bh-eight",
+        "bh-kit",
+        "rei-optics"
+      ],
+      "risk": "low",
+      "status": "supported"
+    },
+    {
+      "id": "is-budget",
+      "kind": "product_drawback",
+      "text": "At the time of screening, the waterproof stabilized Kenko Cellarto WP 10×30 at Kenko USA and the stabilized Canon 8×20 at Walmart both exceeded the full budget before adding a phone mount.",
+      "sourceIds": [
+        "kenko-wp",
+        "canon-walmart"
+      ],
+      "risk": "low",
+      "status": "supported"
+    },
+    {
+      "id": "duplicate",
+      "kind": "recipient_friction",
+      "text": "If existing binoculars are welcome, check the outside eyepiece diameter before adding a PA-62 alone. Vanguard specifies 41.5–44.7 mm for the ring.",
+      "sourceIds": [
+        "pa62"
+      ],
+      "risk": "low",
+      "status": "supported"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "veo-ed-kit",
+      "name": "Vanguard VEO ED 1042BDL N",
+      "editorialScore": 80,
+      "evidenceConfidence": 82,
+      "drawbacks": [
+        "There is no active image stabilization, and the phone camera needs to line up with one eyepiece."
+      ],
+      "primarySourceIds": [
+        "veo-kit",
+        "pa62"
+      ],
+      "independentSourceIds": [
+        "field-test",
+        "cornell-fov"
+      ],
+      "claimIds": [
+        "weather",
+        "kit-fit",
+        "shake",
+        "setup",
+        "focus",
+        "transit",
+        "view-choice",
+        "eye-room",
+        "duplicate"
+      ],
+      "evidenceMode": "desk_research"
+    },
+    {
+      "id": "kite-12x42",
+      "name": "KITE APC 12x42",
+      "editorialScore": 60,
+      "evidenceConfidence": 75,
+      "drawbacks": [
+        "Outside the gift budget even without an adapter."
+      ],
+      "primarySourceIds": [
+        "kite-apc"
+      ],
+      "independentSourceIds": [],
+      "claimIds": [
+        "apc-cost"
+      ],
+      "evidenceMode": "desk_research"
+    }
+  ],
+  "finalists": [
+    {
+      "id": "veo-ed-kit",
+      "name": "Vanguard VEO ED 1042BDL N",
+      "editorialScore": 80,
+      "evidenceConfidence": 82,
+      "drawbacks": [
+        "There is no active image stabilization, and the phone camera needs to line up with one eyepiece."
+      ],
+      "primarySourceIds": [
+        "veo-kit",
+        "pa62"
+      ],
+      "independentSourceIds": [
+        "field-test",
+        "cornell-fov"
+      ],
+      "claimIds": [
+        "weather",
+        "kit-fit",
+        "shake",
+        "setup",
+        "focus",
+        "transit",
+        "view-choice",
+        "eye-room",
+        "duplicate"
+      ],
+      "evidenceMode": "desk_research"
+    }
+  ],
+  "affiliateLinks": [],
+  "article": {
+    "slug": "alaska-cruise-binoculars",
+    "editorialScore": 80,
+    "evidenceConfidence": 82,
+    "evidenceMode": "desk_research",
+    "status": "publication_ready"
+  },
+  "qa": {
+    "passed": true,
+    "reviewerRole": "independent-editor",
+    "reviewerId": "independent-editor-cruise-9b1dd9cc-release",
+    "receiptPath": "research/reviews/20261215-alaska-cruise-binoculars-9b1dd9cc.qa.v1.json",
+    "blockers": [],
+    "warnings": []
+  },
+  "completedAt": "2026-12-16T02:19:10.082Z"
+}

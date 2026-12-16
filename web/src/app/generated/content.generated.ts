@@ -3,6 +3,88 @@ import type { Article, Growth, Operations, Strategy } from '../content.types';
 
 export const ARTICLES: readonly Article[] = [
   {
+    "slug": "alaska-cruise-binoculars",
+    "title": "Binoculars for an Alaska Cruise, With a Way to Share the View",
+    "description": "When the Vanguard VEO ED 10×42 phone kit makes sense for a cruise, how to check the fit, and what happens when the ship moves.",
+    "publishDate": "2026-12-15T00:00:00.000Z",
+    "updatedDate": "2026-12-15T00:00:00.000Z",
+    "status": "publication_ready",
+    "audience": "Someone buying binoculars for a traveler who wants to share wildlife sightings on an Alaska cruise",
+    "occasion": "Christmas before an Alaska cruise",
+    "priceBand": "Midrange binocular kit",
+    "tags": [
+      "binoculars",
+      "cruise gifts",
+      "wildlife"
+    ],
+    "researchRun": "20261215-alaska-cruise-binoculars-9b1dd9cc",
+    "evidenceScore": 82,
+    "evidenceMode": "desk_research",
+    "featured": false,
+    "affiliateDisclosure": false,
+    "readerFormat": "recipient-specialty-v1",
+    "readerIntro": {
+      "lead": "If you know someone who spots a bald eagle and immediately wants everyone else to see it, give them a way to share the view.",
+      "giftIdea": "Choose waterproof binoculars with a phone holder if they enjoy taking time to frame a distant subject.",
+      "bodyPlacement": "before-products"
+    },
+    "specialtyLens": {
+      "generalPurpose": "They may already have binoculars they love and a phone they use for travel photos.",
+      "specialty": "A fitted adapter lets the phone camera look through one eyepiece so someone beside them can see the same eagle.",
+      "signal": "Look for the person who lingers over wildlife and tries to show everyone exactly where to look."
+    },
+    "products": [
+      {
+        "id": "veo-ed-kit",
+        "name": "Vanguard VEO ED 1042BDL N",
+        "merchant": "B&H",
+        "url": "https://www.bhphotovideo.com/c/product/1846984-REG/vanguard_veo_ed_1042bdl_n_10x42_veo_ed_binoculars.html",
+        "affiliate": false,
+        "priceBand": "Midrange binocular kit",
+        "whyItFits": "What it is: a pair of 10×42 binoculars with a phone holder for someone who likes to linger over a distant eagle and share a photo with a travel companion.",
+        "drawback": "There is no active image stabilization, and the phone camera needs to line up with one eyepiece.",
+        "editorialScore": 80,
+        "evidenceConfidence": 82,
+        "claimIds": [
+          "weather",
+          "kit-fit",
+          "shake",
+          "setup",
+          "focus",
+          "transit",
+          "view-choice",
+          "eye-room",
+          "duplicate"
+        ]
+      }
+    ],
+    "pairs": [],
+    "visual": {
+      "styleVersion": "gift-thread-editorial-cartoon-v1.0",
+      "generator": "openai-built-in-imagegen",
+      "rightsPosture": "founder-approved-original-ai-generated",
+      "hero": {
+        "id": "cruise-whale-watch",
+        "src": "/blog-images/alaska-cruise-binoculars/hero.webp",
+        "alt": "A traveler watches a whale through binoculars from a ship’s railing, with snowy mountains behind the fluke.",
+        "caption": "For a quick sighting, keep the binoculars handy and leave the phone in your pocket."
+      },
+      "scenes": [
+        {
+          "id": "cruise-whale-watch",
+          "src": "/blog-images/alaska-cruise-binoculars/hero.webp",
+          "alt": "A traveler watches a whale through binoculars from a ship’s railing, with snowy mountains behind the fluke.",
+          "caption": "For a quick sighting, keep the binoculars handy and leave the phone in your pocket."
+        }
+      ],
+      "productSceneIds": {
+        "veo-ed-kit": "cruise-whale-watch"
+      },
+      "pairSceneIds": {}
+    },
+    "contentHtml": "<p>If you know someone who always spots the eagle first, you probably know what comes next. “That tree. No, the other tree.” On an Alaska cruise, the nicest part of a binocular gift might be letting the next person see the eagle before it flies away.</p>\n<h2>What this gift actually is</h2>\n<p>The <a href=\"https://www.bhphotovideo.com/c/product/1846984-REG/vanguard_veo_ed_1042bdl_n_10x42_veo_ed_binoculars.html\">Vanguard VEO ED 10×42 bundle</a> combines binoculars, a carrying harness, a strap and a phone holder. This is a researched recommendation for someone happy to use ordinary handheld binoculars. <strong>Skip this kit if they need built-in image stabilization.</strong></p>\n<h2>How it fits into their real life</h2>\n<p>For a brief glimpse of a surfacing whale, leave the phone in a pocket and watch. For an eagle perched above the shoreline, there may be time to line up the phone camera with one eyepiece and show a companion the screen. Practice on a distant sign before the trip.</p>\n<h3>Would they prefer 8× or 10×?</h3>\n<p>For quick looks from a moving deck, compare the 10×42 with the <a href=\"https://www.bhphotovideo.com/c/product/1846985-REG/vanguard_veo_ed_8420bdl_n_8x42_veo_ed_binoculars.html/overview\">8×42 version with the same phone holder</a>. The 8×42 magnifies <a href=\"https://www.rei.com/learn/expert-advice/binoculars.html\">hand movement</a> less. At 1,000 yards, it shows 330 feet of shoreline compared with 314 feet through the 10×42. That <a href=\"https://www.allaboutbirds.org/news/choosing-binoculars-field-of-view-and-close-focus/\">extra width</a> helps when someone calls out a splash.</p>\n<p>The <a href=\"https://www.vanguardworld.com/products/veo-ed-8420-8x42-ed-glass-binoculars\">8×42 has 19 mm of eye relief</a> compared with 16 mm on the 10×42. That gives a glasses wearer a little more room to see the whole view. I’d pick the 10×42 for someone more interested in the details of an eagle’s nest from a steady spot on shore.</p>\n<h2>What they may already have</h2>\n<p>If they already pack binoculars for every outing, ask what they like about them. One gift is enough. The PA-62 holder alone could do the job. Before buying it separately, measure the outside diameter of one eyepiece. Vanguard specifies 41.5 to 44.7 mm.</p>\n<h2>What the specialty gift adds</h2>\n<p><a href=\"https://www.vanguardworld.com/products/veo-ed-10x42-ed-glass-binocular-bundle-w-deluxe-strap-lifetime-warranty\">Vanguard rates the binoculars waterproof and fogproof</a>. That fog protection applies inside the barrels. Expect to wipe spray from the outside. The <a href=\"https://www.vanguardworld.com/products/veo-pa-62\">PA-62 adapter</a> lets the phone take a picture through the binoculars. Its Bluetooth remote works with iOS and saves a tap on the screen, but the view still moves with the ship.</p>\n<h2>Why this feels thoughtful</h2>\n<p>Give them a practice outing with the gift. Pick a favorite waterfront walk and trade turns finding something for the other person to photograph. That also gives them a chance to get used to the focus wheel. <a href=\"https://irelandswildlife.com/vanguard-veo-ed-10x42-binocular-review/\">Calvin Jones at Ireland’s Wildlife</a> found it easy to turn past the point of sharp focus.</p>\n<h2>Before you order</h2>\n<p>Match the model number to the magnification. The <strong>10×42</strong> bundle is <strong>VEO ED 1042BDL N</strong>. The <strong>8×42</strong> comparison model is <strong>VEO ED 8420BDL N</strong>. Check that the listing includes the <strong>PA-62</strong> phone holder. Neither bundle lists active image stabilization. Measure the phone with its case on. The holder accepts widths up to 3.6 inches. Make sure the clamp leaves the iPhone camera clear and that the lens you plan to use lines up with the eyepiece. If a holiday deadline matters, check the delivery terms for the destination. <a href=\"https://www.bhphotovideo.com/c/find/HelpCenter/Shipping.jsp\">B&amp;H describes expected dates as estimates</a>.</p>\n"
+  },
+  {
     "slug": "gifts-for-a-golf-friend",
     "title": "Gifts for a Golf Friend Who Has Everything: Fix the Little Annoyances",
     "description": "Five thoughtful golf gifts, explained for someone who does not know the sport, with simple checks to help you choose the right one.",
@@ -168,6 +250,118 @@ export const ARTICLES: readonly Article[] = [
       }
     },
     "contentHtml": "<h2>What this gift actually is</h2>\n<p>If you know someone who likes golf, you do not need to understand every club in the bag. Start with one small annoyance you have actually seen: dirt scraped from a club with a tee, a tired towel, slippery hands in rain, a failing umbrella, or a putting practice plan that never gets started.</p>\n<p>These gifts are small tools for those specific moments. A brush cleans narrow club grooves. A towel wipes the club clean and dry. Rain gloves add wet-weather grip. A full-size umbrella replaces one that no longer does its job. A putting target gives home practice a place to aim.</p>\n<p>One gift can be enough. The brush-and-towel pair makes sense only when both parts of that cleaning routine are missing or worn out.</p>\n<h2>How it fits into their real life</h2>\n<p>Look at what happens before, during, and after a round:</p>\n<ul>\n<li>Do they use a tee to scrape dirt from a club?</li>\n<li>Is the towel on the bag worn out or too small for the way they use it?</li>\n<li>Do they keep playing in rain or humid weather and complain about grip?</li>\n<li>Is their full-size umbrella failing?</li>\n<li>Have they said they want to practice putting at home?</li>\n</ul>\n<p>Those are stronger clues than a product that merely has the word “golf” on it. Public golf discussions also warn gift buyers not to guess at major equipment because golfers can care deeply about exact clubs, balls, gloves, shoes, bags, and electronics (<a href=\"https://www.reddit.com/r/golf/comments/18al1mc/\">golf-gift discussion</a>, <a href=\"https://www.reddit.com/r/GolfGear/comments/1ue0h41/golf_accessories/\">current accessory discussion</a>).</p>\n<p>If none of these scenes sounds familiar, credit for their home course, a lesson they choose, or the golf retailer they already use may be the better gift.</p>\n<h2>What they may already have</h2>\n<p>They may already have clubs, a towel, an ordinary dry-weather glove, a basic brush, an umbrella, and a putting surface they like. Do not replace any of those simply because a specialty version looks impressive.</p>\n<p>The RainGrip is an additional wet-weather pair, not a replacement for the glove they prefer on a dry day. The miniG is a dry brush, not a replacement for a water-holding brush they already trust. The large Titleist umbrella should replace a failing full-size umbrella rather than become another bulky item to store.</p>\n<p>Check the bag when you can. A golfer&#39;s exact feel, size, and setup can matter more than the brand name on the gift.</p>\n<h2>What the specialty gift adds</h2>\n<p>A good specialty tool solves one narrower problem without disturbing the rest of a setup that already works.</p>\n<h3>If they clean clubs with a tee: Grooveit miniG</h3>\n<p>The <a href=\"https://grooveitbrush.com/products/mini-g\">Grooveit miniG Dry Golf Brush</a> is a small dry brush that attaches to a golf bag with a magnet. It brushes dirt from the narrow grooves on the face of a club, putting the right little tool where the golfer can reach it between shots (<a href=\"https://golf.com/gear/golf-accessories/grooveit-mini-favorite-golf-accesory/\">GOLF.com</a>, <a href=\"https://www.skratch.golf/gear-equipment/gear-equipment/2025-attest-golf-brush-mini-g-best-brush-grooveit\">Skratch</a>).</p>\n<p>Make sure they carry a golf bag and do not already prefer a brush that holds water. The miniG does not hold water. Current owner reviews on the product page include reports that the magnet or handle separated, so its durability is uncertain even though the maker advertises a warranty.</p>\n<h3>If their towel is worn out: Club Glove Caddy Towel</h3>\n<p>The <a href=\"https://www.clubglove.com/accessories/microfiber-caddie-towel/CG24MCDT-9.html\">Club Glove Microfiber Caddy Towel</a> is a large microfiber towel for wiping golf clubs and balls and handling moisture during a round (<a href=\"https://www.thehackersparadise.com/club-glove-microfiber-caddy-towel-review/\">The Hackers Paradise</a>, <a href=\"https://www.golfchannel.com/news/article-equipment-insider-club-glove-caddy-towel-goes-above-and-beyond\">Golf Channel</a>).</p>\n<p>Treat it as a replacement. If the current towel is still in good condition or the golfer loves its exact size and style, leave it alone. This towel may feel bulky on a small, light carry bag.</p>\n<h3>If both cleaning tools are missing: pair the brush and towel</h3>\n<p>The miniG loosens dirt from the grooves. The Caddy Towel wipes the club clean and dry. Each handles a different part of one simple job.</p>\n<p>Buy both only if the golfer&#39;s brush and towel are missing, worn out, or ready to be replaced. If they already like their towel or carry very little gear, the brush alone is enough.</p>\n<h3>If they play in wet weather: FootJoy RainGrip Pair</h3>\n<p>The <a href=\"https://www.footjoy.com/men/golf-gloves/raingrip-pair/004RAI.html\">FootJoy RainGrip Pair</a> is a pair of golf gloves made for grip in rain and humid conditions. It adds a wet-weather option while leaving their regular glove in place for dry rounds (<a href=\"https://www.golfmonthly.com/reviews/apparel/footjoy-rain-grip-gloves-review\">Golf Monthly</a>, <a href=\"https://www.nationalclubgolfer.com/best-golf-deals/best-golf-rain-gloves/\">National Club Golfer</a>).</p>\n<p>You need to know both the FootJoy fit—Regular Pair or Cadet Pair—and the size from S through XL. The gloves also give up some feel in dry weather. If you cannot confirm the fit and size, ask or choose a gift card.</p>\n<h3>If their golf umbrella is failing: Titleist Tour Double Canopy Umbrella</h3>\n<p>The <a href=\"https://www.titleist.com/product/tour-double-canopy/26TATDC.html\">Titleist Tour Double Canopy Umbrella</a> is a full-size golf umbrella for exposed weather on a course (<a href=\"https://mygolfspy.com/reviews/golf-accessories/titleist-tour-umbrella-review/\">MyGolfSpy</a>, <a href=\"https://www.golfmonthly.com/best-golf-deals/best-golf-umbrellas-208617\">Golf Monthly</a>).</p>\n<p>This is a replacement, not an extra. Confirm that the golfer needs one and has room for it in a golf bag, push cart, vehicle, locker, or at home. It is large, expensive, and awkward for some people who walk the course with very little gear.</p>\n<h3>If they want to practice at home: PuttOUT Trainer</h3>\n<p>The <a href=\"https://puttout.golf/products/premium-pressure-putt-trainer\">PuttOUT Premium Pressure Putt Trainer</a> is a small indoor target. It returns a putt and includes a tiny target for a “perfect” putt without requiring a permanent practice mat (<a href=\"https://www.golfmonthly.com/reviews/accessories/puttout-premium-pressure-putt-trainer-review\">Golf Monthly</a>, <a href=\"https://mygolfspy.com/news-opinion/puttout-premium-pressure-putt-trainer/\">MyGolfSpy</a>).</p>\n<p>Make sure they have asked to practice and have a flat indoor surface. The tiny perfect-putt target can be frustrating, and uneven carpet can make the feedback less useful. This should feel like an invitation to a routine they want, not a hint that their putting needs work.</p>\n<h2>Why this feels thoughtful</h2>\n<p>The best version of this gift says, <strong>“I noticed how you actually play.”</strong> It recognizes the tee used as a scraper, the wet-weather round, the old towel that keeps hanging on, or the practice idea that needs one easy starting point.</p>\n<p>That is also why the specialty item can feel a little indulgent. The golfer may keep making do because the ordinary version works most of the time. A gift can solve the one irritating moment without asking them to replace clubs, change brands, or rebuild the bag.</p>\n<p>Choose the smallest answer that fits the clue. One well-chosen tool is more thoughtful than a bag full of guesses.</p>\n<h2>Before you order</h2>\n<ul>\n<li>Check whether the item is missing, worn out, or genuinely wanted.</li>\n<li>Confirm that they do not already own a version they prefer.</li>\n<li>For the miniG, confirm a bag attachment makes sense and that a dry brush is useful.</li>\n<li>For the towel, make sure a large format will not overwhelm a light carry bag.</li>\n<li>For RainGrip gloves, confirm both Regular or Cadet fit and the S-through-XL size.</li>\n<li>For the umbrella, confirm it is replacing a failing full-size model and that storage is available.</li>\n<li>For the PuttOUT, confirm a flat indoor surface and an interest in putting practice.</li>\n<li>Recheck the exact product, size, availability, return terms, warranty, and the <a href=\"https://www.cpsc.gov/Recalls\">CPSC recall database</a>.</li>\n</ul>\n<p>Avoid surprising them with clubs, balls, ordinary golf gloves, shoes, grips, rangefinders, bags, or swing technology unless you know the exact model, size, system, or preference.</p>\n<p>We did not physically test these products. Every product link is ordinary and unpaid; no affiliate program is enabled for this article.</p>\n"
+  },
+  {
+    "slug": "gifts-for-your-sister-in-law",
+    "title": "Gifts for a Busy Sister-in-Law Who Coaches, Works and Has Kids",
+    "description": "Gift ideas for a sister-in-law who coaches volleyball, works as an engineer, or has young kids, with a few ways to give her time for herself.",
+    "publishDate": "2026-12-15T00:00:00.000Z",
+    "updatedDate": "2026-12-15T00:00:00.000Z",
+    "status": "publication_ready",
+    "audience": "Someone shopping for a sister-in-law, from a new family connection to a close friend",
+    "occasion": "Birthday, holidays, or a thank-you",
+    "priceBand": "From a handwritten note to a prepaid outing",
+    "tags": [
+      "family gifts",
+      "sister-in-law gifts",
+      "thoughtful gifts"
+    ],
+    "researchRun": "20261212-gifts-for-your-sister-in-law-873009a5",
+    "evidenceScore": 80,
+    "evidenceMode": "desk_research",
+    "featured": false,
+    "affiliateDisclosure": false,
+    "readerFormat": "recipient-specialty-v1",
+    "readerIntro": {
+      "lead": "If you know someone well enough to remember what she was excited about last time you talked, start there.",
+      "giftIdea": "Pick a small gift that fits a routine she enjoys or makes it easier to do something she already wants to try.",
+      "bodyPlacement": "before-products"
+    },
+    "specialtyLens": {
+      "generalPurpose": "They may already have a favorite notebook, coaching app or way to plan a practice.",
+      "specialty": "A lunch near the gym or a free afternoon gives her time to spend as she likes.",
+      "signal": "Look for the scraps she uses to draw drills, the kind of notes she keeps at work, or what she says she’d do with a free afternoon."
+    },
+    "products": [],
+    "pairs": [],
+    "visual": {
+      "styleVersion": "gift-thread-editorial-cartoon-v1.0",
+      "generator": "openai-built-in-imagegen",
+      "rightsPosture": "founder-approved-original-ai-generated",
+      "hero": {
+        "id": "coach-on-the-bench",
+        "src": "/blog-images/gifts-for-your-sister-in-law/hero.webp",
+        "alt": "A volleyball coach sketches in a notebook beside a ball on the gym bench.",
+        "caption": "A few minutes watching how she plans practice can tell you whether she’d use a new notebook."
+      },
+      "scenes": [
+        {
+          "id": "coach-on-the-bench",
+          "src": "/blog-images/gifts-for-your-sister-in-law/hero.webp",
+          "alt": "A volleyball coach sketches in a notebook beside a ball on the gym bench.",
+          "caption": "A few minutes watching how she plans practice can tell you whether she’d use a new notebook."
+        }
+      ],
+      "productSceneIds": {},
+      "pairSceneIds": {}
+    },
+    "contentHtml": "<h2>What this gift actually is</h2>\n<p>Say your sister-in-law is an engineer, coaches volleyball and has two kids around four and seven. I can picture myself buying her a volleyball mug. I can also picture her opening it, smiling politely and wondering which one of the other volleyball mugs has to go.</p>\n<p>I’d start with one question. <strong>If Saturday’s tournament got canceled, what would she be excited to do instead?</strong> If she’d head straight for a pottery class, help her get there. If she’d go right back to the gym to work on a tricky rotation, the coaching gift is still in play.</p>\n<p>And if she asked for something specific, believe her. <a href=\"https://www.gsb.stanford.edu/insights/give-them-gift-theyre-expecting\">Research on gift requests</a> found that recipients appreciated getting what they asked for more than givers expected.</p>\n<h2>How it fits into their real life</h2>\n<table>\n<thead>\n<tr>\n<th>What you’ve noticed</th>\n<th>Gift I’d consider</th>\n<th>What I’d check first</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>She draws rotations or drills on scraps of paper at volleyball practice</td>\n<td><strong>A dry-erase volleyball court clipboard.</strong> Look for a court diagram and a clip for her practice sheet if she likes to carry both</td>\n<td>Does the team already supply one? If she uses an app for everything, ask what she actually wishes she had courtside</td>\n</tr>\n<tr>\n<td>She’s at the gym most weekends and squeezes lunch between matches</td>\n<td>A gift card for the coffee or lunch spot she already uses near the gym, with a note for her next tournament day</td>\n<td>Make sure it’s somewhere she can get in and out during a break</td>\n</tr>\n<tr>\n<td>She works as an engineer and fills pages with sketches or notes</td>\n<td><strong>A lay-flat notebook</strong> in the ruling she already reaches for, with an inside-cover note from you</td>\n<td>See whether she uses graph, dot-grid, or plain paper. If she works digitally, follow a clue from outside work instead</td>\n</tr>\n<tr>\n<td>She wants an afternoon to herself and has a preschooler and an early-elementary kid</td>\n<td><strong>A specific two-hour window of help</strong>, if you’re already someone she trusts with the kids. Offer to take them to their usual park while she does whatever she wants</td>\n<td>Ask her first, offer two actual dates, and let her decide how she’d like to use the time</td>\n</tr>\n<tr>\n<td>She lights up talking about taking the kids somewhere together</td>\n<td>Admission for her and the kids to a place she already wants to visit</td>\n<td>Check the actual ticket age bands, what both kids would enjoy there, and whether an extra adult ticket would help</td>\n</tr>\n<tr>\n<td>She mentioned a pottery, printmaking, or cooking workshop</td>\n<td>Flexible credit for that specific class</td>\n<td>Check dates and supplies, and avoid making her arrange childcare just to use a surprise booking</td>\n</tr>\n</tbody></table>\n<p>For the volleyball coach, the clue is that she already sketches plays or drills and could use a reusable court diagram. USA Volleyball includes practice planning and rotations in its coaching curriculum. <a href=\"https://usavolleyball.org/resources-for-coaches/coach-academy/\">USA Volleyball Coach Academy</a></p>\n<p>If you barely know her and she’s hosting, a short thank-you and a small gift she can put down while she greets everyone are enough. <a href=\"https://emilypost.com/advice/should-i-bring-a-hostess-gift\">Emily Post’s advice for guests</a> also works for <a href=\"/blog/gifts-for-your-sister-in-laws-parents\">a first dinner with her parents</a>.</p>\n<p>A workshop is an especially good option when she’s already curious about the subject. Research on experiential gifts found that recipients could feel closer to the giver after an experience, including when they did it on their own. Give her room to decide whether she wants company. <a href=\"https://www.anderson.ucla.edu/sites/default/files/documents/areas/fac/marketing/mogilner/Chan%20Mogilner%20JCR%202016%20Experiential%20Gifts.pdf\">UCLA Anderson</a></p>\n<h2>What they may already have</h2>\n<p>A coach may already have the board she likes, and an engineer may do all her sketching on a tablet. If you can’t name the thing your gift would help her do, let that send you back to something she’s actually mentioned. A credit for her favorite bookshop is a good gift when you can name the shop.</p>\n<h2>What the specialty gift adds</h2>\n<p>A notebook can feel surprisingly personal if you noticed she turns every page sideways to sketch. Choose one that lies open in that position and put your note on a loose card so the first page stays hers.</p>\n<p>For the afternoon off, the useful part is making the plan yourself. Pick the park, check the hours and offer to handle the trip. If she’d love to come along, take the hint and make it a day together.</p>\n<h2>Why this feels thoughtful</h2>\n<p>I’d write the card the way I’d say it to her. For the coach, “You made me laugh telling me how many times you drew that drill. This one’s for the next time.” For the afternoon off, “I can take the kids to the park Saturday or Sunday if you’d enjoy a couple of hours to yourself. I’ll handle getting us there and back.” One gift can be enough.</p>\n<p>If the thing she keeps bringing up is a big family trip, follow that clue instead. For a wildlife cruise, here’s <a href=\"/blog/alaska-cruise-binoculars\">how I’d choose between 8× and 10× binoculars</a>.</p>\n<h2>Before you order</h2>\n<ul>\n<li>Match the spend to your family’s usual exchange. If there’s a cap, keep the gift within it.</li>\n<li>For a class, check the schedule, travel, and any extra cost before buying. Gift research suggests recipients give ease of use more weight than givers often do. <a href=\"https://academic.oup.com/jcr/article-abstract/41/1/169/1810280\">Journal of Consumer Research</a></li>\n<li>For a gift card, buy from a seller you trust, check redemption terms, and keep the receipt. <a href=\"https://consumer.ftc.gov/consumer-alerts/2019/12/tips-holiday-gift-card-shopping\">Federal Trade Commission</a></li>\n<li>For a membership, ask whether she already has one and check when it starts. Some venues activate gifts on redemption, while others start the clock on purchase. <a href=\"https://www.dallasarboretum.org/support/gift-membership/\">Dallas Arboretum</a> · <a href=\"https://www.fernbankmuseum.org/membership/member-faqs/\">Fernbank Museum</a></li>\n<li>If a shared photo is the better clue, give her a small print and leave the original with its owner. <a href=\"https://guides.loc.gov/family-history-for-kids/preservation\">Library of Congress</a> · <a href=\"https://www.archives.gov/preservation/family-archives/digitizing\">National Archives</a></li>\n</ul>\n"
+  },
+  {
+    "slug": "gifts-for-your-sister-in-laws-parents",
+    "title": "What to Give Your Sister-in-Law’s Parents, From the First Dinner On",
+    "description": "Find a modest host gift, a shared outing, or a keepsake for your sister-in-law’s parents based on how well you know them.",
+    "publishDate": "2026-12-15T00:00:00.000Z",
+    "updatedDate": "2026-12-15T00:00:00.000Z",
+    "status": "publication_ready",
+    "audience": "Someone shopping for a sister-in-law’s parents, including when meeting them for the first time",
+    "occasion": "First meeting, holiday visit, or thank-you for hosting",
+    "priceBand": "From a handwritten note to a prepaid outing",
+    "tags": [
+      "family gifts",
+      "sister-in-law gifts",
+      "thoughtful gifts"
+    ],
+    "researchRun": "20261212-gifts-for-your-sister-in-laws-parents-32a0e905",
+    "evidenceScore": 80,
+    "evidenceMode": "desk_research",
+    "featured": false,
+    "affiliateDisclosure": false,
+    "readerFormat": "recipient-specialty-v1",
+    "readerIntro": {
+      "lead": "If you know someone is welcoming you into their home, a small gift and a specific thank-you are a good place to start.",
+      "giftIdea": "Give the household one easy thing to enjoy, or choose a shared outing if you already know how they like to spend time together.",
+      "bodyPlacement": "before-products"
+    },
+    "specialtyLens": {
+      "generalPurpose": "They may already have a full cupboard and a Saturday breakfast ritual they love.",
+      "specialty": "An invitation back to their favorite place gives you an easy way to thank them for making you welcome.",
+      "signal": "Look for a favorite place they go together, a visit you want to thank them for, or a shared day they still talk about."
+    },
+    "products": [],
+    "pairs": [],
+    "visual": {
+      "styleVersion": "gift-thread-editorial-cartoon-v1.0",
+      "generator": "openai-built-in-imagegen",
+      "rightsPosture": "founder-approved-original-ai-generated",
+      "hero": {
+        "id": "thank-you-at-the-door",
+        "src": "/blog-images/gifts-for-your-sister-in-laws-parents/hero.webp",
+        "alt": "A guest offers a small envelope tied with a gold ribbon to an older couple at their front door.",
+        "caption": "A small thank-you leaves your hosts free to welcome you in."
+      },
+      "scenes": [
+        {
+          "id": "thank-you-at-the-door",
+          "src": "/blog-images/gifts-for-your-sister-in-laws-parents/hero.webp",
+          "alt": "A guest offers a small envelope tied with a gold ribbon to an older couple at their front door.",
+          "caption": "A small thank-you leaves your hosts free to welcome you in."
+        }
+      ],
+      "productSceneIds": {},
+      "pairSceneIds": {}
+    },
+    "contentHtml": "<h2>What this gift actually is</h2>\n<p>Picture the first dinner with your sister-in-law’s parents. You’re at the front door rehearsing their names, wondering whether everyone takes their shoes off, and holding a little gift bag like it contains your references.</p>\n<p>My rule for a first visit is simple. If they need to find a vase, clear the counter or change the menu before they can say hello, I’ve given them a job. A card that says “Thanks for having us” is plenty to hand someone who’s trying to get dinner on the table. If your sister-in-law says her parents spend every Saturday at the same market, a small gift card for that market gives you something easy to say when you hand it over. Emily Post recommends a small, easy-to-receive gift when you bring one for a host. <a href=\"https://emilypost.com/advice/should-i-bring-a-hostess-gift\">Emily Post</a></p>\n<p>If you’re wondering how much to spend, <a href=\"https://www.gsb.stanford.edu/faculty-research/publications/money-cant-buy-love-asymmetric-beliefs-about-link-between-gift-price\">three studies on gift prices</a> found that givers expected a more expensive gift to earn more appreciation. Recipients didn’t report that pattern. I’d follow the family’s usual range.</p>\n<p>If you’ve been seeing them for years, you can pick something tied to a conversation you’ve already had. I’d ask your sister-in-law, “Where do your parents actually go when they have an afternoon together?” A favorite lunch spot is a better lead than a vague “they like restaurants.”</p>\n<h2>How it fits into their real life</h2>\n<table>\n<thead>\n<tr>\n<th>The occasion or clue</th>\n<th>Gift to consider</th>\n<th>What to check</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>They invited you for dinner and you’re meeting for the first time</td>\n<td>A handwritten card with a brief thank-you. If your sister-in-law mentions a market they love, a small gift card there is an easy addition</td>\n<td>Ask about any household gift customs and keep the gesture modest</td>\n</tr>\n<tr>\n<td>They have a favorite breakfast or lunch spot</td>\n<td>Credit for a meal at their usual restaurant</td>\n<td>Look at a current menu and choose an amount that can cover a normal visit for both</td>\n</tr>\n<tr>\n<td>They already spend weekends at a garden or museum</td>\n<td>A day pass for two, or a membership if they visit repeatedly</td>\n<td>Ask whether they already hold passes and confirm the gift covers both people</td>\n</tr>\n<tr>\n<td>You see them often and have a photo from a day they remember fondly</td>\n<td>One small print with the place and date on a separate note</td>\n<td>Choose a photo both would enjoy and get permission from whoever took it</td>\n</tr>\n<tr>\n<td>They hosted you and you’ll be back in town</td>\n<td>Offer to take them to lunch on a date you arrange together</td>\n<td>Offer two dates and let them choose the location</td>\n</tr>\n</tbody></table>\n<h2>What they may already have</h2>\n<p>If you’ve had dinner there before, the best clue may be what they did after the plates were cleared. Did they pull out the family albums? Was there a lively debate about where to get pancakes on Sunday? A reprint or a breakfast invitation can pick up that conversation. They may already have a household full of serving pieces, frames, and souvenirs. Ask before buying something that needs a spot on a wall or shelf. A modest card can make more sense if you know the occasion and have very little information about their preferences.</p>\n<h2>What the specialty gift adds</h2>\n<p>A meal at their usual place works because it fits a day they already know how to enjoy. A garden pass opens up an actual visit, especially if you can pick a place near home and leave the date flexible. The tradeoff is logistics. At the Dallas Arboretum, a gift membership starts when the recipient activates it. At Fernbank, the clock starts when you pay. If they’ll be away all winter, that difference matters. Check the exact venue’s terms and compare the cost with a single visit for two. <a href=\"https://www.dallasarboretum.org/support/gift-membership/\">Dallas Arboretum</a> · <a href=\"https://www.fernbankmuseum.org/membership/member-faqs/\">Fernbank Museum</a></p>\n<p>A shared experience can be personal even when the recipients take it on their own. Research on gift exchanges found that experiential gifts could strengthen relationships without the giver joining in. <a href=\"https://www.anderson.ucla.edu/sites/default/files/documents/areas/fac/marketing/mogilner/Chan%20Mogilner%20JCR%202016%20Experiential%20Gifts.pdf\">UCLA Anderson</a></p>\n<h2>Why this feels thoughtful</h2>\n<p>For a first meeting, I’d bring the short card and save the longer note for after dinner, when I have something real to thank them for. “Thank you for including us in dinner. I loved hearing how you started the garden” gives the card a reason to exist. If that’s the only thing you know for sure, one gift can be enough. If you choose a family photo, give them a copy so the original stays where it belongs. <a href=\"https://guides.loc.gov/family-history-for-kids/preservation\">Library of Congress</a> · <a href=\"https://www.archives.gov/preservation/family-archives/digitizing\">National Archives</a></p>\n<p>If you’re also shopping for the person who introduced you, here’s <a href=\"/blog/gifts-for-your-sister-in-law\">how I’d choose a gift for your sister-in-law</a>.</p>\n<h2>Before you order</h2>\n<ul>\n<li>Address both people by name if the gift is for both. If a pastime belongs mainly to one of them, choose a shared alternative or write the card to the person you meant to thank.</li>\n<li>Check travel, reservation requirements, walking distance, and places to sit along the route. Gift recipients can place more weight on ease of use than givers do. <a href=\"https://academic.oup.com/jcr/article-abstract/41/1/169/1810280\">Journal of Consumer Research</a></li>\n<li>Buy a gift card from a seller you trust, confirm any location restrictions, and keep the receipt. <a href=\"https://consumer.ftc.gov/consumer-alerts/2019/12/tips-holiday-gift-card-shopping\">Federal Trade Commission</a></li>\n<li>Match the gift to the invitation. For a first visit, a short note in their preferred language, if you can write it accurately, can be more personal than a large package.</li>\n</ul>\n"
   },
   {
     "slug": "how-we-research-gifts",
@@ -1132,6 +1326,118 @@ export const ARTICLES: readonly Article[] = [
     "contentHtml": "<h2>What this gift actually is</h2>\n<p>This gift starts with one ordinary family photograph and one person who already enjoys talking about it. A small deck supplies a gentle question. A photo page or envelope keeps the names, date, place, or meaning that the storyteller wants saved with the picture.</p>\n<p>It is not a request to write a life story, scan an album, or complete a family tree. It is one photo, one willing story, and one caption that leaves the original photograph unchanged.</p>\n<h2>How it fits into their real life</h2>\n<p>This idea fits someone who already points to people in old photos, corrects family names, or tells the story behind a familiar picture. It works best when conversation comes naturally but the useful details are not written down.</p>\n<p>It is a good fit if:</p>\n<ul>\n<li>they already volunteer family stories;</li>\n<li>they would enjoy one short conversation rather than a large writing project;</li>\n<li>the exact photograph and topic feel comfortable to them; and</li>\n<li>no one has already saved the same information in a system they like.</li>\n</ul>\n<p>Ask first: <strong>“Would you enjoy choosing one photo and telling me the story behind it?”</strong> If they hesitate, do not turn the idea into a surprise activity.</p>\n<h2>What they may already have</h2>\n<p>They may already keep photographs in an album, box, or digital library. They may also tell family stories easily without a card. A working storage system does not need to be replaced, and a natural conversation does not need to be made more formal.</p>\n<p>Look at what is actually missing. If the photograph is already stored safely but its names are not written down, a separate caption may be enough. If the story comes easily but the photograph needs professional assessment, skip the holder. If both parts already work, do not add another system.</p>\n<h2>What the specialty gift adds</h2>\n<p>A conversation card adds one gentle way to begin. A caption page or paper envelope adds a separate place for the names, date, location, or meaning the storyteller approves. The specialty items support one photograph; they do not replace an album, box, digital library, or conversation habit that already works.</p>\n<h3>Ask permission before choosing the story</h3>\n<p>Oral-history guidance treats permission as ongoing. Explain the simple plan, let the storyteller approve or replace the question, and agree on who may read the caption. Ask privately whether the exact person and photo are welcome. Do not assume that grief, estrangement, family conflict, identity, or another sensitive subject is safe to discuss.</p>\n<p>Listening does not automatically include permission to record or share. Do not record, upload, publish, or send the story to other people unless the storyteller separately agrees (<a href=\"https://oralhistory.org/informed-consent/\">Oral History Association consent guidance</a>, <a href=\"https://oralhistory.org/best-practices/\">Oral History Association best practices</a>, <a href=\"https://siarchives.si.edu/history/how-do-oral-history\">Smithsonian Institution Archives</a>).</p>\n<p>The two card decks are in English. Make sure the recipient can read the chosen question comfortably, or ask whether they would like you to read it aloud.</p>\n<h3>Check the photograph before choosing a holder</h3>\n<p>For an ordinary, stable 4x6 print, a separate caption page or paper envelope can keep information nearby without changing the picture. The Library of Congress recommends labeling the photo&#39;s housing rather than putting sticky notes, pressure-sensitive tape, or glue on the photograph itself (<a href=\"https://www.loc.gov/preservation/care/photo.html\">Library of Congress</a>).</p>\n<p>Stop if the photograph is flaking, damp, stuck to something, unusually valuable, made on glass or metal, or could be an old nitrate or acetate negative. Plastic can create static or humidity problems for some materials. Those photographs need advice from a qualified conservator, not a guess from a gift guide (<a href=\"https://www.loc.gov/preservation/care/photolea.html\">Library of Congress photo-care leaflet</a>, <a href=\"https://www.nedcc.org/free-resources/preservation-leaflets/5.-photographs/5.5-storage-enclosures-for-photographic-materials\">NEDCC</a>).</p>\n<p>“Passed the Photographic Activity Test” means the manufacturer says the storage material passed a test for interactions with photographic materials. It does not make every enclosure right for every photograph. Size, condition, photo type, humidity, and viewing habits still matter.</p>\n<h3>Choose the prompt and holder</h3>\n<p>Choose <strong>What&#39;s Your Story? Memory Sharing Game</strong> when a general question about memories is more natural than a grandparent label. It includes 140 physical prompts and needs no app or account. Some cards cover emotional topics, including childhood heartbreak, so choose a light one together instead of drawing at random (<a href=\"https://www.chroniclebooks.com/products/whats-your-story-memory-sharing-game\">Chronicle Books</a>).</p>\n<p>Pair it with <strong>Archival Methods Caption Pocket 4x6 Photo Pages</strong> only for stable 4x6 prints and when the recipient has a compatible three-ring binder. The page keeps the caption in a separate center pocket where it can be read beside the photograph (<a href=\"https://www.archivalmethods.com/product/caption-pocket-4x6-photo-page\">Archival Methods</a>).</p>\n<p>Choose <strong>Meaningful Conversations with My Grandparents</strong> only when the person welcomes being approached as a grandparent. Its questions cover memories, work, travel, relationships, values, and interests, and it works without the companion journals. Preview sensitive topics such as regrets or relationship advice together (<a href=\"https://www.penguinrandomhouse.com/books/723772/meaningful-conversations-with-my-grandparents-100-interactive-conversation-cards-for-families-by-korie-herold/\">Penguin Random House</a>).</p>\n<p>Pair it with <strong>Gaylord Unbuffered Paper Photo and Negative Envelopes</strong> for one ordinary stable print up to 4x6 when opaque storage is welcome. The envelope has a non-adhesive flap and places for date, subject, and location on the outside. Use one envelope for one photograph or a very small related set so the caption stays clear (<a href=\"https://www.gaylord.com/Preservation/Photo%2C-Print-%26-Art-Preservation/Envelopes%2C-Sleeves-%26-Protectors/Unbuffered-Paper-Photo-%26-Negative-Envelopes-%2825-Pack%29/p/AP\">Gaylord Archival</a>).</p>\n<p>The <strong>Print File PFF46 FoldFlap Sleeve</strong> is a standalone clear-sleeve option for a stable 4x6 print that is handled often. It has no caption pocket, so keep the story in a separate numbered paper list rather than placing a loose note against the photograph (<a href=\"https://www.printfile.com/product/4x6-foldflap-bopp/\">Print File</a>).</p>\n<h2>Why this feels thoughtful</h2>\n<p>The conversation card says, “I want to hear this.” The photo holder says, “I want the names and meaning to stay with the picture.” The products do different jobs, and either can still be useful alone.</p>\n<p>More importantly, the gift says: <strong>I noticed that this photograph matters to you. Would you like to tell me one part of it?</strong> The storyteller remains in control of the topic, the words that are kept, and who gets to read them.</p>\n<p>One gift can be enough. Give only the cards if the photograph is not ready for a new holder. Give only the caption page or envelope if stories already come naturally. The pair is useful only when both needs are real.</p>\n<p>A first session can be simple:</p>\n<ol>\n<li>Choose one ordinary photo they already enjoy discussing.</li>\n<li>Show them one light question before asking it.</li>\n<li>Let them change the question, skip it, or stop.</li>\n<li>Listen for about ten minutes without recording by default. StoryCorps recommends planning questions, sharing them ahead of time, and letting the storyteller lead (<a href=\"https://storycorps.org/participate/tips-for-a-great-conversation/\">StoryCorps</a>).</li>\n<li>Ask which names, date, place, relationship, or short sentence may be kept.</li>\n<li>Write that information on the separate caption card or outside of the envelope—not on the photograph.</li>\n</ol>\n<h2>Before you order</h2>\n<ul>\n<li>Confirm that the storyteller wants the conversation and the exact topic.</li>\n<li>Agree on whether anything may be recorded, shared, or read by others.</li>\n<li>Check that the photograph is an ordinary, stable print in the correct size.</li>\n<li>Never trim, tape, glue, or attach a sticky note to the original.</li>\n<li>Make sure a three-ring binder is available for the caption pages.</li>\n<li>Decide whether clear or opaque storage fits how the recipient likes to view photos.</li>\n<li>Recheck product materials, package contents, stock, seller, and return terms.</li>\n<li>Ask a qualified conservator about unusual, fragile, stuck, flaking, damp, or valuable originals.</li>\n</ul>\n<p>This guide is based on product information, preservation guidance, independent sources, and public discussions. We did not physically test these products, and this is not a conservation assessment. Every product link is an ordinary, unpaid link; no affiliate program is enabled for this article.</p>\n"
   },
   {
+    "slug": "phone-birdwatching-gifts",
+    "title": "Birdwatching Gifts That Put the View on Their Phone",
+    "description": "Compare a clip-on adapter, a spotting scope kit, and a wireless smart scope for someone who would rather watch birds on a screen.",
+    "publishDate": "2026-12-15T00:00:00.000Z",
+    "updatedDate": "2026-12-15T00:00:00.000Z",
+    "status": "publication_ready",
+    "audience": "Someone shopping for a birdwatcher who prefers a screen to an eyepiece",
+    "occasion": "Holiday, birthday, or retirement",
+    "priceBand": "From a modest accessory to a premium device",
+    "tags": [
+      "birdwatching gifts",
+      "spotting scopes",
+      "phone adapters"
+    ],
+    "researchRun": "20261212-phone-birdwatching-gifts-c2bb1950",
+    "evidenceScore": 76,
+    "evidenceMode": "desk_research",
+    "featured": false,
+    "affiliateDisclosure": false,
+    "readerFormat": "recipient-specialty-v1",
+    "readerIntro": {
+      "lead": "If you know someone who points out birds across the pond but finds binocular eyepieces awkward, give them a way to bring the view onto a screen they already use.",
+      "giftIdea": "Choose a phone-mounted optic for a favorite viewpoint or a wireless scope if they want to hold the screen separately.",
+      "bodyPlacement": "before-products"
+    },
+    "specialtyLens": {
+      "generalPurpose": "They may already have binoculars and a phone camera, so start by checking what can be reused.",
+      "specialty": "The phone screen shows the magnified scene as it happens, so the recipient can look at a familiar display from a position they choose.",
+      "signal": "Look for the person who keeps pointing out birds in the same distant trees or across the same stretch of water."
+    },
+    "products": [
+      {
+        "id": "celestron-landscout-52422",
+        "name": "Celestron LandScout 12–36×60 kit, 52422",
+        "merchant": "Celestron",
+        "url": "https://www.celestron.com/products/landscout-12-36x60mm-angled-zoom-spotting-scope-with-table-top-tripod-and-smartphone-adapter",
+        "affiliate": false,
+        "priceBand": "Tabletop scope kit",
+        "whyItFits": "What it is: a tabletop scope with a holder that lets someone watch a faraway bird on their phone from a favorite porch seat.",
+        "drawback": "The scope needs steady support and manual aiming. Its closest focus is about 33 feet.",
+        "editorialScore": 85,
+        "evidenceConfidence": 81,
+        "claimIds": [
+          "landscout-kit",
+          "landscout-focus",
+          "optical-preview"
+        ]
+      },
+      {
+        "id": "celestron-nexyz-81055",
+        "name": "Celestron NexYZ 3-Axis Smartphone Adapter",
+        "merchant": "Celestron",
+        "url": "https://www.celestron.com/products/nexyz-3-axis-universal-smartphone-adapter",
+        "affiliate": false,
+        "priceBand": "Adapter only",
+        "whyItFits": "What it is: a three-axis phone clamp for someone who likes their current binoculars or scope and would enjoy sharing a live view.",
+        "drawback": "Check phone and eyepiece fit. Alignment takes practice.",
+        "editorialScore": 83,
+        "evidenceConfidence": 80,
+        "claimIds": [
+          "adapter-fit",
+          "adapter-effort",
+          "optical-preview"
+        ]
+      },
+      {
+        "id": "dwarflab-dwarf-3",
+        "name": "DWARFLAB DWARF 3",
+        "merchant": "DWARFLAB",
+        "url": "https://dwarflab.com/products/dwarf-3-smart-telescope",
+        "affiliate": false,
+        "priceBand": "Premium smart scope",
+        "whyItFits": "What it is: a smart telescope that sends the view to a separate screen for a birder who enjoys learning app controls.",
+        "drawback": "Initial activation needs internet access and the app takes time to learn.",
+        "editorialScore": 76,
+        "evidenceConfidence": 76,
+        "claimIds": [
+          "dwarf-view",
+          "dwarf-connect",
+          "dwarf-effort"
+        ]
+      }
+    ],
+    "pairs": [],
+    "visual": {
+      "styleVersion": "gift-thread-editorial-cartoon-v1.0",
+      "generator": "openai-built-in-imagegen",
+      "rightsPosture": "founder-approved-original-ai-generated",
+      "hero": {
+        "id": "pond-heron-screen",
+        "src": "/blog-images/phone-birdwatching-gifts/hero.webp",
+        "alt": "A woman watches a heron on a phone mounted to a spotting scope on her patio table.",
+        "caption": "A steady table can turn a familiar view of the pond into a place to watch birds together."
+      },
+      "scenes": [
+        {
+          "id": "pond-heron-screen",
+          "src": "/blog-images/phone-birdwatching-gifts/hero.webp",
+          "alt": "A woman watches a heron on a phone mounted to a spotting scope on her patio table.",
+          "caption": "A steady table can turn a familiar view of the pond into a place to watch birds together."
+        }
+      ],
+      "productSceneIds": {
+        "celestron-landscout-52422": "pond-heron-screen",
+        "celestron-nexyz-81055": "pond-heron-screen",
+        "dwarflab-dwarf-3": "pond-heron-screen"
+      },
+      "pairSceneIds": {}
+    },
+    "contentHtml": "<p>When I picture shopping for my mom, I picture the heron across the pond. She’s already found it. The question is whether she can enjoy watching it without spending the next five minutes lining up two eyepieces. For someone who watches from a porch, picnic table, or favorite overlook, a <strong>spotting scope kit with a phone holder</strong> is where I’d start. If they want to sit back with the phone in their hands, look at a <strong>wireless smart scope</strong>.</p>\n<p>These are researched recommendations based on manufacturer documentation and independent reviews. We haven’t tested these setups ourselves.</p>\n<h2>What this gift actually is</h2>\n<p>There are two ways to get a live magnified view. A phone adapter holds the phone’s camera over one eyepiece of a binocular or spotting scope. Open the regular Camera app and the preview becomes the viewfinder. This setup is often called <em>digiscoping</em>. A wireless smart scope has its own cameras and sends a live view to the phone through an app. <a href=\"https://www.audubon.org/magazine/digiscoping-gear\">Audubon’s guide to digiscoping</a> · <a href=\"https://help.dwarflab.com/docs/DWARF-3-Smart-Telescope-User-Manual-Part1-App-Interface-Introduction\">DWARF 3 user manual</a></p>\n<h2>How it fits into their real life</h2>\n<table>\n<thead>\n<tr>\n<th>Where they watch</th>\n<th>Gift to consider</th>\n<th>What they’ll do to get the view</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>A porch table or overlook with birds across the water</td>\n<td>Celestron LandScout 12–36×60 kit</td>\n<td>Mount the phone, aim and focus the scope, and watch in the Camera app.</td>\n</tr>\n<tr>\n<td>A regular spot where they already have compatible binoculars or a scope</td>\n<td>Celestron NexYZ phone adapter</td>\n<td>Clamp onto one eyepiece and line up the phone camera. A steady support makes the setup more practical.</td>\n</tr>\n<tr>\n<td>A spot where they want to hold the screen separately</td>\n<td>DWARFLAB DWARF 3</td>\n<td>Connect the phone, point the scope roughly toward the bird, and frame it in the app.</td>\n</tr>\n<tr>\n<td>A backyard where most birds visit one perch</td>\n<td>A camera feeder such as Birdbuddy</td>\n<td>Mount and maintain the feeder, then check visits in the app. Confirm live-stream access for a new account if that’s the feature they want.</td>\n</tr>\n</tbody></table>\n<h3>Best starting point for distant birds at a regular spot</h3>\n<p>The <strong>Celestron LandScout 12–36×60 kit, model 52422</strong>, comes with an angled spotting scope, tabletop tripod, and phone adapter. Give it to someone who has a sturdy table or bench with a view they already enjoy. Start at 12× to find the bird in the wider field, then zoom in once it settles. The phone stays attached, and the scope needs manual aiming and focusing. Its listed closest focus is about 33 feet. If the feeder is 15 feet from the kitchen window, skip this kit for that spot. <a href=\"https://www.celestron.com/products/landscout-12-36x60mm-angled-zoom-spotting-scope-with-table-top-tripod-and-smartphone-adapter\">Celestron kit and specifications</a> · <a href=\"https://www.bhphotovideo.com/c/product/1493237-REG/celestron_52422_landscout_12_36x60_spotting_scope.html/reviews\">B&amp;H kit listing</a></p>\n<h3>Best if they already own compatible optics</h3>\n<p>The <strong>Celestron NexYZ</strong> is a clamp with three adjustment knobs for lining up the phone camera with an eyepiece. It makes sense when they already have an optic they like and can steady it. For binocular use, compare the manufacturer’s standard 35–60 mm eyepiece diameter and 65–90 mm phone width with the actual setup before ordering. An independent reviewer found the mount sturdy and precise, with an alignment learning curve. <a href=\"https://www.celestron.com/products/nexyz-3-axis-universal-smartphone-adapter\">Celestron adapter</a> · <a href=\"https://www.digitalcameraworld.com/reviews/celestron-nexyz-3-axis-universal-smartphone-adapter-review\">Digital Camera World review</a></p>\n<h3>Best if the screen needs to stay in their hands</h3>\n<p>The <strong>DWARFLAB DWARF 3</strong> is the premium choice here. Its daytime mode offers wide and telephoto views. Once a bird is in frame, the recipient can select it in the app for tracking. The scope supports a direct Wi-Fi connection, useful away from home, and initial activation and firmware updates need internet access. Check whether the package includes a stand or plan to use a stable surface. It makes sense for someone who would enjoy learning the controls and using them regularly. <a href=\"https://help.dwarflab.com/docs/DWARF-3-Smart-Telescope-User-Manual-Part1-App-Interface-Introduction\">DWARF 3 manual</a> · <a href=\"https://help.dwarflab.com/docs/Trouble-Shooting-Guide-For-DWARF-3-Users\">Connection and setup FAQ</a> · <a href=\"https://www.space.com/stargazing/skywatching-kit/dwarflab-dwarf-3-smart-telescope-review\">Space.com review</a></p>\n<h3>When a feeder camera is a different gift</h3>\n<p>A <strong>Birdbuddy camera feeder</strong> puts the camera at the perch. That’s a different gift for someone who would enjoy seeing which birds come to their yard over breakfast. It requires a place to mount the feeder and someone who wants to refill and <a href=\"https://support.mybirdbuddy.com/hc/en-us/articles/4403609390737-Cleaning-and-maintaining-your-Birdbuddy-Pro-feeder\">clean it</a>. Check <a href=\"https://support.mybirdbuddy.com/hc/en-us/articles/4404418339985-Connectivity-and-Wi-Fi-requirements\">Wi-Fi requirements for the model</a> at the mounting spot and confirm the gift recipient’s live-view eligibility before ordering. <a href=\"https://support.mybirdbuddy.com/hc/en-us/articles/24282718966033-Birdbuddy-Live\">Birdbuddy Live</a> · <a href=\"https://support.mybirdbuddy.com/hc/en-us/articles/31848755922705-The-Birdbuddy-Membership\">Birdbuddy membership and live-stream access</a> · <a href=\"https://www.wired.com/review/bird-buddy/\">WIRED review</a></p>\n<h2>What they may already have</h2>\n<p>Start with what they reach for now. If their phone’s camera already gives them a usable view at the distance they care about, try watching together from that spot first. If they own a scope that mostly stays in the closet because they dislike using its eyepiece, measure it for an adapter before shopping for another scope.</p>\n<h2>What the specialty gift adds</h2>\n<p>The most useful upgrade depends on where they want their screen. A clip-on holder uses the optics they already own. A scope kit gives them a dedicated place to watch from. A wireless scope lets them hold the screen in a position they choose. A camera feeder gives them a view of one place without having to aim anything each time.</p>\n<h2>Why this feels thoughtful</h2>\n<p>You’re giving them another way to spend time with something they already notice. <strong>One gift is enough.</strong> The part I’d add is a first outing together. Pick a familiar spot, aim at a fence post to practice lining up the image, then see what lands nearby. A note could be as simple as, “For the birds you always spot before the rest of us. Let’s try it at the pond together.”</p>\n<p>If they’d prefer to walk around with binoculars and only occasionally attach a phone, see <a href=\"/blog/alaska-cruise-binoculars\">the Alaska cruise binocular guide</a>.</p>\n<h2>Before you order</h2>\n<ul>\n<li><strong>Check the usual viewing distance.</strong> Estimate how far away their favorite birds sit. Pay attention to minimum focus for close feeders and expect more aiming at higher zoom.</li>\n<li><strong>Check how they want to hold the screen.</strong> A clipped phone moves with the scope. If they want a separate handheld screen, check the app and direct connection before buying. If a phone screen already feels small for them, confirm tablet support for the exact setup.</li>\n<li><strong>Check the actual hardware.</strong> For a clamp, measure the phone with its case and the eyepiece’s outside diameter. For a scope kit, make sure there’s a sturdy surface at a comfortable height.</li>\n<li><strong>Try the first setup together.</strong> Test the screen outdoors for glare, practice on a stationary object, and confirm they can repeat the steps comfortably while there’s still time for an exchange.</li>\n</ul>\n"
+  },
+  {
     "slug": "puzzle-board-sorting-tray-gift-pairs",
     "title": "Gifts for a Puzzle Lover Who Needs the Table Back",
     "description": "A puzzle case protects the unfinished picture. Sorting trays keep the loose pieces organized. Together, they let a puzzle lover pause without starting over.",
@@ -2086,10 +2392,10 @@ export const ARTICLES: readonly Article[] = [
 ];
 
 export const OPERATIONS: Operations = {
-  "generatedAt": "2026-11-07T23:58:13.560Z",
+  "generatedAt": "2026-12-16T02:20:26.285Z",
   "founderAgenda": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-11-07T23:58:13.560Z",
+    "generatedAt": "2026-12-16T02:20:26.285Z",
     "posture": "founder_decisions_required",
     "primaryDecisionId": "review-release-candidate",
     "profitabilityEvidence": "unknown_until_aggregate_measurement",
@@ -2102,12 +2408,12 @@ export const OPERATIONS: Operations = {
         "horizon": "now",
         "category": "release",
         "title": "Review the first accountable Angular release",
-        "recommendation": "Review publication-set-d8d46c1e7efbad7f as the first founder-controlled Firebase release candidate.",
+        "recommendation": "Review publication-set-5ca7a0b4a38a0811 as the first founder-controlled Firebase release candidate.",
         "decisionQuestion": "Does this exact content set represent the site you want readers to see first?",
         "rationale": "The research and release machinery cannot create traffic, trust, or revenue while the modern reviewed site remains only a local candidate.",
         "evidence": [
-          "10 publication-ready articles are in the candidate set.",
-          "10 independent QA receipts are hash-bound to those articles.",
+          "14 publication-ready articles are in the candidate set.",
+          "14 independent QA receipts are hash-bound to those articles.",
           "60 reviewed social drafts are prepared for later distribution.",
           "The latest Git-recorded live content set is publication-set-0e33c0313ad4afec, which differs from this candidate."
         ],
@@ -2178,9 +2484,9 @@ export const OPERATIONS: Operations = {
       }
     ]
   },
-  "researchRuns": 14,
-  "validatedRuns": 11,
-  "publicationReadyPosts": 10,
+  "researchRuns": 18,
+  "validatedRuns": 15,
+  "publicationReadyPosts": 14,
   "draftPosts": 3,
   "affiliateProgramsEnabled": 1,
   "affiliateProgramsProposed": 4,
@@ -2396,10 +2702,10 @@ export const OPERATIONS: Operations = {
     "founderApprovedPrograms": 0,
     "externallyVerifiedPrograms": 0,
     "enabledPrograms": 1,
-    "publicationReadyProductLinksCataloged": 60,
+    "publicationReadyProductLinksCataloged": 64,
     "publicationReadyPaidLinksVerified": 1,
-    "publicationReadyOrdinaryLinks": 59,
-    "productsAssignedToPartnerResearch": 60,
+    "publicationReadyOrdinaryLinks": 63,
+    "productsAssignedToPartnerResearch": 64,
     "productsWithoutPartnerResearch": 0,
     "productCoverageArtifactPath": "/affiliate-product-coverage.json",
     "productCoverageDefinition": "Program assignments are research queues only. They do not assert exact-product availability, account acceptance, tracking validity, or commission eligibility.",
@@ -2560,7 +2866,7 @@ export const OPERATIONS: Operations = {
         "founderDisposition": "proposed",
         "eligibleArticleSlugs": [],
         "productSelectionMode": "all_publication_ready_products",
-        "productResearchCandidates": 60,
+        "productResearchCandidates": 64,
         "verifiedPaidLinks": 0,
         "enrollmentStage": "founder_approval_required",
         "publicApplicationPacketReady": true,
@@ -2608,7 +2914,7 @@ export const OPERATIONS: Operations = {
         "founderDisposition": "proposed",
         "eligibleArticleSlugs": [],
         "productSelectionMode": "all_publication_ready_products",
-        "productResearchCandidates": 60,
+        "productResearchCandidates": 64,
         "verifiedPaidLinks": 0,
         "enrollmentStage": "founder_approval_required",
         "publicApplicationPacketReady": true,
@@ -2656,7 +2962,7 @@ export const OPERATIONS: Operations = {
         "founderDisposition": "proposed",
         "eligibleArticleSlugs": [],
         "productSelectionMode": "all_publication_ready_products",
-        "productResearchCandidates": 60,
+        "productResearchCandidates": 64,
         "verifiedPaidLinks": 0,
         "enrollmentStage": "founder_approval_required",
         "publicApplicationPacketReady": true,
@@ -2706,7 +3012,7 @@ export const OPERATIONS: Operations = {
         "founderDisposition": "proposed",
         "eligibleArticleSlugs": [],
         "productSelectionMode": "all_publication_ready_products",
-        "productResearchCandidates": 60,
+        "productResearchCandidates": 64,
         "verifiedPaidLinks": 0,
         "enrollmentStage": "founder_approval_required",
         "publicApplicationPacketReady": true,
@@ -5168,14 +5474,14 @@ export const OPERATIONS: Operations = {
     },
     "currentCandidate": {
       "status": "release_candidate",
-      "manifestId": "publication-set-d8d46c1e7efbad7f",
-      "contentSetSha256": "d8d46c1e7efbad7f9fb152d81061a4f0cd212e347db30c18a90a200494f09086",
-      "articles": 10,
-      "independentReviews": 10,
+      "manifestId": "publication-set-5ca7a0b4a38a0811",
+      "contentSetSha256": "5ca7a0b4a38a0811a22cf4b8f064ae1980a282b94b6872ae85fa820ca35df974",
+      "articles": 14,
+      "independentReviews": 14,
       "socialLaunchPacks": 9,
       "socialDrafts": 60,
       "missionBoundArticles": 0,
-      "preMissionValidatedArticles": 10,
+      "preMissionValidatedArticles": 14,
       "affiliateLinks": 1
     }
   },
@@ -5281,7 +5587,7 @@ export const OPERATIONS: Operations = {
     "qa": 3,
     "proposed": 0,
     "ready": 0,
-    "publicationReady": 10,
+    "publicationReady": 14,
     "socialDrafts": 78
   },
   "alerts": [

@@ -1,21 +1,21 @@
 {
   "schemaVersion": "1.0.0",
   "receiptId": "gift-thread-v1-independent-visual-qa",
-  "reviewedAt": "2026-09-07T04:43:38Z",
+  "reviewedAt": "2026-12-16T02:23:11.503Z",
   "reviewerRole": "independent-visual-editor",
-  "reviewerId": "codex-popper-independent-visual-editor-20260906",
-  "workflowRunId": "local-recipient-specialty-visual-review-20260906",
+  "reviewerId": "independent-visual-editor-family-cruise-20261215",
+  "workflowRunId": "local-static-visual-review-family-cruise-20261215",
   "verdict": "passed",
   "registryPath": "visuals/article-visuals.json",
-  "registrySha256": "18eab9efa2f8590a9569d9734c90cc36e95a01d7d0780c7cf7ff2f6213336b3a",
+  "registrySha256": "f183618d4c29d8ddfa62ed835bf829579aecec2ec85930b7cf80c7137c6d56c7",
   "promptBookPath": "visuals/PROMPTS.md",
-  "promptBookSha256": "9c2d4f043b3f6250b2044913abf72f6c84d0e537fc907972cca12ec68035a3f6",
+  "promptBookSha256": "2bc014e1a96a87b5523ee50093cf86b67834660b027f260e0e276183f9fed1bb",
   "scope": {
-    "sourceAssetsReviewed": 22,
-    "publicAssetsReviewed": 19,
+    "sourceAssetsReviewed": 26,
+    "publicAssetsReviewed": 23,
     "draftOnlyAssetsReviewed": 3,
-    "articleMappingsReviewed": 13,
-    "productMappingsReviewed": 75,
+    "articleMappingsReviewed": 17,
+    "productMappingsReviewed": 79,
     "pairMappingsReviewed": 29
   },
   "checks": {
@@ -29,7 +29,10 @@
   },
   "blockers": [],
   "warnings": [
-    "This receipt certifies visual QA only and does not certify the three draft articles' editorial evidence, affiliate links, deployment, or production state.",
-    "PROMPTS.md is hash-bound as one versioned prompt book; individual prompt sections are not independently hashed."
+    "Visual review only. Editorial evidence, affiliate links and deployment status require separate verification.",
+    "The prior review by codex-popper-independent-visual-editor-20260906 covers the 22 unchanged assets and 13 unchanged article mappings. This pass rechecked integrity and mapping coverage and inspected four new illustrations.",
+    "The four new illustrations use 762 × 508 crops scaled to 1536 × 1024 for delivery. They show gift contexts and do not depict verified product details.",
+    "Responsive review used prerendered HTML and compiled CSS at 390 and 1440 CSS pixels. No new browser measurements were taken. The registry’s earlier browser evidence covers only its listed routes. Check the four new routes on the hosted preview before release.",
+    "The prompt book has a single SHA-256 digest for all prompt sections."
   ]
 }

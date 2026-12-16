@@ -396,7 +396,7 @@ export class BlogPage {
         @if (article.specialtyLens; as lens) {
           <section class="specialty-lens" [attr.aria-labelledby]="article.slug + '-specialty-lens-title'">
             <p class="eyebrow">The quick version</p>
-            <h2 [id]="article.slug + '-specialty-lens-title'">The gift may be the extra tool, not a replacement.</h2>
+            <h2 [id]="article.slug + '-specialty-lens-title'">{{ article.products.length ? 'The gift may be the extra tool, not a replacement.' : 'What would make them feel known?' }}</h2>
             <div class="specialty-lens-grid">
               <div><h3>What they may already use</h3><p>{{ lens.generalPurpose }}</p></div>
               <div><h3>What this adds</h3><p>{{ lens.specialty }}</p></div>
