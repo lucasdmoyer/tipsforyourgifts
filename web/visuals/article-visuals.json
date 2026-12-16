@@ -229,6 +229,24 @@
       "sourceSha256": "4f534a7b7a6e265773ab6d101863fde0c928cd2d4a64d518aafdb0e016113ca1",
       "fileSha256": "26947853ca35c33f141e319082949843b384ebe80a451c4934928cd50eac4272",
       "promptSummary": "Exactly two hands keep fingers on the record edge and the brush on grooves outside a center label protector while a second record dries."
+    },
+    {
+      "id": "holiday-glow-accessories",
+      "src": "/blog-images/light-up-christmas-earrings-or-led-scrunchies/hero.webp",
+      "alt": "A pair of red Christmas bulb earrings and a glowing mint scrunchie sit beside a fir sprig and a curled gold ribbon.",
+      "caption": "Choose the accessory they would reach for while getting ready for the party.",
+      "sourceSha256": "4f4b29a0d1314ca09ebe2488a63b5b9e27729a4a5b7e10095d914be75ef73e2f",
+      "fileSha256": "d6dafaa4f5a50e6fbd8a43904cdf88dd5b3631343764a948f76536ba37762027",
+      "promptSummary": "A pair of red Christmas bulb earrings and a glowing mint scrunchie sit beside a fir sprig and a curled gold ribbon."
+    },
+    {
+      "id": "workbench-magnetic-pickup",
+      "src": "/blog-images/telescoping-magnetic-flashlight-gift/hero.webp",
+      "alt": "A ribbon tied to a telescoping flashlight curls across a workbench as the lit magnetic head lifts a screw beside a drawer.",
+      "caption": "The light helps you spot the screw. The opening determines which tool can reach it.",
+      "sourceSha256": "fce12fa686b2de2e7df9f8462637f338033685163f7ed60302dbf4d81db49ed0",
+      "fileSha256": "1a9745858c399486e113e32ebd421e29b2bb5a7cbd54c70c3cf979eb4fa8553a",
+      "promptSummary": "A ribbon tied to a telescoping flashlight curls across a workbench as the lit magnetic head lifts a screw beside a drawer."
     }
   ],
   "articles": [
@@ -259,6 +277,8 @@
       }
     },
     { "slug": "useful-gifts-for-hard-to-shop-for-adults", "heroId": "useful-friction-five" },
-    { "slug": "vinyl-record-cleaner-inner-sleeve-gift-pairs", "heroId": "vinyl-clean-dry-resleeve" }
+    { "slug": "vinyl-record-cleaner-inner-sleeve-gift-pairs", "heroId": "vinyl-clean-dry-resleeve" },
+    {"slug":"light-up-christmas-earrings-or-led-scrunchies","heroId":"holiday-glow-accessories"},
+    {"slug":"telescoping-magnetic-flashlight-gift","heroId":"workbench-magnetic-pickup"}
   ]
 }

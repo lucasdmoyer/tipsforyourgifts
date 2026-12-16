@@ -1,27 +1,27 @@
 {
   "schemaVersion": "1.2.0",
-  "manifestId": "publication-set-d8d46c1e7efbad7f",
-  "generatedAt": "2026-11-07T23:58:13.560Z",
+  "manifestId": "publication-set-6ab017dd35dda59e",
+  "generatedAt": "2026-12-16T02:22:05.953Z",
   "status": "release_candidate",
   "projectId": "tipsforyourgifts",
   "siteId": "tipsforyourgifts",
   "publicBaseUrl": "https://tipsforyourgifts.web.app",
-  "contentSetSha256": "d8d46c1e7efbad7f9fb152d81061a4f0cd212e347db30c18a90a200494f09086",
+  "contentSetSha256": "6ab017dd35dda59e316eedffc20680683d961a65437a44ae283b43995a5d8079",
   "counts": {
-    "articles": 10,
-    "researchRuns": 10,
-    "independentReviews": 10,
+    "articles": 12,
+    "researchRuns": 12,
+    "independentReviews": 12,
     "socialLaunchPacks": 9,
     "socialDrafts": 60,
     "missionBoundArticles": 0,
-    "preMissionValidatedArticles": 10,
+    "preMissionValidatedArticles": 12,
     "affiliateLinks": 1,
-    "visualAssets": 19
+    "visualAssets": 21
   },
   "visualPosture": {
     "styleVersion": "gift-thread-editorial-cartoon-v1.0",
     "registryPath": "visuals/article-visuals.json",
-    "registrySha256": "18eab9efa2f8590a9569d9734c90cc36e95a01d7d0780c7cf7ff2f6213336b3a",
+    "registrySha256": "12261a69e0c09235fb557b286e98cc35647fae7bd760494ba5b5db49ec093b55",
     "founderApproved": true,
     "generator": "openai-built-in-imagegen",
     "rightsPosture": "founder-approved-original-ai-generated",
@@ -35,6 +35,11 @@
         "id": "golf-friction-kit",
         "path": "blog-images/gifts-for-a-golf-friend/hero.webp",
         "sha256": "1aae9d8f37393aa774503ddd0f5d419ccf26dcd0e763096769fa959ea14d904a"
+      },
+      {
+        "id": "holiday-glow-accessories",
+        "path": "blog-images/light-up-christmas-earrings-or-led-scrunchies/hero.webp",
+        "sha256": "d6dafaa4f5a50e6fbd8a43904cdf88dd5b3631343764a948f76536ba37762027"
       },
       {
         "id": "language-read-retell",
@@ -120,6 +125,11 @@
         "id": "useful-friction-five",
         "path": "blog-images/useful-gifts-for-hard-to-shop-for-adults/hero.webp",
         "sha256": "1e22103222125f2c606b605fa524ba43d9eb1762ac592b81e20748ff4ca5f40d"
+      },
+      {
+        "id": "workbench-magnetic-pickup",
+        "path": "blog-images/telescoping-magnetic-flashlight-gift/hero.webp",
+        "sha256": "1a9745858c399486e113e32ebd421e29b2bb5a7cbd54c70c3cf979eb4fa8553a"
       }
     ]
   },
@@ -273,6 +283,43 @@
         "independentReviewPassed": true,
         "articlePublicationReady": true,
         "socialLaunchPackReviewed": true,
+        "affiliateRegistryEnforced": true,
+        "affiliateLinkApprovalEnforced": true,
+        "allArtifactsHashBound": true
+      }
+    },
+    {
+      "articleSlug": "light-up-christmas-earrings-or-led-scrunchies",
+      "title": "Light-Up Christmas Earrings or LED Scrunchies?",
+      "route": "/blog/light-up-christmas-earrings-or-led-scrunchies",
+      "updatedAt": "2026-12-15T00:00:00.000Z",
+      "articlePath": "src/data/blog/light-up-christmas-earrings-or-led-scrunchies.md",
+      "articleSha256": "c4672da0660d6a9d9fd45a170b4343dedd9268e8c88c641484cd99bcc5101ef0",
+      "reviewedArticleSha256": "640583a1fe4fa99ce9462b299045e89003425af6c179f82eeff1b57ca0771c6d",
+      "researchRunId": "20261215-light-up-christmas-earrings-or-led-scrunchies-e81d61e0",
+      "researchRunPath": "research/runs/20261215-light-up-christmas-earrings-or-led-scrunchies-e81d61e0.json",
+      "researchRunSha256": "f07e267e0700160b8a958eaa3e56a8c288d289e81abaa94fa2620280cd00b5a6",
+      "independentReviewPath": "research/reviews/20261215-light-up-christmas-earrings-or-led-scrunchies-e81d61e0.qa.v1.json",
+      "independentReviewSha256": "ccbcf1bf757e1b69a07e17a76851173dda023894dd7b7aa336567a55fd1bb5e1",
+      "reviewedEvidenceSha256": "f5a66a566d38a3b861f43ec65d44c926863b64d0c1bb50a3cc89697cafab1817",
+      "mission": null,
+      "socialPack": null,
+      "editorialScore": 80,
+      "evidenceConfidence": 76,
+      "evidenceMode": "desk_research",
+      "finalistCount": 2,
+      "productCount": 2,
+      "pairCount": 0,
+      "visualAssetIds": [
+        "holiday-glow-accessories"
+      ],
+      "affiliateLinkCount": 0,
+      "affiliateLinks": [],
+      "quality": {
+        "researchValidated": true,
+        "independentReviewPassed": true,
+        "articlePublicationReady": true,
+        "socialLaunchPackReviewed": null,
         "affiliateRegistryEnforced": true,
         "affiliateLinkApprovalEnforced": true,
         "allArtifactsHashBound": true
@@ -555,6 +602,43 @@
         "independentReviewPassed": true,
         "articlePublicationReady": true,
         "socialLaunchPackReviewed": true,
+        "affiliateRegistryEnforced": true,
+        "affiliateLinkApprovalEnforced": true,
+        "allArtifactsHashBound": true
+      }
+    },
+    {
+      "articleSlug": "telescoping-magnetic-flashlight-gift",
+      "title": "A Magnetic Flashlight for the Screw That Got Away",
+      "route": "/blog/telescoping-magnetic-flashlight-gift",
+      "updatedAt": "2026-12-15T00:00:00.000Z",
+      "articlePath": "src/data/blog/telescoping-magnetic-flashlight-gift.md",
+      "articleSha256": "39f26dab62cbde87f7313f7463d0c76dee0516e88d6471d42451d437b5e595b1",
+      "reviewedArticleSha256": "2c235cb576d197c8e03a5cda03ff4b310fb5dbbc270a704f02f8946198e84c1d",
+      "researchRunId": "20261215-telescoping-magnetic-flashlight-gift-c624da9f",
+      "researchRunPath": "research/runs/20261215-telescoping-magnetic-flashlight-gift-c624da9f.json",
+      "researchRunSha256": "4d324504f33967658c6bc810f9c6a6543a64c77eadba58c070c2d7bfc113f67e",
+      "independentReviewPath": "research/reviews/20261215-telescoping-magnetic-flashlight-gift-c624da9f.qa.v1.json",
+      "independentReviewSha256": "09f3774c4a3ea996eef1b791c1dbc105c291d1e250aefd2a1aeee6ab708d60aa",
+      "reviewedEvidenceSha256": "9374760f4491c90f157f4484b1b8f8456d74c8323cf0950a6f904699b81289ba",
+      "mission": null,
+      "socialPack": null,
+      "editorialScore": 84,
+      "evidenceConfidence": 82,
+      "evidenceMode": "desk_research",
+      "finalistCount": 2,
+      "productCount": 2,
+      "pairCount": 0,
+      "visualAssetIds": [
+        "workbench-magnetic-pickup"
+      ],
+      "affiliateLinkCount": 0,
+      "affiliateLinks": [],
+      "quality": {
+        "researchValidated": true,
+        "independentReviewPassed": true,
+        "articlePublicationReady": true,
+        "socialLaunchPackReviewed": null,
         "affiliateRegistryEnforced": true,
         "affiliateLinkApprovalEnforced": true,
         "allArtifactsHashBound": true

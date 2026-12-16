@@ -64,6 +64,7 @@ export const browseRules: Readonly<Record<string, BrowseRule>> = {
     topics: ['books'], audiences: ['partner', 'niece-nephew', 'friend'],
     productTopics: { 'rory-story-cubes-eco-blister': ['games'], 'dixit-2021-refresh': ['games'] },
   },
+  'light-up-christmas-earrings-or-led-scrunchies': { topics: ['family'], audiences: ['partner', 'parent', 'grandparent', 'friend'] },
   'miniature-painting-wet-palette-recipe-pairs': { topics: ['crafts'], audiences: ['partner', 'niece-nephew', 'friend'] },
   'neighborhood-tree-walk-field-guide-loupe-gift-pairs': {
     topics: ['outdoors'], audiences: ['partner', 'parent', 'niece-nephew', 'grandparent', 'friend'],
@@ -92,6 +93,7 @@ export const browseRules: Readonly<Record<string, BrowseRule>> = {
       'the-food-lab-hardcover': ['books', 'cooking'], 'temppro-tp19h': ['cooking'],
     },
   },
+  'telescoping-magnetic-flashlight-gift': { topics: ['practical'], audiences: ['partner', 'parent', 'grandparent', 'friend'] },
   'useful-gifts-for-hard-to-shop-for-adults': {
     topics: ['practical'], audiences: ['partner', 'parent', 'friend'],
     productTopics: { 'thermoworks-thermopop-2': ['cooking'], 'fenix-e12-v3': ['outdoors'] },

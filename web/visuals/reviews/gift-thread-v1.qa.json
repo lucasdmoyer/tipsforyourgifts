@@ -1,21 +1,21 @@
 {
   "schemaVersion": "1.0.0",
   "receiptId": "gift-thread-v1-independent-visual-qa",
-  "reviewedAt": "2026-09-07T04:43:38Z",
+  "reviewedAt": "2026-12-16T02:22:14.692Z",
   "reviewerRole": "independent-visual-editor",
-  "reviewerId": "codex-popper-independent-visual-editor-20260906",
-  "workflowRunId": "local-recipient-specialty-visual-review-20260906",
+  "reviewerId": "codex-independent-visual-editor-holiday-lights-20261215",
+  "workflowRunId": "local-holiday-lights-visual-review-20261215",
   "verdict": "passed",
   "registryPath": "visuals/article-visuals.json",
-  "registrySha256": "18eab9efa2f8590a9569d9734c90cc36e95a01d7d0780c7cf7ff2f6213336b3a",
+  "registrySha256": "12261a69e0c09235fb557b286e98cc35647fae7bd760494ba5b5db49ec093b55",
   "promptBookPath": "visuals/PROMPTS.md",
-  "promptBookSha256": "9c2d4f043b3f6250b2044913abf72f6c84d0e537fc907972cca12ec68035a3f6",
+  "promptBookSha256": "2a9f8a4ac9bb30216348c543424a064aa7ee4ff5402e36bca6a87a8632af8aed",
   "scope": {
-    "sourceAssetsReviewed": 22,
-    "publicAssetsReviewed": 19,
+    "sourceAssetsReviewed": 24,
+    "publicAssetsReviewed": 21,
     "draftOnlyAssetsReviewed": 3,
-    "articleMappingsReviewed": 13,
-    "productMappingsReviewed": 75,
+    "articleMappingsReviewed": 15,
+    "productMappingsReviewed": 79,
     "pairMappingsReviewed": 29
   },
   "checks": {
@@ -29,7 +29,9 @@
   },
   "blockers": [],
   "warnings": [
-    "This receipt certifies visual QA only and does not certify the three draft articles' editorial evidence, affiliate links, deployment, or production state.",
-    "PROMPTS.md is hash-bound as one versioned prompt book; individual prompt sections are not independently hashed."
+    "The review covers the public layout for both holiday guides. Both guides must pass editorial promotion and visual validation together before release.",
+    "The 22 prior illustrations and 13 mappings retain the reviewed source and prompt content. The two new WebPs match their retained PNGs re-encoded at quality 84.",
+    "Responsive review covers composition and the existing 3:2 hero and card layouts. Check the final rendered routes separately before release.",
+    "The illustrations show generic categories. Editorial claims and publication authorization require separate review."
   ]
 }

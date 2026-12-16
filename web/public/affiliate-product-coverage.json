@@ -4,8 +4,8 @@
   "registryUpdatedAt": "2026-11-07T23:25:53.490Z",
   "definition": "Program assignments are research queues only. They do not assert exact-product availability, account acceptance, tracking validity, or commission eligibility.",
   "counts": {
-    "publicationReadyProductLinksCataloged": 60,
-    "productsAssignedToPartnerResearch": 60,
+    "publicationReadyProductLinksCataloged": 64,
+    "productsAssignedToPartnerResearch": 64,
     "productsWithoutPartnerResearch": 0,
     "productsWithVerifiedPaidDestination": 1
   },
@@ -26,8 +26,8 @@
       "priority": 2,
       "status": "proposed",
       "selectionMode": "all_publication_ready_products",
-      "eligibleArticleCount": 9,
-      "productResearchCandidates": 60,
+      "eligibleArticleCount": 11,
+      "productResearchCandidates": 64,
       "verifiedPaidLinks": 0
     },
     {
@@ -36,8 +36,8 @@
       "priority": 3,
       "status": "proposed",
       "selectionMode": "all_publication_ready_products",
-      "eligibleArticleCount": 9,
-      "productResearchCandidates": 60,
+      "eligibleArticleCount": 11,
+      "productResearchCandidates": 64,
       "verifiedPaidLinks": 0
     },
     {
@@ -46,8 +46,8 @@
       "priority": 4,
       "status": "proposed",
       "selectionMode": "all_publication_ready_products",
-      "eligibleArticleCount": 9,
-      "productResearchCandidates": 60,
+      "eligibleArticleCount": 11,
+      "productResearchCandidates": 64,
       "verifiedPaidLinks": 0
     },
     {
@@ -56,8 +56,8 @@
       "priority": 5,
       "status": "proposed",
       "selectionMode": "all_publication_ready_products",
-      "eligibleArticleCount": 9,
-      "productResearchCandidates": 60,
+      "eligibleArticleCount": 11,
+      "productResearchCandidates": 64,
       "verifiedPaidLinks": 0
     }
   ],
@@ -212,6 +212,38 @@
       "productName": "Short Stories in Spanish for Beginners, Volume 1",
       "ordinaryUrl": "https://www.barnesandnoble.com/w/short-stories-in-spanish-for-beginners-olly-richards/1128247331",
       "ordinaryHostname": "www.barnesandnoble.com",
+      "candidateProgramIds": [
+        "amazon-associates-us",
+        "target-partners-us",
+        "walmart-creator-us",
+        "ebay-partner-network-us"
+      ],
+      "preferredResearchProgramId": "amazon-associates-us",
+      "verifiedPaidProgramId": null,
+      "status": "ordinary_link_research_assigned"
+    },
+    {
+      "articleSlug": "light-up-christmas-earrings-or-led-scrunchies",
+      "productId": "asawira-four",
+      "productName": "Asawira Mermaid LED scrunchies, four-pack",
+      "ordinaryUrl": "https://www.amazon.com/dp/B0DLB2PJPG",
+      "ordinaryHostname": "www.amazon.com",
+      "candidateProgramIds": [
+        "amazon-associates-us",
+        "target-partners-us",
+        "walmart-creator-us",
+        "ebay-partner-network-us"
+      ],
+      "preferredResearchProgramId": "amazon-associates-us",
+      "verifiedPaidProgramId": null,
+      "status": "ordinary_link_research_assigned"
+    },
+    {
+      "articleSlug": "light-up-christmas-earrings-or-led-scrunchies",
+      "productId": "izpack-red",
+      "productName": "Izpack red LED bulb earrings",
+      "ordinaryUrl": "https://www.amazon.com/dp/B09LV9Y4P2",
+      "ordinaryHostname": "www.amazon.com",
       "candidateProgramIds": [
         "amazon-associates-us",
         "target-partners-us",
@@ -942,6 +974,38 @@
       "productName": "Wingspan Digital — Steam base game for Windows or macOS",
       "ordinaryUrl": "https://store.steampowered.com/app/1054490/Wingspan/",
       "ordinaryHostname": "store.steampowered.com",
+      "candidateProgramIds": [
+        "amazon-associates-us",
+        "target-partners-us",
+        "walmart-creator-us",
+        "ebay-partner-network-us"
+      ],
+      "preferredResearchProgramId": "amazon-associates-us",
+      "verifiedPaidProgramId": null,
+      "status": "ordinary_link_research_assigned"
+    },
+    {
+      "articleSlug": "telescoping-magnetic-flashlight-gift",
+      "productId": "everbrite-set",
+      "productName": "EverBrite two-piece magnetic pickup set",
+      "ordinaryUrl": "https://www.amazon.com/dp/B08Y8PKMYY",
+      "ordinaryHostname": "www.amazon.com",
+      "candidateProgramIds": [
+        "amazon-associates-us",
+        "target-partners-us",
+        "walmart-creator-us",
+        "ebay-partner-network-us"
+      ],
+      "preferredResearchProgramId": "amazon-associates-us",
+      "verifiedPaidProgramId": null,
+      "status": "ordinary_link_research_assigned"
+    },
+    {
+      "articleSlug": "telescoping-magnetic-flashlight-gift",
+      "productId": "rak-light",
+      "productName": "RAK magnetic pickup flashlight",
+      "ordinaryUrl": "https://www.amazon.com/dp/B01MR53G6C",
+      "ordinaryHostname": "www.amazon.com",
       "candidateProgramIds": [
         "amazon-associates-us",
         "target-partners-us",
