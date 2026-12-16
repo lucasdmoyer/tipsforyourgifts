@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "receiptId": "20261212-gifts-for-your-sister-in-laws-parents-32a0e905-qa",
+  "runId": "20261212-gifts-for-your-sister-in-laws-parents-32a0e905",
+  "articleSlug": "gifts-for-your-sister-in-laws-parents",
+  "reviewedAt": "2026-12-16T02:20:05.198Z",
+  "reviewerRole": "independent-editor",
+  "reviewerId": "independent-family-editor-dec15-2026",
+  "workflowRunId": "local-independent-review",
+  "verdict": "passed",
+  "evidenceSha256": "0d19469dd7b16b4da5c37b3d2b1ae76e72a64eaf6a8ed26d5875874856bcb43a",
+  "articleSha256": "4373da77fe845d8f90002c74a471234adf98a9f2a2d83058b8460dd758c87862",
+  "socialSha256": null,
+  "blockers": [],
+  "warnings": []
+}
