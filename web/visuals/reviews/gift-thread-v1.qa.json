@@ -1,21 +1,21 @@
 {
   "schemaVersion": "1.0.0",
   "receiptId": "gift-thread-v1-independent-visual-qa",
-  "reviewedAt": "2026-12-16T02:23:11.503Z",
+  "reviewedAt": "2026-12-16T03:20:56.945Z",
   "reviewerRole": "independent-visual-editor",
-  "reviewerId": "independent-visual-editor-family-cruise-20261215",
-  "workflowRunId": "local-static-visual-review-family-cruise-20261215",
+  "reviewerId": "codex-independent-visual-editor-lights-integration-20261215",
+  "workflowRunId": "local-integrated-visual-review-holiday-and-family-20261215",
   "verdict": "passed",
   "registryPath": "visuals/article-visuals.json",
-  "registrySha256": "f183618d4c29d8ddfa62ed835bf829579aecec2ec85930b7cf80c7137c6d56c7",
+  "registrySha256": "22d778cfa00a070c036300276ff008987cdc09fea8e3b78ae9ece50e8b4e5934",
   "promptBookPath": "visuals/PROMPTS.md",
-  "promptBookSha256": "2bc014e1a96a87b5523ee50093cf86b67834660b027f260e0e276183f9fed1bb",
+  "promptBookSha256": "9179218557697d55e40f66085282433ba01f960d2c0da309063a132512e654d8",
   "scope": {
-    "sourceAssetsReviewed": 26,
-    "publicAssetsReviewed": 23,
+    "sourceAssetsReviewed": 28,
+    "publicAssetsReviewed": 25,
     "draftOnlyAssetsReviewed": 3,
-    "articleMappingsReviewed": 17,
-    "productMappingsReviewed": 79,
+    "articleMappingsReviewed": 19,
+    "productMappingsReviewed": 83,
     "pairMappingsReviewed": 29
   },
   "checks": {
@@ -29,10 +29,9 @@
   },
   "blockers": [],
   "warnings": [
-    "Visual review only. Editorial evidence, affiliate links and deployment status require separate verification.",
-    "The prior review by codex-popper-independent-visual-editor-20260906 covers the 22 unchanged assets and 13 unchanged article mappings. This pass rechecked integrity and mapping coverage and inspected four new illustrations.",
-    "The four new illustrations use 762 × 508 crops scaled to 1536 × 1024 for delivery. They show gift contexts and do not depict verified product details.",
-    "Responsive review used prerendered HTML and compiled CSS at 390 and 1440 CSS pixels. No new browser measurements were taken. The registry’s earlier browser evidence covers only its listed routes. Check the four new routes on the hosted preview before release.",
-    "The prompt book has a single SHA-256 digest for all prompt sections."
+    "Visual review only. Editorial claims, affiliate approval and release authorization are separate.",
+    "The combined registry preserves all reviewed asset records, prompt sections, files and article mappings from independent-visual-editor-family-cruise-20261215 and codex-independent-visual-editor-holiday-lights-20261215. The prompt book count includes both additions.",
+    "The responsive hero and card layout is unchanged. This integration review compared existing visuals, mapping integrity and template styles. It did not make new browser measurements. Check the six integrated routes on the hosted preview.",
+    "The four family and cruise illustrations use resized crops. All six additions illustrate gift categories, not exact product details."
   ]
 }

@@ -1,0 +1,409 @@
+{
+  "schemaVersion": "1.0.0",
+  "runId": "20261215-telescoping-magnetic-flashlight-gift-c624da9f",
+  "ideaId": "telescoping-magnetic-flashlight-gift",
+  "contentType": "comparison",
+  "status": "validated",
+  "topic": "A Magnetic Flashlight for the Screw That Got Away",
+  "audience": "Adults shopping for someone who fixes things around the house",
+  "occasion": "Christmas, birthdays and thank-you gifts",
+  "budgetBands": [
+    "Stocking stuffer"
+  ],
+  "riskClass": "medium",
+  "draftAuthor": "codex-holiday-lights-writer",
+  "startedAt": "2026-12-16T02:17:00Z",
+  "researchPasses": [
+    {
+      "pass": 1,
+      "materialNoveltyRate": 1,
+      "newCandidates": 2,
+      "newDecisionFactors": 4
+    },
+    {
+      "pass": 2,
+      "materialNoveltyRate": 0.2,
+      "newCandidates": 0,
+      "newDecisionFactors": 1
+    },
+    {
+      "pass": 3,
+      "materialNoveltyRate": 0,
+      "newCandidates": 0,
+      "newDecisionFactors": 0
+    },
+    {
+      "pass": 4,
+      "materialNoveltyRate": 0,
+      "newCandidates": 0,
+      "newDecisionFactors": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "cpsc-care",
+      "publisher": "CPSC",
+      "title": "Button Cell and Coin Batteries",
+      "sourceClass": "regulator",
+      "independenceGroup": "cpsc",
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center",
+      "trustTier": "A",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "cpsc-standards",
+      "publisher": "CPSC",
+      "title": "Button Cell and Coin Battery Business Guidance",
+      "sourceClass": "regulator",
+      "independenceGroup": "cpsc",
+      "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery",
+      "trustTier": "A",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "mag-lab",
+      "publisher": "University of Kentucky",
+      "title": "Instructions for Magnets",
+      "sourceClass": "science-education",
+      "independenceGroup": "uky",
+      "url": "https://www.pa.uky.edu/sciworks/travelzoo/Magnets.htm",
+      "trustTier": "B",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "brass-lab",
+      "publisher": "University of Maryland, Wayne Breslyn",
+      "title": "Is Brass Magnetic?",
+      "sourceClass": "science-education",
+      "independenceGroup": "umd",
+      "url": "https://terpconnect.umd.edu/~wbreslyn/magnets/is-brass-magnetic.html",
+      "trustTier": "B",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "cell-spec",
+      "publisher": "Energizer",
+      "title": "LR44/A76 specifications",
+      "sourceClass": "manufacturer",
+      "independenceGroup": "energizer",
+      "url": "https://oem.energizer.com/english/product/energizer-electronic-batteries-lr44-a76/",
+      "trustTier": "A",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "performance-tool",
+      "publisher": "Walmart",
+      "title": "Performance Tool W1930",
+      "sourceClass": "retailer",
+      "independenceGroup": "walmart",
+      "url": "https://www.walmart.com/ip/350825367",
+      "trustTier": "B",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "ever-site",
+      "publisher": "EverBrite",
+      "title": "Two-piece magnetic pickup set",
+      "sourceClass": "manufacturer",
+      "independenceGroup": "everbrite",
+      "url": "https://www.everbritelight.store/products/everbrite-2-pack-magnetic-pick-up-tool-set-telescoping-360-swivel-extensible-magnet-tool-with-led-light-gift-for-dad-mom-husband-wife-birthday-father-s-day-christmas-mechanic-garage-tool",
+      "trustTier": "B",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "klein-site",
+      "publisher": "Klein Tools",
+      "title": "Telescoping Magnetic LED Light and Pickup Tool 56027",
+      "sourceClass": "manufacturer",
+      "independenceGroup": "klein",
+      "url": "https://www.kleintools.com/catalog/flashlights-and-work-lights/telescoping-magnetic-led-light-and-pickup-tool",
+      "trustTier": "A",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "drive-test",
+      "publisher": "The Drive",
+      "title": "We Tested Amazon’s Magnetic Pickup Tool Flashlight Combo",
+      "sourceClass": "independent-review",
+      "independenceGroup": "the-drive",
+      "url": "https://www.thedrive.com/guides-and-gear/we-tested-amazons-magnetic-pickup-tool-flashlight-combo-gimmick-or-great",
+      "trustTier": "B",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "poison-care",
+      "publisher": "National Capital Poison Center",
+      "title": "Christmas and winter holidays",
+      "sourceClass": "public-health",
+      "independenceGroup": "poison-control",
+      "url": "https://www.poison.org/poison-prevention-tips-by-season/christmas-and-winter-holidays",
+      "trustTier": "A",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "ever-shop",
+      "publisher": "EverBrite on Amazon",
+      "title": "LED light and separate slim magnetic wand",
+      "sourceClass": "seller-listing",
+      "independenceGroup": "everbrite",
+      "url": "https://www.amazon.com/dp/B08Y8PKMYY",
+      "trustTier": "C",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "rak-shop",
+      "publisher": "RAK Pro Tools on Amazon",
+      "title": "Telescoping flashlight and spare batteries",
+      "sourceClass": "seller-listing",
+      "independenceGroup": "rak-pro-tools",
+      "url": "https://www.amazon.com/dp/B01MR53G6C",
+      "trustTier": "C",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "vibe-shop",
+      "publisher": "VIBELITE on Amazon",
+      "title": "Flexible magnetic flashlight, black",
+      "sourceClass": "seller-listing",
+      "independenceGroup": "vibelite",
+      "url": "https://www.amazon.com/dp/B01HHRDXWK",
+      "trustTier": "C",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "cosy-shop",
+      "publisher": "Cosyjazz on Amazon",
+      "title": "LED pickup tool with dual magnets",
+      "sourceClass": "seller-listing",
+      "independenceGroup": "cosyjazz",
+      "url": "https://www.amazon.com/dp/B0FMNM2F1T",
+      "trustTier": "C",
+      "accessedAt": "2026-12-15"
+    }
+  ],
+  "claims": [
+    {
+      "id": "two-tools",
+      "kind": "product_benefit",
+      "text": "EverBrite lists a flexible 22.5-inch lighted tool and a separate 25.6-inch slim pickup wand.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "ever-site",
+        "ever-shop"
+      ]
+    },
+    {
+      "id": "head-width",
+      "kind": "product_drawback",
+      "text": "The Drive found the RAK head bulky in tight spots and valued its flexible light.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "drive-test"
+      ]
+    },
+    {
+      "id": "gap-fit",
+      "kind": "recipient_friction",
+      "text": "Using separate tools where the larger head cannot fit is an editorial inference from the slim wand design and the RAK test.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "ever-site",
+        "drive-test"
+      ]
+    },
+    {
+      "id": "rak-use",
+      "kind": "product_benefit",
+      "text": "RAK lists three LEDs, a flexible 22-inch reach and magnetic tip and base. The Drive tested the flexible light.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "rak-shop",
+        "drive-test"
+      ]
+    },
+    {
+      "id": "base-fit",
+      "kind": "compatibility",
+      "text": "A magnetic base needs a magnet-attracting surface. Wood, ordinary brass, aluminum and copper are poor targets.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "mag-lab",
+        "brass-lab",
+        "drive-test"
+      ]
+    },
+    {
+      "id": "cells",
+      "kind": "compatibility",
+      "text": "RAK specifies four LR44 cells plus spares. Energizer identifies the LR44 as a small alkaline cell.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "rak-shop",
+        "cell-spec"
+      ]
+    },
+    {
+      "id": "aaa-fit",
+      "kind": "compatibility",
+      "text": "Klein 56027 uses two AAA batteries.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "klein-site"
+      ]
+    },
+    {
+      "id": "overlap",
+      "kind": "duplicate_clutter",
+      "text": "VIBELITE and RAK advertise 22 inches, three LEDs, flexible necks and magnets at both ends. Cosyjazz also offers this combination.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "rak-shop",
+        "vibe-shop",
+        "cosy-shop"
+      ]
+    },
+    {
+      "id": "length-only",
+      "kind": "compatibility",
+      "text": "The W1930 is another longer-reach option. A length figure alone cannot establish head clearance.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "performance-tool",
+        "ever-site",
+        "drive-test"
+      ]
+    },
+    {
+      "id": "battery-care",
+      "kind": "compatibility",
+      "text": "Secure battery compartments and keep loose button cells away from children. No model-specific safety certification is asserted.",
+      "risk": "medium",
+      "status": "supported",
+      "sourceIds": [
+        "cpsc-care",
+        "poison-care",
+        "cpsc-standards"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "limitations",
+      "summary": "Published reach and head sizes are not a side-by-side performance test. Do not infer relative brightness, lifting capacity or longevity. Distinguish wand length from lamp length."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "everbrite-set",
+      "name": "EverBrite two-piece magnetic pickup set",
+      "editorialScore": 84,
+      "evidenceConfidence": 80,
+      "drawbacks": [
+        "The skinny wand has no light of its own. Check for an existing pocket magnet first."
+      ],
+      "primarySourceIds": [
+        "ever-site",
+        "ever-shop"
+      ],
+      "independentSourceIds": [],
+      "claimIds": [
+        "two-tools",
+        "head-width",
+        "gap-fit"
+      ],
+      "evidenceMode": "desk_research"
+    },
+    {
+      "id": "rak-light",
+      "name": "RAK magnetic pickup flashlight",
+      "editorialScore": 81,
+      "evidenceConfidence": 82,
+      "drawbacks": [
+        "The head can be too wide for a narrow slot, and the base needs a surface that attracts a magnet."
+      ],
+      "primarySourceIds": [
+        "rak-shop"
+      ],
+      "independentSourceIds": [
+        "drive-test"
+      ],
+      "claimIds": [
+        "rak-use",
+        "head-width",
+        "base-fit",
+        "cells"
+      ],
+      "evidenceMode": "desk_research"
+    }
+  ],
+  "finalists": [
+    {
+      "id": "everbrite-set",
+      "name": "EverBrite two-piece magnetic pickup set",
+      "editorialScore": 84,
+      "evidenceConfidence": 80,
+      "drawbacks": [
+        "The skinny wand has no light of its own. Check for an existing pocket magnet first."
+      ],
+      "primarySourceIds": [
+        "ever-site",
+        "ever-shop"
+      ],
+      "independentSourceIds": [],
+      "claimIds": [
+        "two-tools",
+        "head-width",
+        "gap-fit"
+      ],
+      "evidenceMode": "desk_research"
+    },
+    {
+      "id": "rak-light",
+      "name": "RAK magnetic pickup flashlight",
+      "editorialScore": 81,
+      "evidenceConfidence": 82,
+      "drawbacks": [
+        "The head can be too wide for a narrow slot, and the base needs a surface that attracts a magnet."
+      ],
+      "primarySourceIds": [
+        "rak-shop"
+      ],
+      "independentSourceIds": [
+        "drive-test"
+      ],
+      "claimIds": [
+        "rak-use",
+        "head-width",
+        "base-fit",
+        "cells"
+      ],
+      "evidenceMode": "desk_research"
+    }
+  ],
+  "affiliateLinks": [],
+  "article": {
+    "slug": "telescoping-magnetic-flashlight-gift",
+    "editorialScore": 84,
+    "evidenceConfidence": 82,
+    "evidenceMode": "desk_research",
+    "status": "publication_ready"
+  },
+  "qa": {
+    "passed": true,
+    "reviewerRole": "independent-editor",
+    "reviewerId": "codex-independent-editor-light-gifts-20261215",
+    "receiptPath": "research/reviews/20261215-telescoping-magnetic-flashlight-gift-c624da9f.qa.v1.json",
+    "blockers": [],
+    "warnings": []
+  },
+  "completedAt": "2026-12-16T02:22:05.953Z"
+}

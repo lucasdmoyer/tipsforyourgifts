@@ -1,6 +1,6 @@
 # Gift-Thread v1.0 generation prompts
 
-These are the complete prompts used for the 26 accepted source images in `visuals/sources/`. Each heading is the stable asset ID in `article-visuals.json`. Rejected generations are intentionally excluded from the approved set.
+These are the complete prompts used for the 28 accepted source images in `visuals/sources/`. Each heading is the stable asset ID in `article-visuals.json`. Rejected generations are intentionally excluded from the approved set.
 
 ## golf-friction-kit
 
@@ -133,3 +133,11 @@ Top right: an older silver-haired woman at a patio table with a small tabletop t
 Bottom left: young adult female volleyball coach with a ponytail in a mint and evergreen gym, seated on the bench with a notebook and pencil in hand planning drills. Large volleyball on bench, suggestion of a net in background.
 Bottom right: a smiling adult visitor in a green coat offers a small cream envelope with a saffron ribbon to a welcoming older couple at a warm coral front door with winter greenery. Focus on the natural gesture, faces and envelope.
 No frame or unifying elements crossing between the four scenes. Keep grid positions precise.
+
+## holiday-glow-accessories
+
+Original editorial cover illustration for Tips for Your Gifts, horizontal 3:2 landscape, 1536 by 1024 pixels. Exactly one matched pair of glossy red vintage Christmas tree bulb earrings with delicate gold fishhook ear wires, side by side, and one softly glowing gathered iridescent teal scrunchie with tiny warm points of LED light. Arrange the three objects as a playful, tightly composed still life on a cream dressing table. A fir sprig enters at top left. A looping saffron gift ribbon curves along the bottom. Keep both earrings separate from the hair tie. Gift-Thread house art direction with bold deep evergreen ink contours, matte opaque gouache on textured warm parchment, limited palette of muted mint, coral red, saffron and dusty blue. Gentle three-quarter overhead view, beautifully composed, warm, mature and quietly witty. Keep large clear shapes and ample negative space for mobile crops. No writing, text, labels, branding, packaging, hands, people, watermarks, borders, glossy 3D or photographs. Generic objects only.
+
+## workbench-magnetic-pickup
+
+Original editorial cover illustration for Tips for Your Gifts, horizontal 3:2 landscape, 1536 by 1024 pixels. Show a single slender telescoping magnetic flashlight with a dark evergreen handle, a silver telescoping shaft, a short curved gooseneck and a round illuminated tip holding one small steel screw by its head. The light is angled diagonally above an oak workbench, by a wooden drawer and a few matching screws in a mint parts dish. The screw hangs from the magnet in the pool of light. A saffron gift ribbon trails from the handle. Gift-Thread house art direction with bold deep evergreen ink contours, matte opaque gouache on textured warm parchment, limited palette of muted mint, coral red, saffron and dusty blue. Gentle three-quarter overhead view, beautifully composed, warm, mature and quietly witty. Keep large clear shapes and ample negative space for mobile crops. No writing, text, labels, branding, packaging, hands, people, watermarks, borders, glossy 3D or photographs. Generic objects only.

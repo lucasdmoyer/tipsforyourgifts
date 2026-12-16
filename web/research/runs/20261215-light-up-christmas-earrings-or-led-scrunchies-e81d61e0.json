@@ -1,0 +1,389 @@
+{
+  "schemaVersion": "1.0.0",
+  "runId": "20261215-light-up-christmas-earrings-or-led-scrunchies-e81d61e0",
+  "ideaId": "light-up-christmas-earrings-or-led-scrunchies",
+  "contentType": "comparison",
+  "status": "validated",
+  "topic": "Light-Up Christmas Earrings or LED Scrunchies?",
+  "audience": "Adults shopping for a friend who enjoys dressing up for holiday parties",
+  "occasion": "Christmas parties and stocking stuffers",
+  "budgetBands": [
+    "Stocking stuffer"
+  ],
+  "riskClass": "medium",
+  "draftAuthor": "codex-holiday-lights-writer",
+  "startedAt": "2026-12-16T02:17:00Z",
+  "researchPasses": [
+    {
+      "pass": 1,
+      "materialNoveltyRate": 1,
+      "newCandidates": 2,
+      "newDecisionFactors": 4
+    },
+    {
+      "pass": 2,
+      "materialNoveltyRate": 0.2,
+      "newCandidates": 0,
+      "newDecisionFactors": 1
+    },
+    {
+      "pass": 3,
+      "materialNoveltyRate": 0,
+      "newCandidates": 0,
+      "newDecisionFactors": 0
+    },
+    {
+      "pass": 4,
+      "materialNoveltyRate": 0,
+      "newCandidates": 0,
+      "newDecisionFactors": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "cpsc-care",
+      "publisher": "CPSC",
+      "title": "Button Cell and Coin Batteries",
+      "sourceClass": "regulator",
+      "independenceGroup": "cpsc",
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center",
+      "trustTier": "A",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "cpsc-standards",
+      "publisher": "CPSC",
+      "title": "Button Cell and Coin Battery Business Guidance",
+      "sourceClass": "regulator",
+      "independenceGroup": "cpsc",
+      "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Button-Cell-and-Coin-Battery",
+      "trustTier": "A",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "single-tie",
+      "publisher": "Party Glowz",
+      "title": "Multi-Color LED Light Up White Scrunchie",
+      "sourceClass": "retailer",
+      "independenceGroup": "partyglowz",
+      "url": "https://www.partyglowz.com/products/multi-color-led-light-up-white-scrunchie",
+      "trustTier": "B",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "clip-ons",
+      "publisher": "Party Glowz",
+      "title": "LED Light Up Red Bulb Clip-On Earrings",
+      "sourceClass": "retailer",
+      "independenceGroup": "partyglowz",
+      "url": "https://www.partyglowz.com/products/led-light-up-bulb-clip-on-earrings-1-set",
+      "trustTier": "B",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "walmart-red",
+      "publisher": "Walmart",
+      "title": "Zetshion 70 mm red LED earrings",
+      "sourceClass": "retailer",
+      "independenceGroup": "walmart",
+      "url": "https://www.walmart.com/ip/5009551161",
+      "trustTier": "B",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "walmart-tie",
+      "publisher": "Walmart",
+      "title": "Youersen LED scrunchies, six pack",
+      "sourceClass": "retailer",
+      "independenceGroup": "walmart",
+      "url": "https://www.walmart.com/ip/9887550836",
+      "trustTier": "B",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "poison-care",
+      "publisher": "National Capital Poison Center",
+      "title": "Christmas and winter holidays",
+      "sourceClass": "public-health",
+      "independenceGroup": "poison-control",
+      "url": "https://www.poison.org/poison-prevention-tips-by-season/christmas-and-winter-holidays",
+      "trustTier": "A",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "red-bulbs",
+      "publisher": "Izpack on Amazon",
+      "title": "Red LED bulb hook earrings, dimensions and buyer feedback",
+      "sourceClass": "seller-listing-and-buyer-feedback",
+      "independenceGroup": "izpack",
+      "url": "https://www.amazon.com/dp/B09LV9Y4P2",
+      "trustTier": "C",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "mermaid",
+      "publisher": "Asawira on Amazon",
+      "title": "Mermaid four-pack, lighting modes and battery life",
+      "sourceClass": "seller-listing",
+      "independenceGroup": "asawira",
+      "url": "https://www.amazon.com/dp/B0DLB2PJPG",
+      "trustTier": "C",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "muyann",
+      "publisher": "MUYANN on Amazon",
+      "title": "Ten light-up hair ties and lighting directions",
+      "sourceClass": "seller-listing",
+      "independenceGroup": "muyann",
+      "url": "https://www.amazon.com/dp/B0C73D87Y4",
+      "trustTier": "C",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "strands",
+      "publisher": "Novelty Place on Amazon",
+      "title": "Fiber-optic LED hair extensions with clips",
+      "sourceClass": "seller-listing",
+      "independenceGroup": "novelty-place",
+      "url": "https://www.amazon.com/dp/B010S2Y1OK",
+      "trustTier": "C",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": "sparkle",
+      "publisher": "Amazon on Amazon",
+      "title": "Sparkling LED bulb drop statement earrings",
+      "sourceClass": "seller-listing",
+      "independenceGroup": "amazon",
+      "url": "https://www.amazon.com/dp/B0DJ7PSDZL",
+      "trustTier": "C",
+      "accessedAt": "2026-12-15"
+    }
+  ],
+  "claims": [
+    {
+      "id": "drop-size",
+      "kind": "compatibility",
+      "text": "Izpack lists hook earrings with a total length of 70 mm. Check pierced ears and tolerance for long drops.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "red-bulbs"
+      ]
+    },
+    {
+      "id": "bulb-check",
+      "kind": "product_drawback",
+      "text": "The Izpack listing includes a buyer report of just one functioning earring. No failure rate is known.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "red-bulbs"
+      ]
+    },
+    {
+      "id": "modes",
+      "kind": "product_benefit",
+      "text": "Asawira lists four LED scrunchies with fast flash, slow flash and steady light.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "mermaid"
+      ]
+    },
+    {
+      "id": "tie-check",
+      "kind": "product_drawback",
+      "text": "The Asawira listing title advertises 8H glow, while its details describe up to 5 hours of continuous light. No measured runtime is available.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "mermaid"
+      ]
+    },
+    {
+      "id": "party-fit",
+      "kind": "recipient_friction",
+      "text": "Choosing by usual fastening and hairstyle is an editorial inference from hook, clip-on and hair-tie designs.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "red-bulbs",
+        "clip-ons",
+        "mermaid"
+      ]
+    },
+    {
+      "id": "strand-fit",
+      "kind": "compatibility",
+      "text": "Novelty Place uses clip-in fiber-optic strands. The two scrunchie listings describe lights in the hair tie.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "strands",
+        "mermaid",
+        "muyann"
+      ]
+    },
+    {
+      "id": "colour-check",
+      "kind": "compatibility",
+      "text": "Party Glowz labels its clip-on set red but lists one red and one green in the description.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "clip-ons"
+      ]
+    },
+    {
+      "id": "spares",
+      "kind": "duplicate_clutter",
+      "text": "A smaller pack is an editorial preference when extra hair ties are unlikely to be used. Single and larger packs exist.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "single-tie",
+        "mermaid",
+        "muyann",
+        "walmart-tie"
+      ]
+    },
+    {
+      "id": "length-context",
+      "kind": "compatibility",
+      "text": "The separate Zetshion listing also describes a 70 mm drop. It is not verification of Izpack performance.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "walmart-red"
+      ]
+    },
+    {
+      "id": "variations",
+      "kind": "compatibility",
+      "text": "Similar sparkling bulb designs exist, so the recommendation is specific to the red hook listing.",
+      "risk": "low",
+      "status": "supported",
+      "sourceIds": [
+        "sparkle",
+        "red-bulbs"
+      ]
+    },
+    {
+      "id": "battery-care",
+      "kind": "compatibility",
+      "text": "Secure battery compartments and keep loose button cells away from children. No model-specific safety certification is asserted.",
+      "risk": "medium",
+      "status": "supported",
+      "sourceIds": [
+        "cpsc-care",
+        "poison-care",
+        "cpsc-standards"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "limitations",
+      "summary": "The clip-on title and color description disagree. Flag both rather than promise a matched pair. Omit seller runtime claims and skin sensitivity claims."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "izpack-red",
+      "name": "Izpack red LED bulb earrings",
+      "editorialScore": 76,
+      "evidenceConfidence": 72,
+      "drawbacks": [
+        "The hooks need pierced ears, and one buyer reported that only one bulb lit up."
+      ],
+      "primarySourceIds": [
+        "red-bulbs"
+      ],
+      "independentSourceIds": [],
+      "claimIds": [
+        "drop-size",
+        "bulb-check",
+        "party-fit"
+      ],
+      "evidenceMode": "desk_research"
+    },
+    {
+      "id": "asawira-four",
+      "name": "Asawira Mermaid LED scrunchies, four-pack",
+      "editorialScore": 79,
+      "evidenceConfidence": 73,
+      "drawbacks": [
+        "The listing gives conflicting estimates for battery life. Test the lights before wrapping."
+      ],
+      "primarySourceIds": [
+        "mermaid"
+      ],
+      "independentSourceIds": [],
+      "claimIds": [
+        "modes",
+        "tie-check",
+        "party-fit"
+      ],
+      "evidenceMode": "desk_research"
+    }
+  ],
+  "finalists": [
+    {
+      "id": "izpack-red",
+      "name": "Izpack red LED bulb earrings",
+      "editorialScore": 76,
+      "evidenceConfidence": 72,
+      "drawbacks": [
+        "The hooks need pierced ears, and one buyer reported that only one bulb lit up."
+      ],
+      "primarySourceIds": [
+        "red-bulbs"
+      ],
+      "independentSourceIds": [],
+      "claimIds": [
+        "drop-size",
+        "bulb-check",
+        "party-fit"
+      ],
+      "evidenceMode": "desk_research"
+    },
+    {
+      "id": "asawira-four",
+      "name": "Asawira Mermaid LED scrunchies, four-pack",
+      "editorialScore": 79,
+      "evidenceConfidence": 73,
+      "drawbacks": [
+        "The listing gives conflicting estimates for battery life. Test the lights before wrapping."
+      ],
+      "primarySourceIds": [
+        "mermaid"
+      ],
+      "independentSourceIds": [],
+      "claimIds": [
+        "modes",
+        "tie-check",
+        "party-fit"
+      ],
+      "evidenceMode": "desk_research"
+    }
+  ],
+  "affiliateLinks": [],
+  "article": {
+    "slug": "light-up-christmas-earrings-or-led-scrunchies",
+    "editorialScore": 80,
+    "evidenceConfidence": 76,
+    "evidenceMode": "desk_research",
+    "status": "publication_ready"
+  },
+  "qa": {
+    "passed": true,
+    "reviewerRole": "independent-editor",
+    "reviewerId": "codex-independent-editor-light-gifts-20261215",
+    "receiptPath": "research/reviews/20261215-light-up-christmas-earrings-or-led-scrunchies-e81d61e0.qa.v1.json",
+    "blockers": [],
+    "warnings": []
+  },
+  "completedAt": "2026-12-16T02:22:05.918Z"
+}

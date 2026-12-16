@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "receiptId": "20261215-light-up-christmas-earrings-or-led-scrunchies-e81d61e0-qa",
+  "runId": "20261215-light-up-christmas-earrings-or-led-scrunchies-e81d61e0",
+  "articleSlug": "light-up-christmas-earrings-or-led-scrunchies",
+  "reviewedAt": "2026-12-16T02:22:05.918Z",
+  "reviewerRole": "independent-editor",
+  "reviewerId": "codex-independent-editor-light-gifts-20261215",
+  "workflowRunId": "local-independent-review",
+  "verdict": "passed",
+  "evidenceSha256": "f5a66a566d38a3b861f43ec65d44c926863b64d0c1bb50a3cc89697cafab1817",
+  "articleSha256": "640583a1fe4fa99ce9462b299045e89003425af6c179f82eeff1b57ca0771c6d",
+  "socialSha256": null,
+  "blockers": [],
+  "warnings": []
+}
