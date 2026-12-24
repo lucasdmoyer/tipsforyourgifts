@@ -5,25 +5,25 @@
   "hostingChannel": "live",
   "productionUrl": "https://tipsforyourgifts.web.app/",
   "status": "verified_managed_content_release",
-  "updatedAt": "2026-08-31T18:24:14.891Z",
+  "updatedAt": "2026-12-24T02:36:54.179Z",
   "latestVerifiedContentRelease": {
-    "receiptId": "firebase-6fed7c2a9898-33424522855-1",
-    "receiptPath": "releases/receipts/firebase-6fed7c2a9898-33424522855-1.json",
-    "receiptSha256": "c8d02f502cc39c6317e488d95a40d09e993dea452f0a58f4168ec064982c5fac",
-    "releaseSha": "6fed7c2a9898eeb03f0ad78020c398c5c9b4cdd7",
+    "receiptId": "firebase-13f397df9347-51492426283-1",
+    "receiptPath": "releases/receipts/firebase-13f397df9347-51492426283-1.json",
+    "receiptSha256": "61f2d236ac2252d05566b8086f0d60a79f7f0d8ce3ee0d43d98248bdf7c97227",
+    "releaseSha": "13f397df9347dbe41aaf2a6a445b2c374022e0fc",
     "releaseMode": "founder_reviewed",
     "sourceWorkflow": "firebase-production",
-    "workflowRunUrl": "https://github.com/lucasdmoyer/tipsforyourgifts/actions/runs/33424522855",
-    "createdAt": "2026-08-31T18:24:14.891Z",
-    "productionVerifiedAt": "2026-08-31T18:24:14.891Z",
+    "workflowRunUrl": "https://github.com/lucasdmoyer/tipsforyourgifts/actions/runs/51492426283",
+    "createdAt": "2026-12-24T02:36:54.179Z",
+    "productionVerifiedAt": "2026-12-24T02:36:54.179Z",
     "publicationManifest": {
-      "manifestId": "publication-set-0e33c0313ad4afec",
-      "sha256": "cf7a4bb1c1d9ffab1fc389958fa3800da11ad1507d8279d694f9f578771fd9f9",
-      "contentSetSha256": "0e33c0313ad4afeca7b72b10d0895f51f9f62895b51cabb36924efeced9a0ba5",
-      "articles": 10,
-      "independentReviews": 10,
-      "affiliateLinks": 0
+      "manifestId": "publication-set-5ca7a0b4a38a0811",
+      "sha256": "cc9b9b9b6f37d1e0b450d0b0a9149c72e7950ee31f0aaae59b91f94d0e5540b6",
+      "contentSetSha256": "5ca7a0b4a38a0811a22cf4b8f064ae1980a282b94b6872ae85fa820ca35df974",
+      "articles": 14,
+      "independentReviews": 14,
+      "affiliateLinks": 1
     },
-    "rollbackChannel": "rollback-6fed7c2a9898-33424522855-1"
+    "rollbackChannel": "rollback-13f397df9347-51492426283-1"
   }
 }
