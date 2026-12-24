@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "receiptId": "20261215-telescoping-magnetic-flashlight-gift-c624da9f-qa",
+  "runId": "20261215-telescoping-magnetic-flashlight-gift-c624da9f",
+  "articleSlug": "telescoping-magnetic-flashlight-gift",
+  "reviewedAt": "2026-12-16T02:22:05.953Z",
+  "reviewerRole": "independent-editor",
+  "reviewerId": "codex-independent-editor-light-gifts-20261215",
+  "workflowRunId": "local-independent-review",
+  "verdict": "passed",
+  "evidenceSha256": "9374760f4491c90f157f4484b1b8f8456d74c8323cf0950a6f904699b81289ba",
+  "articleSha256": "2c235cb576d197c8e03a5cda03ff4b310fb5dbbc270a704f02f8946198e84c1d",
+  "socialSha256": null,
+  "blockers": [],
+  "warnings": []
+}

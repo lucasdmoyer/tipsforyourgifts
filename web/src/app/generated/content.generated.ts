@@ -596,6 +596,100 @@ export const ARTICLES: readonly Article[] = [
     "contentHtml": "<h2>What this gift actually is</h2>\n<p>If you know someone who likes learning Spanish, this gift starts with a story they can already begin to understand.</p>\n<p>A <strong>graded reader</strong> is a book written with simpler vocabulary and shorter sentences for someone learning a language. It lets the learner read a real scene without stopping to translate every word.</p>\n<p>The second part of this gift is a <strong>speaking prompt</strong>. Rory&#39;s Story Cubes use picture dice for private practice. Dixit uses picture cards in a group game. Neither one teaches Spanish. Each simply gives the learner a small, playful reason to use words they just read.</p>\n<p>The idea in one sentence: <strong>the book gives them words they recognize; the game gives them a reason to say those words out loud.</strong></p>\n<p>One gift can be enough. Match one reader to the person&#39;s real level first, and add a speaking prompt only if making up a sentence sounds fun to them.</p>\n<h2>How it fits into their real life</h2>\n<p>Someone can understand a short Spanish scene and still freeze when it is time to make their own sentence. Reading and speaking are related, but they are not the same skill; the <a href=\"https://www.coe.int/en/web/portfolio/the-common-european-framework-of-reference-for-languages-learning-teaching-assessment-cefr-\">CEFR</a> treats them as different language activities.</p>\n<p>This pair can make that jump feel smaller. They read one manageable scene, keep a few useful words in front of them, and use those words in one new sentence. It is not a course or a promise of fluency. It is a five-minute invitation to practice.</p>\n<p>Research on language learners supports choosing reading material that suits the learner&#39;s level and interests, but it does not prove that this particular gift routine will improve fluency (<a href=\"https://link.springer.com/article/10.1007/s10648-025-10068-6\">Educational Psychology Review</a>).</p>\n<p>This gift fits someone who:</p>\n<ul>\n<li>can already read simple Spanish rather than starting from zero;</li>\n<li>specifically wants Spanish used in Spain;</li>\n<li>has said they want more speaking practice; and</li>\n<li>would enjoy either a private prompt or a very supportive game night.</li>\n</ul>\n<p>If they have not asked for speaking practice, give the book alone. A birthday gift should not feel like a surprise lesson.</p>\n<h2>What they may already have</h2>\n<p>They may already use a language app, class, dictionary, ordinary book, teacher, or study routine. This gift should not replace any part of that setup that already works.</p>\n<p>Instead, check what they are reading now. The books here are around <strong>A2 to B1</strong>, which means they suit someone who can understand simple everyday writing but is not yet comfortable with a regular adult novel. The level printed on a book is only a guide, not a placement test. Show the title to their teacher if you are unsure.</p>\n<p>They may already practice speaking in a class or with a conversation partner. If that feels comfortable and useful, a prompt game is unnecessary. The book alone can still be the thoughtful gift.</p>\n<h2>What the specialty gift adds</h2>\n<p>The specialty book adds a story written for a learner&#39;s current range instead of asking them to struggle through a regular adult novel. The optional picture prompt adds one small reason to make a new sentence. Neither one replaces a working app, class, dictionary, teacher, or conversation routine.</p>\n<p>These choices lean toward <strong>European Spanish</strong>, including settings in Spain and possible use of <em>vosotros</em>. That can suit someone studying Spanish from Spain, but it may not match a learner focused on Mexican, Caribbean, or another Latin American variety.</p>\n<h3>Choose one reader</h3>\n<ul>\n<li><strong>Choose <a href=\"https://www.barnesandnoble.com/w/101-conversations-in-simple-spanish-olly-richards/1143901111\">101 Conversations in Simple Spanish</a></strong> when they like dialogue and want very short scenes that connect into one story. It is the easiest book here to pair with a sixty-second retelling. The story may feel a little childish to some adults (<a href=\"https://www.goodreads.com/en/book/show/56675281-101-conversations-in-simple-spanish\">Goodreads</a>, <a href=\"https://beta.thestorygraph.com/book_reviews/623a7cc5-26e4-4431-9e41-d44ee47ea7a6\">The StoryGraph</a>).</li>\n<li><strong>Choose <a href=\"https://www.barnesandnoble.com/w/short-stories-in-spanish-for-beginners-olly-richards/1128247331\">Short Stories in Spanish for Beginners, Volume 1</a></strong> when they like variety. It contains eight stories, word help, and questions, but some learners say it is harder than the word “beginners” suggests (<a href=\"https://www.allbookstores.com/Short-Stories-Spanish-Beginners-Richards/9781473683259\">AllBookstores</a>, <a href=\"https://app.thestorygraph.com/book_reviews/cf359e49-bd4d-436f-84c4-fe86749a6ed1\">The StoryGraph</a>).</li>\n<li><strong>Choose <a href=\"https://1001reasonstolearnspanish.com/book/la-profe-de-espanol-2/\">La profe de español</a></strong> when you want the clearest adult A2 option. It is a short mystery set in a language school, with vocabulary help and comprehension questions (<a href=\"https://www.goodreads.com/book/show/30799294\">Goodreads</a>, <a href=\"https://learnnatively.com/book/7352f024f0/\">Natively</a>).</li>\n</ul>\n<p>Choose one book, not all three. The thoughtful part is matching the learner, not building a larger homework pile.</p>\n<h3>Add Story Cubes only for playful private practice</h3>\n<p><a href=\"https://store.asmodee.com/products/rorys-story-cubes-eco-blister\">Rory&#39;s Story Cubes</a> are nine dice with pictures instead of numbers. A learner can roll a picture, such as a key or bridge, and work the idea into one Spanish sentence. The set needs no app, account, battery, or subscription (<a href=\"https://familygameshelf.com/2022/05/17/rorys-story-cubes-review/\">Family Game Shelf</a>, <a href=\"https://zatu.com/blogs/reviews/rorys-story-cubes\">Zatu Games</a>).</p>\n<p>The cubes fit someone who enjoys making things up alone or with one trusted person. They do not fit someone who dislikes improvising or might find picture dice childish. For the private pair, the learner can read one conversation, choose three words, roll one die, and retell the scene with one detail changed.</p>\n<h3>Add Dixit only for a welcoming game group</h3>\n<p><a href=\"https://store.asmodee.com/products/dixit-2021-refresh\">Dixit</a> is a group game built around imaginative picture cards. One player gives a clue, and the others try to identify the matching picture. The base game needs three to eight willing players (<a href=\"https://www.bit-tech.net/reviews/gaming/retro/dixit-review/1/\">bit-tech</a>, <a href=\"https://www.meeplelikeus.co.uk/dixit/\">Meeple Like Us</a>).</p>\n<p>Choose it only when the learner already enjoys group games and the group will treat one Spanish clue as play, not a test. They can read a scene from <em>La profe de español</em> before game night, then borrow one character, action, or feeling for a short clue. Nobody needs to stop the game to correct them.</p>\n<h2>Why this feels thoughtful</h2>\n<p>This is not “I heard you are learning Spanish, so I bought a textbook.” It notices a more human moment: <strong>they can understand more than they feel ready to say.</strong></p>\n<p>The book respects the work they have already done. The optional game can make speaking feel smaller and more playful. It is the sort of extra practice tool someone may skip because the class, app, or dictionary feels sufficient—but given by a person who understands how they like to learn, it can feel personal.</p>\n<p>The restraint matters too. If speaking practice would feel awkward, the correctly matched book is enough.</p>\n<h2>Before you order</h2>\n<ul>\n<li>Ask whether they want Spanish from Spain.</li>\n<li>Confirm they are already comfortable reading simple Spanish.</li>\n<li>Choose print or ebook based on how they normally read. Audio is separate and is not required for these pairs.</li>\n<li>Decide whether they prefer private practice or a group game; those are very different gifts.</li>\n<li>Check that they do not already own the exact book or game.</li>\n<li>Recheck the edition, format, availability, and return policy at the linked seller.</li>\n</ul>\n<p>We did not physically test these products, and the pairings do not promise a learning result. Every product link is ordinary and unpaid; no affiliate program is enabled for this article.</p>\n"
   },
   {
+    "slug": "light-up-christmas-earrings-or-led-scrunchies",
+    "title": "Light-Up Christmas Earrings or LED Scrunchies?",
+    "description": "How to choose between red bulb earrings and a glowing scrunchie, from the size of the drop to the one check worth doing before you wrap them.",
+    "publishDate": "2026-12-15T00:00:00.000Z",
+    "updatedDate": "2026-12-15T00:00:00.000Z",
+    "status": "publication_ready",
+    "audience": "Adults shopping for a friend who enjoys dressing up for holiday parties",
+    "occasion": "Christmas parties and stocking stuffers",
+    "priceBand": "Stocking stuffer",
+    "tags": [
+      "Christmas gifts",
+      "stocking stuffers",
+      "party accessories"
+    ],
+    "researchRun": "20261215-light-up-christmas-earrings-or-led-scrunchies-e81d61e0",
+    "evidenceScore": 76,
+    "evidenceMode": "desk_research",
+    "featured": false,
+    "affiliateDisclosure": false,
+    "readerFormat": "recipient-specialty-v1",
+    "readerIntro": {
+      "lead": "If you know someone who volunteers to wear the ridiculous Christmas sweater, give them the finishing touch before the party starts.",
+      "giftIdea": "Choose the glowing accessory that fits the way they usually wear their hair or jewelry.",
+      "bodyPlacement": "before-products"
+    },
+    "specialtyLens": {
+      "generalPurpose": "They may already have an everyday hair elastic or a favorite pair of earrings.",
+      "specialty": "A little light puts a festive twist on the outfit they already planned to wear.",
+      "signal": "Look for big seasonal earrings in last year’s pictures or a spare hair tie on their wrist."
+    },
+    "products": [
+      {
+        "id": "izpack-red",
+        "name": "Izpack red LED bulb earrings",
+        "merchant": "Amazon",
+        "url": "https://www.amazon.com/dp/B09LV9Y4P2",
+        "affiliate": false,
+        "priceBand": "Stocking stuffer",
+        "whyItFits": "What it is: a pair of dangling holiday lights for the person who plans their Christmas outfit around their earrings.",
+        "drawback": "The hooks need pierced ears, and one buyer reported that only one bulb lit up.",
+        "editorialScore": 76,
+        "evidenceConfidence": 72,
+        "claimIds": [
+          "drop-size",
+          "bulb-check",
+          "party-fit"
+        ]
+      },
+      {
+        "id": "asawira-four",
+        "name": "Asawira Mermaid LED scrunchies, four-pack",
+        "merchant": "Amazon",
+        "url": "https://www.amazon.com/dp/B0DLB2PJPG",
+        "affiliate": false,
+        "priceBand": "Stocking stuffer",
+        "whyItFits": "What it is: a set of four shimmering hair ties that can glow steadily for a group photo or flash on the dance floor.",
+        "drawback": "The listing gives conflicting estimates for battery life. Test the lights before wrapping.",
+        "editorialScore": 79,
+        "evidenceConfidence": 73,
+        "claimIds": [
+          "modes",
+          "tie-check",
+          "party-fit"
+        ]
+      }
+    ],
+    "pairs": [],
+    "visual": {
+      "styleVersion": "gift-thread-editorial-cartoon-v1.0",
+      "generator": "openai-built-in-imagegen",
+      "rightsPosture": "founder-approved-original-ai-generated",
+      "hero": {
+        "id": "holiday-glow-accessories",
+        "src": "/blog-images/light-up-christmas-earrings-or-led-scrunchies/hero.webp",
+        "alt": "A pair of red Christmas bulb earrings and a glowing mint scrunchie sit beside a fir sprig and a curled gold ribbon.",
+        "caption": "Choose the accessory they would reach for while getting ready for the party."
+      },
+      "scenes": [
+        {
+          "id": "holiday-glow-accessories",
+          "src": "/blog-images/light-up-christmas-earrings-or-led-scrunchies/hero.webp",
+          "alt": "A pair of red Christmas bulb earrings and a glowing mint scrunchie sit beside a fir sprig and a curled gold ribbon.",
+          "caption": "Choose the accessory they would reach for while getting ready for the party."
+        }
+      ],
+      "productSceneIds": {
+        "izpack-red": "holiday-glow-accessories",
+        "asawira-four": "holiday-glow-accessories"
+      },
+      "pairSceneIds": {}
+    },
+    "contentHtml": "<p>There’s always someone in the family who says, “Let’s do one normal picture first.” The person standing next to them in a pair of glowing Christmas lights is who I’d shop for here.</p>\n<h2>What this gift actually is</h2>\n<p><strong>Pick the red bulbs for someone who wears big earrings. Pick the scrunchies for someone who pulls their hair up halfway through the party.</strong> Either can make a plain sweater feel festive. These are researched picks for adults. We haven’t worn them or timed the lights.</p>\n<p>The <a href=\"https://www.amazon.com/dp/B09LV9Y4P2\">Izpack red bulb earrings</a> hang from hooks and measure about 2¾ inches from top to bottom. Hold a strip of paper that long next to a favorite pair. That’s how much of a statement you’re giving them.</p>\n<p>The <a href=\"https://www.amazon.com/dp/B0DLB2PJPG\">Asawira four-pack</a> has little LEDs tucked into shimmery fabric. A button switches between fast flashing, slow flashing and steady light. I’d start with steady for the family picture.</p>\n<h2>How it fits into their real life</h2>\n<p>Think about the last holiday photo you saw. Did they wear a pair of giant snowflakes all the way through dessert? Give them the bulbs. If their biggest earrings usually end up in a napkin beside the coffee cup, I’d go with the hair tie.</p>\n<p>There’s a trick to giving the scrunchies. Open the pack before everyone gets ready, put one on yourself and offer the others around. The gift is a lot more fun when the person opening it gets to see you wearing one, too.</p>\n<h2>What they may already have</h2>\n<p>Someone who wears tiny studs every day might have pierced ears and still hate a swinging earring. If they usually wear clip-ons, look for that fastening explicitly. <a href=\"https://www.partyglowz.com/products/led-light-up-bulb-clip-on-earrings-1-set\">Party Glowz lists a clip-on version</a>. Check the color description carefully. The title says red, but the description lists one red and one green.</p>\n<p>For a ponytail, keep the elastic they already like underneath. The scrunchie can go around it as decoration. If they rarely tie their hair back, skip the multipack.</p>\n<h2>What the specialty gift adds</h2>\n<p>Where do you want the light to show up? The bulbs frame a face in a straight-on photo. The scrunchie gets its moment when the wearer turns around. For little points of light trailing down loose hair, look at <a href=\"https://www.amazon.com/dp/B010S2Y1OK\">fiber-optic clip-in strands</a> instead. A glowing fabric ring won’t give you that effect.</p>\n<h2>Why this feels thoughtful</h2>\n<p>Give it to them <strong>before</strong> the party. If they open the earrings on Christmas morning and the sweater party was last Saturday, you’ve missed the best part. One gift is enough. Tuck it into a card with a print of last year’s least normal family picture.</p>\n<h2>Before you order</h2>\n<p>One Izpack buyer reported that just one earring lit up. The Asawira listing gives different runtimes in the title and description, so I wouldn’t count on an entire evening of light. I’d check every piece when it arrives, leave it on through a short photo session and switch it off again before wrapping. Keep the return packaging. If you can’t try the lights first, the four-pack gives you a backup.</p>\n<p>Check the battery compartment, too. If the accessory uses button batteries, keep it and any loose cells away from children. Skip anything with a damaged or insecure compartment. <a href=\"https://www.poison.org/poison-prevention-tips-by-season/christmas-and-winter-holidays\">Poison Control’s holiday guidance</a> explains why that small detail matters.</p>\n"
+  },
+  {
     "slug": "miniature-painting-wet-palette-recipe-pairs",
     "title": "Gifts for a Miniature Painter: A Wet Palette and Paint Journal",
     "description": "A wet palette helps acrylic paint stay workable while someone paints. A small journal helps them remember how they mixed a recurring color for next time.",
@@ -2247,6 +2341,101 @@ export const ARTICLES: readonly Article[] = [
     "contentHtml": "<h2>What this gift actually is</h2>\n<p>This is a book paired with a different way to use its central idea. The second gift might be a computer game, board game, writing prompt, photography journal, or kitchen tool. The book gives the recipient something to think about; the companion gives them something to do with that thought.</p>\n<p>If you know someone who likes books, games, and talking about ideas, start with the subject they already return to: history, birds, Mars, systems, language, parks, writing, photography, fungi, or cooking. You do not need to understand the subject yourself. You only need to recognize their curiosity.</p>\n<h2>How it fits into their real life</h2>\n<p>The right pair follows the way the recipient already spends time. A PC player can read and play alone. A person with a regular group can bring an idea to the table. A writer or photographer can try one prompt. A cook can use one measurement during dinner.</p>\n<p>Picture the first ordinary moment when the two gifts meet: one chapter followed by one turn, walk, exercise, or temperature check. If that moment does not fit their schedule, space, devices, group, safety needs, or interests, the pairing does not fit either.</p>\n<h2>What they may already have</h2>\n<p>They may already own books, games, apps, notebooks, cameras, kitchen tools, or a system they enjoy. A specialty companion does not replace a working general-purpose item. The photography journal does not replace their camera, the thermometer does not replace a kitchen they know how to use, and a themed game does not replace a game group that actually wants to play.</p>\n<p>Check the exact edition and product they own before buying. If they already have the companion, dislike its format, or would need a new device or group to use it, give only the book or choose something else.</p>\n<h2>What the specialty gift adds</h2>\n<p>The specialty move is the connection between two different jobs. One item explains; the other lets the recipient test, practice, notice, or use one idea. That connection should be easy to describe in a single sentence and useful even if the recipient opens only one item at first.</p>\n<p><strong>One gift can be enough.</strong> The anchor book does not need a companion to be worthwhile, and the companion should also make sense on its own. Buy both only when both fit the recipient&#39;s real life.</p>\n<h2>Why this feels thoughtful</h2>\n<p>A pair can say more than “you like books” or “you like games.” It can say, “I noticed the question you keep returning to, and I found another way for you to explore it.” The thought is in connecting the subject to the way this person already likes to learn.</p>\n<p>That is also why the disagreement can be more interesting than a perfect match. A history book and a civilization game, or a skeptical Mars book and an optimistic Mars game, give the recipient something to compare instead of two objects that merely share a theme.</p>\n<h2>Before you order</h2>\n<ol>\n<li>Start with an interest you have noticed more than once.</li>\n<li>Make sure the book and companion do different jobs.</li>\n<li>Picture the first thing the recipient could safely and comfortably do with both.</li>\n<li>Check the exact edition, current ownership, platform, player count, space, accessibility, live total, and return terms.</li>\n<li>Give only the anchor when the companion depends on an uncertain device, group, interest, or safety fit.</li>\n</ol>\n<p>These are researched recommendations, not products we physically tested. Prices, stock, editions, computer support, return terms, and recalls can change. Check the exact edition, current purchase options, and live total before ordering. Paid links on this page are clearly labeled. All other product links are ordinary, unpaid links.</p>\n<p>Below are ten detailed pairings. Each one includes the two products, a real-life interaction, the checks to make before ordering, and the sources behind the recommendation.</p>\n<!-- reader-details -->\n\n<h2>1. If you know someone who likes history and PC strategy games</h2>\n<p><strong>Who this is for:</strong> Someone who enjoys big questions about history and already spends time with long computer strategy games.</p>\n<p><strong>The book:</strong> <a href=\"https://bookshop.org/p/books/sapiens-tenth-anniversary-edition-a-brief-history-of-humankind-yuval-noah-harari/031a784adc6e9de4\"><em>Sapiens [Tenth Anniversary Edition]: A Brief History of Humankind</em></a> is the 2025 U.S. paperback (ISBN 9780063422001) of a wide-ranging history book about how humans built societies. This edition adds a new afterword from the author. It is best for a reader who likes questioning a strong argument rather than accepting it as the final word.</p>\n<p><strong>The game:</strong> <a href=\"https://store.2k.com/en/game/buy-civilization-6\"><em>Sid Meier’s Civilization VI</em></a> is a turn-based Windows PC game where the player builds a civilization across centuries. It turns technology, culture, trade, and expansion into choices the player can control.</p>\n<p><strong>What they can do together:</strong> Read a section about agriculture, empire, or technology, play through a related era, then talk about one choice the game makes simpler than real history.</p>\n<p><strong>How it fits real life:</strong> The recipient can read and play on their own, then share the best disagreement with you. You do not need to know the subject to ask what the game left out.</p>\n<p><strong>Why this makes a good gift:</strong> Sapiens offers a broad argument about human history. Civilization VI lets the recipient make simplified choices about technology, culture, trade, and expansion. Together, they can compare a persuasive story with a game that turns history into controllable rules.</p>\n<p><strong>Before you order:</strong> Confirm they enjoy disputed big-history arguments, want the tenth-anniversary U.S. paperback (ISBN 9780063422001), own a compatible Windows PC, use Steam, do not already own Civilization VI, and that both purchase options and the live total still fit your budget. Give only the book if the computer, Steam account, game ownership, or interest in long strategy games is uncertain. Neither item should be treated as a history course.</p>\n<p>Research: <a href=\"https://www.harpercollins.com/products/sapiens-tenth-anniversary-edition-yuval-noah-harari\">HarperCollins’ tenth-anniversary edition page</a>, <a href=\"https://kildarelibraries.ie/blog/book-review-sapiens/\">Kildare Library Service’s review of the anniversary edition</a>, <a href=\"https://www.theguardian.com/books/2014/sep/11/sapiens-brief-history-humankind-yuval-noah-harari-review\">The Guardian’s critical review of the underlying work</a>, <a href=\"https://store.steampowered.com/app/289070/Sid_Meiers_Civilization_VI/\">Steam’s Civilization VI listing</a>, and <a href=\"https://www.pcgamer.com/civilization-6-review/\">PC Gamer’s review</a>.</p>\n<h2>2. If you know someone who loves birds and computer games</h2>\n<p><strong>Who this is for:</strong> Someone who watches, feeds, photographs, or talks about birds and also enjoys strategy games on a computer.</p>\n<p><strong>The book:</strong> <a href=\"https://www.penguinrandomhouse.com/books/312321/the-genius-of-birds-by-jennifer-ackerman/\"><em>The Genius of Birds</em></a> is a nonfiction book about how birds learn, remember, solve problems, and adapt.</p>\n<p><strong>The game:</strong> <a href=\"https://store.steampowered.com/app/1054490/Wingspan/\"><em>Wingspan Digital</em></a> is the computer version of a strategy board game built around bird cards, habitats, food, and egg-laying. It offers tutorials, solo play, and multiplayer without adding a box to the shelf.</p>\n<p><strong>What they can do together:</strong> Read one bird-cognition story, notice a related card or behavior during play, check the fact through another source, then watch for the behavior outside.</p>\n<p><strong>How it fits real life:</strong> The pair can connect an evening at the computer with the birds the recipient already notices from a window, on a walk, or at a feeder.</p>\n<p><strong>Why this makes a good gift:</strong> The Genius of Birds explains how birds learn and solve problems. Wingspan Digital turns bird facts and habitats into a strategy game. Together, they give the recipient something to read, notice on screen, and look for outdoors.</p>\n<p><strong>Before you order:</strong> Confirm they already care about birds, enjoy strategy games that take time to learn, have a supported Windows or macOS computer and Steam account, do not own the game, and welcome screen time. Give only the book if computer gaming is an assumption. Wingspan Digital is a strategy game, not a field guide or a simple bird-watching app.</p>\n<p>Research: <a href=\"https://www.scientificamerican.com/article/book-review-the-genius-of-birds/\">Scientific American’s book review</a>, <a href=\"https://stonemaiergames.com/games/wingspan/digital-versions/\">Stonemaier Games’ digital-version guide</a>, and <a href=\"https://www.pcgamer.com/wingspan-review/\">PC Gamer’s Wingspan review</a>.</p>\n<h2>3. If you know someone who loves Mars and likes testing big ideas</h2>\n<p><strong>Who this is for:</strong> A space fan who enjoys both ambitious visions and the difficult questions those visions tend to skip.</p>\n<p><strong>The book:</strong> <a href=\"https://www.penguinrandomhouse.com/books/639449/a-city-on-mars-by-kelly-and-zach-weinersmith/\"><em>A City on Mars</em></a> is a skeptical nonfiction book about the biology, law, logistics, and ethics of living in space.</p>\n<p><strong>The game:</strong> <a href=\"https://strongholdgames.com/our-games/terraforming-mars-ares-expedition/\"><em>Terraforming Mars: Ares Expedition</em></a> is a standalone card-based strategy game about making Mars habitable. One to four people can play, including solo.</p>\n<p><strong>What they can do together:</strong> Read about one real settlement constraint, play a round, then ask what the game represents, leaves out, or makes easier than reality.</p>\n<p><strong>How it fits real life:</strong> It works for a recipient who likes to read alone but also wants something they can play solo or bring to a small table.</p>\n<p><strong>Why this makes a good gift:</strong> A City on Mars explains the difficult biology, law, logistics, and ethics of space settlement. Ares Expedition turns terraforming into an optimistic card-based game. The disagreement between them is the gift.</p>\n<p><strong>Before you order:</strong> Confirm they welcome skeptical space writing, enjoy learning strategy-game rules, have room to play, want solo or one-to-four-player play, do not own Ares Expedition, and that the live total fits your budget. Give only the book if time, table space, game ownership, or interest in strategy games with many connected choices is uncertain. Confirm the standalone Ares Expedition base game, not an expansion or the original Terraforming Mars.</p>\n<p>Research: <a href=\"https://www.kirkusreviews.com/book-reviews/kelly-weinersmith/a-city-on-mars/\">Kirkus’s book review</a> and <a href=\"https://arstechnica.com/gaming/2022/07/terraforming-mars-ares-expedition-makes-a-great-board-game-more-accessible/\">Ars Technica’s Ares Expedition review</a>.</p>\n<h2>4. If you know someone who thinks in systems and has a game group</h2>\n<p><strong>Who this is for:</strong> Someone who talks about bottlenecks, incentives, delays, or why fixing one problem can create another—and who has two to four people willing to play.</p>\n<p><strong>The book:</strong> <a href=\"https://www.chelseagreen.com/product/thinking-in-systems/\"><em>Thinking in Systems</em></a> introduces feedback loops, delays, bottlenecks, and other patterns that shape complicated systems.</p>\n<p><strong>The game:</strong> <a href=\"https://www.zmangames.com/game/pandemic/\"><em>Pandemic</em></a> is a cooperative board game where players share limited actions to contain outbreaks.</p>\n<p><strong>What they can do together:</strong> Play one game, then sketch one thing that builds up, one flow, one delay, and one feedback loop that affected the outcome.</p>\n<p><strong>How it fits real life:</strong> The book gives the recipient useful words for patterns they may already notice at work or at home. The game lets a group see those patterns under pressure without needing special software.</p>\n<p><strong>Why this makes a good gift:</strong> Thinking in Systems explains feedback, delays, and connected problems. Pandemic puts a simplified cooperative system under pressure. Together, they make an abstract idea visible around the table.</p>\n<p><strong>Before you order:</strong> Confirm they enjoy conceptual nonfiction, have two to four willing players, can comfortably read the English cards, welcome the outbreak theme, and do not already own Pandemic. Give only the book if the disease theme is unwelcome or the group would let one experienced player make every decision. Pandemic is not a real epidemiology model.</p>\n<p>Research: <a href=\"https://jie.yale.edu/thinking-systems-primer\">Yale Journal of Industrial Ecology’s book page</a> and <a href=\"https://www.gamesradar.com/pandemic-board-game-review/\">GamesRadar’s Pandemic review</a>.</p>\n<h2>5. If you know someone who loves language, memes, and word games</h2>\n<p><strong>Who this is for:</strong> Someone who notices punctuation in texts, explains memes, or talks about how different friend groups use different words—and who has a close game group.</p>\n<p><strong>The book:</strong> <a href=\"https://www.penguinrandomhouse.com/books/540664/because-internet-by-gretchen-mcculloch/9780735210943/\"><em>Because Internet</em></a> is a nonfiction book about how texting, memes, punctuation, and online communities changed language.</p>\n<p><strong>The game:</strong> <a href=\"https://www.czechgames.com/games/codenames\"><em>Codenames</em></a> is a team word game where a one-word clue must make sense to the exact people playing.</p>\n<p><strong>What they can do together:</strong> Read a section about context or tone, play one round, then ask why a successful clue worked for this group and might fail with someone else.</p>\n<p><strong>How it fits real life:</strong> The game can make the recipient’s everyday observation—that meaning depends on the people in the conversation—funny and visible at the table.</p>\n<p><strong>Why this makes a good gift:</strong> Because Internet explains how context shapes texting, memes, punctuation, and slang. Codenames makes one-word clues depend on the references shared by a particular group. Together, they turn a language idea into a social experiment.</p>\n<p><strong>Before you order:</strong> Confirm they want an English-centered book published in 2019, have four or more regular players with shared language and references, want the refreshed 2025 English edition, and do not own Codenames. Give only the book if the group, shared context, accessibility fit, or interest in word games is uncertain. The game does not directly teach internet linguistics.</p>\n<p>Research: <a href=\"https://time.com/5629246/because-internet-book-review/\">TIME’s book review</a> and <a href=\"https://opinionatedgamers.com/2025/08/30/codenames-refresh-2025/\">Opinionated Gamers’ review of the 2025 Codenames refresh</a>.</p>\n<h2>6. If you know someone who loves national parks and game night</h2>\n<p><strong>Who this is for:</strong> Someone with park photos, an NPS passport, favorite trails, or a list of parks they still want to visit.</p>\n<p><strong>The book:</strong> <a href=\"https://www.penguinrandomhouse.com/books/600367/leave-only-footprints-by-conor-knighton/\"><em>Leave Only Footprints</em></a> is a personal travel memoir about visiting the U.S. national parks.</p>\n<p><strong>The game:</strong> <a href=\"https://store.wnpa.org/products/trekking-the-national-parks-3rd-edition\"><em>Trekking the National Parks</em>, third edition</a>, is a light board game about traveling among U.S. national parks and collecting park cards.</p>\n<p><strong>What they can do together:</strong> Choose one park chapter, play until that park appears, then revisit a photo, save one trail, or put one possible outing on the calendar.</p>\n<p><strong>How it fits real life:</strong> The pair gives them an easy reason to tell a park story and can end with one small, real plan instead of another item left on a shelf.</p>\n<p><strong>Why this makes a good gift:</strong> Leave Only Footprints tells personal stories from a national-park journey. Trekking the National Parks uses park photos, facts, routes, and choices in a light game. Together, they can turn a familiar park into a shared memory and one future plan.</p>\n<p><strong>Before you order:</strong> Confirm they want a personal memoir rather than a planning guide, want the third edition of the game, have two to five players or a real solo plan, can safely handle small pieces, do not own it, and that the total fits your budget. Give only the memoir if there is no likely player, small pieces are unsafe, or the exact third edition is unavailable. The game is themed entertainment, not a trip planner.</p>\n<p>Research: <a href=\"https://www.kirkusreviews.com/book-reviews/conor-knighton/leave-only-footprints/\">Kirkus’s memoir review</a> and <a href=\"https://www.geeksundergrace.com/tabletop/review-trekking-the-national-parks-3rd-edition/\">Geeks Under Grace’s third-edition game review</a>.</p>\n<h2>7. If you know someone who writes and likes playful prompts</h2>\n<p><strong>Who this is for:</strong> Someone who already writes, has said they want to practice, and enjoys a little structure without being told exactly what story to make.</p>\n<p><strong>The book:</strong> <a href=\"https://www.ursulakleguin.com/steering-the-craft\"><em>Steering the Craft</em></a> is a revised writing book with ten focused chapters and exercises.</p>\n<p><strong>The tool:</strong> <a href=\"https://store.asmodee.com/products/rorys-story-cubes-box\"><em>Rory’s Story Cubes Classic</em></a> is a set of nine dice covered with pictures. The images can serve as optional prompts when the blank page feels intimidating.</p>\n<p><strong>What they can do together:</strong> Roll three picture dice, choose one exercise from the book, write for twenty minutes, and ignore any image that makes the writing worse.</p>\n<p><strong>How it fits real life:</strong> The pair makes a short writing session easy to begin, but the recipient can leave the dice in the box whenever they already have an idea.</p>\n<p><strong>Why this makes a good gift:</strong> Steering the Craft supplies serious prose exercises. Story Cubes supplies optional picture prompts when the blank page feels intimidating. The dice should loosen one exercise, not replace the book.</p>\n<p><strong>Before you order:</strong> Confirm they already write or have asked for practice, want the revised 2015 book and exact Classic dice set, can comfortably see and handle the dice, and enjoy open-ended prompts. Give only the book if they already have prompt tools, dislike improvising, or might find picture dice childish. Both items can otherwise feel like assigned homework.</p>\n<p>Research: <a href=\"https://www.kirkusreviews.com/book-reviews/ursula-k-le-guin/steering-the-craft/\">Kirkus’s book review</a> and <a href=\"https://familygameshelf.com/2022/05/17/rorys-story-cubes-review/\">Family Game Shelf’s Story Cubes review</a>.</p>\n<h2>8. If you know someone who wants to get better at photography</h2>\n<p><strong>Who this is for:</strong> A beginner who already takes and shares photos and wants a reason to practice with the camera they have.</p>\n<p><strong>The book:</strong> <a href=\"https://us.laurenceking.com/products/read-this-if-you-want-to-take-great-photographs\"><em>Read This If You Want to Take Great Photographs</em>, revised 2023 edition</a>, is an approachable guide to composition, exposure, light, lenses, and how to see a scene.</p>\n<p><strong>The tool:</strong> <a href=\"https://www.ammonitepress.com/52-assignments-street-photography/\"><em>52 Assignments: Street Photography</em></a> is a journal with 52 prompts that give a beginner a reason to go out and make a picture.</p>\n<p><strong>What they can do together:</strong> Read one technique, choose a nearby assignment, take a short photo walk, then look at one resulting image together.</p>\n<p><strong>How it fits real life:</strong> They can use a phone, mirrorless camera, or DSLR they already own. The first practice session can be one safe walk, not a large course or new collection of gear.</p>\n<p><strong>Why this makes a good gift:</strong> Read This If You Want to Take Great Photographs explains broad principles such as composition and light. 52 Assignments turns those ideas into short street-photography prompts. Together, they move the recipient from reading to making one image.</p>\n<p><strong>Before you order:</strong> Confirm the revised 2023 guide, current availability, access to any camera, safe and lawful places to photograph, mobility needs, privacy comfort, and that assignments will feel encouraging rather than judgmental. Give only the guide if public photography feels unsafe, uncomfortable, or like homework. The guide offers broad principles rather than instructions for one exact camera.</p>\n<p>Research: <a href=\"https://photofocus.com/reviews/book-review-read-this-if-you-want-to-take-great-photographs/\">Photofocus’s book review</a> and <a href=\"https://www.northlight-images.co.uk/book-review-52-assignments-street-photography/\">Northlight Images’ assignment-journal review</a>.</p>\n<h2>9. If you know someone who loves fungi, forests, and strategy games</h2>\n<p><strong>Who this is for:</strong> A nature reader who is fascinated by fungi and also enjoys learning a thoughtful strategy game with a real rules-learning curve.</p>\n<p><strong>The book:</strong> <a href=\"https://www.penguinrandomhouse.com/books/566795/entangled-life-by-merlin-sheldrake/\"><em>Entangled Life</em></a> is an accessible nonfiction book about fungi, networks, decomposition, and exchange.</p>\n<p><strong>The game:</strong> <a href=\"https://www.alderac.com/undergrove/\"><em>Undergrove</em></a> is a board game about trees and fungi exchanging carbon and nutrients. One to four people can play, including solo.</p>\n<p><strong>What they can do together:</strong> Read about one fungal exchange, play a round, then trace what the game represents and what real ecology it leaves out.</p>\n<p><strong>How it fits real life:</strong> It turns a nature interest into a quiet night at the table and gives the recipient better questions to carry into the forest later.</p>\n<p><strong>Why this makes a good gift:</strong> Entangled Life tells vivid stories about fungi and ecological exchange. Undergrove turns relationships among trees, fungi, carbon, and nutrients into a board-game puzzle. Together, they make the recipient compare a living system with a simplified model.</p>\n<p><strong>Before you order:</strong> Confirm they want narrative biology rather than a field guide, enjoy strategy games that take time to learn, have one to four players or solo interest, can use the English rules and symbols, have table space, do not own it, and that the total fits your budget. Give only the book to a non-gamer or someone seeking mushroom identification or foraging advice. Undergrove has real rulebook work and is not a scientific simulation.</p>\n<p>Research: <a href=\"https://www.theguardian.com/books/2020/aug/27/entangled-life-by-merlin-sheldrake-review-a-brilliant-door-opener-book\">The Guardian’s Entangled Life review</a> and <a href=\"https://www.meeplemountain.com/reviews/undergrove/\">Meeple Mountain’s Undergrove review</a>.</p>\n<h2>10. If you know someone who loves cooking but still guesses when food is done</h2>\n<p><strong>Who this is for:</strong> A curious home cook who wants to understand why recipes work and still checks doneness mostly by sight or timing.</p>\n<p><strong>The book:</strong> <a href=\"https://wwnorton.com/books/9780393081084\"><em>The Food Lab</em></a> is a large cooking reference that explains how heat, temperature, ingredients, and technique affect savory food.</p>\n<p><strong>The tool:</strong> <a href=\"https://www.homedepot.com/p/316469586\">TempPro TP19H</a> is a folding instant-read food thermometer with a rotating lighted display, hold function, and calibration mode.</p>\n<p><strong>What they can do together:</strong> Read the relevant temperature explanation, measure one compatible recipe at the right moment, then note what changed instead of judging by appearance alone.</p>\n<p><strong>How it fits real life:</strong> The thermometer is the kind of practical upgrade a cook may keep postponing. It can make one lesson from the book useful during the next dinner.</p>\n<p><strong>Why this makes a good gift:</strong> The Food Lab explains how heat and temperature change food. The TP19H thermometer supplies the separate measuring tool that makes those lessons useful in the kitchen. Together, they turn “why” into one repeatable check.</p>\n<p><strong>Before you order:</strong> Confirm they want the exact U.S. hardcover, have room for a large book, do not own a trusted instant-read thermometer, can safely handle and clean the sharp probe around hot food, can read the compact display, accept one AAA battery, and that the live total fits your budget. Give only the thermometer if they already own a cooking reference or would find a 958-page book excessive. Safe probe handling and cleaning are part of the gift.</p>\n<p>Research: <a href=\"https://www.chemistryworld.com/culture/the-food-lab-better-home-cooking-through-science/9443.article\">Chemistry World’s book review</a>, <a href=\"https://temppro.com/products/tp19h-instant-read-meat-thermometer\">TempPro’s product page</a>, <a href=\"https://www.consumerreports.org/appliances/meat-thermometers/thermopro-digital-meat-thermometer-tp19h/m407252/\">Consumer Reports’ product page</a>, and <a href=\"https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart\">USDA’s safe-temperature chart</a>.</p>\n"
   },
   {
+    "slug": "telescoping-magnetic-flashlight-gift",
+    "title": "A Magnetic Flashlight for the Screw That Got Away",
+    "description": "A telescoping flashlight can help find a dropped screw. Here’s when to give a flexible work light and when a separate slim magnet makes the difference.",
+    "publishDate": "2026-12-15T00:00:00.000Z",
+    "updatedDate": "2026-12-15T00:00:00.000Z",
+    "status": "publication_ready",
+    "audience": "Adults shopping for someone who fixes things around the house",
+    "occasion": "Christmas, birthdays and thank-you gifts",
+    "priceBand": "Stocking stuffer",
+    "tags": [
+      "tool gifts",
+      "DIY",
+      "stocking stuffers"
+    ],
+    "researchRun": "20261215-telescoping-magnetic-flashlight-gift-c624da9f",
+    "evidenceScore": 82,
+    "evidenceMode": "desk_research",
+    "featured": false,
+    "affiliateDisclosure": false,
+    "readerFormat": "recipient-specialty-v1",
+    "readerIntro": {
+      "lead": "If you know someone who has ever handed you a flashlight and said “a little to the left,” think about what they needed you to do next.",
+      "giftIdea": "Choose a light that can stand in for an extra hand or a set with a narrow magnet for tight gaps.",
+      "bodyPlacement": "before-products"
+    },
+    "specialtyLens": {
+      "generalPurpose": "They may already own a phone flashlight, a headlamp or a pen-sized magnet.",
+      "specialty": "A flexible light can aim into a recess while a separate slim pickup wand slips through a tighter opening.",
+      "signal": "Look for a phone propped up as a work light or a recurring hunt for dropped hardware."
+    },
+    "products": [
+      {
+        "id": "everbrite-set",
+        "name": "EverBrite two-piece magnetic pickup set",
+        "merchant": "Amazon",
+        "url": "https://www.amazon.com/dp/B08Y8PKMYY",
+        "affiliate": false,
+        "priceBand": "Stocking stuffer",
+        "whyItFits": "What it is: a flexible lighted pickup tool and a separate slim magnet for the person who loses screws down narrow gaps.",
+        "drawback": "The skinny wand has no light of its own. Check for an existing pocket magnet first.",
+        "editorialScore": 84,
+        "evidenceConfidence": 80,
+        "claimIds": [
+          "two-tools",
+          "head-width",
+          "gap-fit"
+        ]
+      },
+      {
+        "id": "rak-light",
+        "name": "RAK magnetic pickup flashlight",
+        "merchant": "Amazon",
+        "url": "https://www.amazon.com/dp/B01MR53G6C",
+        "affiliate": false,
+        "priceBand": "Stocking stuffer",
+        "whyItFits": "What it is: a bendable flashlight with a magnetic base for someone who needs both hands to line up hardware.",
+        "drawback": "The head can be too wide for a narrow slot, and the base needs a surface that attracts a magnet.",
+        "editorialScore": 81,
+        "evidenceConfidence": 82,
+        "claimIds": [
+          "rak-use",
+          "head-width",
+          "base-fit",
+          "cells"
+        ]
+      }
+    ],
+    "pairs": [],
+    "visual": {
+      "styleVersion": "gift-thread-editorial-cartoon-v1.0",
+      "generator": "openai-built-in-imagegen",
+      "rightsPosture": "founder-approved-original-ai-generated",
+      "hero": {
+        "id": "workbench-magnetic-pickup",
+        "src": "/blog-images/telescoping-magnetic-flashlight-gift/hero.webp",
+        "alt": "A ribbon tied to a telescoping flashlight curls across a workbench as the lit magnetic head lifts a screw beside a drawer.",
+        "caption": "The light helps you spot the screw. The opening determines which tool can reach it."
+      },
+      "scenes": [
+        {
+          "id": "workbench-magnetic-pickup",
+          "src": "/blog-images/telescoping-magnetic-flashlight-gift/hero.webp",
+          "alt": "A ribbon tied to a telescoping flashlight curls across a workbench as the lit magnetic head lifts a screw beside a drawer.",
+          "caption": "The light helps you spot the screw. The opening determines which tool can reach it."
+        }
+      ],
+      "productSceneIds": {
+        "everbrite-set": "workbench-magnetic-pickup",
+        "rak-light": "workbench-magnetic-pickup"
+      },
+      "pairSceneIds": {}
+    },
+    "contentHtml": "<p>You hear the screw hit the floor. Then you hear it bounce. That second sound is how you know you’re about to spend ten minutes looking under the cabinet.</p>\n<h2>What this gift actually is</h2>\n<p>A telescoping magnetic flashlight puts a light and a magnet at the end of an extendable handle. You can see a dropped steel screw, steer the tip toward it and lift it back out. The part I’d pay attention to is <strong>how wide the opening is where things disappear</strong>.</p>\n<p>For a narrow gap, I’d buy the <a href=\"https://www.amazon.com/dp/B08Y8PKMYY\">EverBrite two-piece set</a>. For someone who often asks you to hold the light while they work, I’d pick the <a href=\"https://www.amazon.com/dp/B01MR53G6C\">RAK magnetic flashlight</a>. These are researched recommendations. We haven’t tested either tool ourselves.</p>\n<h2>How it fits into their real life</h2>\n<p>Picture someone replacing a drawer pull. A screw rolls behind the drawer slide. They can see it with a phone flashlight, but their fingers won’t fit and the screw is sitting just beyond the lip of the rail.</p>\n<p>The EverBrite set lets them shine the light in from one side and slide a skinny magnet in from the other. <a href=\"https://www.everbritelight.store/products/everbrite-2-pack-magnetic-pick-up-tool-set-telescoping-360-swivel-extensible-magnet-tool-with-led-light-gift-for-dad-mom-husband-wife-birthday-father-s-day-christmas-mechanic-garage-tool\">EverBrite lists two different lengths</a>. The lighted tool reaches 22½ inches. The separate slim wand reaches 25.6 inches. Only the larger one lights up.</p>\n<h2>What they may already have</h2>\n<p>Take a look in the toolbox. A little pen-shaped magnet with a pocket clip might already handle the awkward retrievals. If they also have a headlamp they happily use, I’d pass on this gift.</p>\n<p>If they have the slim magnet and keep propping a phone against a paint can, the RAK makes more sense. Its magnetic base can hold the light on a suitable steel surface while the flexible neck aims the beam at the job. Both hands are free to line up the drawer pull.</p>\n<h2>What the specialty gift adds</h2>\n<p>Lots of listings sound alike. The RAK and the <a href=\"https://www.amazon.com/dp/B01HHRDXWK\">VIBELITE</a> both advertise a 22-inch reach, three LEDs, a flexible neck and magnets at both ends. I wouldn’t pay extra for those features alone.</p>\n<p>What gives me confidence in the RAK for lighting is <a href=\"https://www.thedrive.com/guides-and-gear/we-tested-amazons-magnetic-pickup-tool-flashlight-combo-gimmick-or-great\">Hank O’Hop’s workshop test for The Drive</a>. He found the bendable light especially useful, and the bulky head sometimes got in the way of retrieval. That’s exactly where the extra wand in the EverBrite set earns its spot.</p>\n<h2>Why this feels thoughtful</h2>\n<p>If you’ve spent an afternoon on the floor together looking for one missing screw, you already have the gift tag. “For the next one that gets away.” One gift is enough. Choose the tool that would have saved you the most time that afternoon.</p>\n<h2>Before you order</h2>\n<p><strong>Try a magnet on a matching fastener.</strong> A lot of steel screws will stick. <a href=\"https://www.pa.uky.edu/sciworks/travelzoo/Magnets.htm\">Aluminum and copper</a> won’t give a pickup magnet the same grip, and neither will <a href=\"https://terpconnect.umd.edu/~wbreslyn/magnets/is-brass-magnetic.html\">ordinary brass</a>. Check the intended mounting spot, too. A wooden cabinet won’t hold a magnetic base.</p>\n<p>The RAK uses four LR44 button cells and lists a spare set. Keep loose batteries away from children and check that the compartment is secure, as <a href=\"https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center\">the CPSC advises</a>. If they’d rather use the AAA batteries in their kitchen drawer, <a href=\"https://www.kleintools.com/catalog/flashlights-and-work-lights/telescoping-magnetic-led-light-and-pickup-tool\">Klein’s 56027</a> takes two.</p>\n"
+  },
+  {
     "slug": "useful-gifts-for-hard-to-shop-for-adults",
     "title": "Useful Gifts for Hard-to-Shop-For Adults: 5 Picks That Earn Their Space",
     "description": "Five thoughtful gifts for someone who is hard to shop for, with a simple guide to who each gift suits and what to check before you order.",
@@ -2392,10 +2581,10 @@ export const ARTICLES: readonly Article[] = [
 ];
 
 export const OPERATIONS: Operations = {
-  "generatedAt": "2026-12-16T02:20:26.285Z",
+  "generatedAt": "2026-12-16T02:22:05.953Z",
   "founderAgenda": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-12-16T02:20:26.285Z",
+    "generatedAt": "2026-12-16T02:22:05.953Z",
     "posture": "founder_decisions_required",
     "primaryDecisionId": "review-release-candidate",
     "profitabilityEvidence": "unknown_until_aggregate_measurement",
@@ -2408,12 +2597,12 @@ export const OPERATIONS: Operations = {
         "horizon": "now",
         "category": "release",
         "title": "Review the first accountable Angular release",
-        "recommendation": "Review publication-set-5ca7a0b4a38a0811 as the first founder-controlled Firebase release candidate.",
+        "recommendation": "Review publication-set-e43f376b10b62c99 as the first founder-controlled Firebase release candidate.",
         "decisionQuestion": "Does this exact content set represent the site you want readers to see first?",
         "rationale": "The research and release machinery cannot create traffic, trust, or revenue while the modern reviewed site remains only a local candidate.",
         "evidence": [
-          "14 publication-ready articles are in the candidate set.",
-          "14 independent QA receipts are hash-bound to those articles.",
+          "16 publication-ready articles are in the candidate set.",
+          "16 independent QA receipts are hash-bound to those articles.",
           "60 reviewed social drafts are prepared for later distribution.",
           "The latest Git-recorded live content set is publication-set-0e33c0313ad4afec, which differs from this candidate."
         ],
@@ -2484,9 +2673,9 @@ export const OPERATIONS: Operations = {
       }
     ]
   },
-  "researchRuns": 18,
-  "validatedRuns": 15,
-  "publicationReadyPosts": 14,
+  "researchRuns": 20,
+  "validatedRuns": 17,
+  "publicationReadyPosts": 16,
   "draftPosts": 3,
   "affiliateProgramsEnabled": 1,
   "affiliateProgramsProposed": 4,
@@ -2702,10 +2891,10 @@ export const OPERATIONS: Operations = {
     "founderApprovedPrograms": 0,
     "externallyVerifiedPrograms": 0,
     "enabledPrograms": 1,
-    "publicationReadyProductLinksCataloged": 64,
+    "publicationReadyProductLinksCataloged": 68,
     "publicationReadyPaidLinksVerified": 1,
-    "publicationReadyOrdinaryLinks": 63,
-    "productsAssignedToPartnerResearch": 64,
+    "publicationReadyOrdinaryLinks": 67,
+    "productsAssignedToPartnerResearch": 68,
     "productsWithoutPartnerResearch": 0,
     "productCoverageArtifactPath": "/affiliate-product-coverage.json",
     "productCoverageDefinition": "Program assignments are research queues only. They do not assert exact-product availability, account acceptance, tracking validity, or commission eligibility.",
@@ -2866,7 +3055,7 @@ export const OPERATIONS: Operations = {
         "founderDisposition": "proposed",
         "eligibleArticleSlugs": [],
         "productSelectionMode": "all_publication_ready_products",
-        "productResearchCandidates": 64,
+        "productResearchCandidates": 68,
         "verifiedPaidLinks": 0,
         "enrollmentStage": "founder_approval_required",
         "publicApplicationPacketReady": true,
@@ -2914,7 +3103,7 @@ export const OPERATIONS: Operations = {
         "founderDisposition": "proposed",
         "eligibleArticleSlugs": [],
         "productSelectionMode": "all_publication_ready_products",
-        "productResearchCandidates": 64,
+        "productResearchCandidates": 68,
         "verifiedPaidLinks": 0,
         "enrollmentStage": "founder_approval_required",
         "publicApplicationPacketReady": true,
@@ -2962,7 +3151,7 @@ export const OPERATIONS: Operations = {
         "founderDisposition": "proposed",
         "eligibleArticleSlugs": [],
         "productSelectionMode": "all_publication_ready_products",
-        "productResearchCandidates": 64,
+        "productResearchCandidates": 68,
         "verifiedPaidLinks": 0,
         "enrollmentStage": "founder_approval_required",
         "publicApplicationPacketReady": true,
@@ -3012,7 +3201,7 @@ export const OPERATIONS: Operations = {
         "founderDisposition": "proposed",
         "eligibleArticleSlugs": [],
         "productSelectionMode": "all_publication_ready_products",
-        "productResearchCandidates": 64,
+        "productResearchCandidates": 68,
         "verifiedPaidLinks": 0,
         "enrollmentStage": "founder_approval_required",
         "publicApplicationPacketReady": true,
@@ -5474,14 +5663,14 @@ export const OPERATIONS: Operations = {
     },
     "currentCandidate": {
       "status": "release_candidate",
-      "manifestId": "publication-set-5ca7a0b4a38a0811",
-      "contentSetSha256": "5ca7a0b4a38a0811a22cf4b8f064ae1980a282b94b6872ae85fa820ca35df974",
-      "articles": 14,
-      "independentReviews": 14,
+      "manifestId": "publication-set-e43f376b10b62c99",
+      "contentSetSha256": "e43f376b10b62c9940983b92feb585ba1747c450bec4fba6a361ff2792e14312",
+      "articles": 16,
+      "independentReviews": 16,
       "socialLaunchPacks": 9,
       "socialDrafts": 60,
       "missionBoundArticles": 0,
-      "preMissionValidatedArticles": 14,
+      "preMissionValidatedArticles": 16,
       "affiliateLinks": 1
     }
   },
@@ -5587,7 +5776,7 @@ export const OPERATIONS: Operations = {
     "qa": 3,
     "proposed": 0,
     "ready": 0,
-    "publicationReady": 14,
+    "publicationReady": 16,
     "socialDrafts": 78
   },
   "alerts": [
