@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.0.0",
+  "receiptId": "firebase-feb98c760cfb-51506159975-1",
+  "projectId": "tipsforyourgifts",
+  "hostingChannel": "live",
+  "releaseSha": "feb98c760cfb2bedc6054e1f15788ee663f766d0",
+  "releaseMode": "founder_reviewed",
+  "sourceWorkflow": "firebase-production",
+  "preview": {
+    "url": "https://tipsforyourgifts--release-feb98c760cfb-51506159975-1-6lrvhxcm.web.app",
+    "verifiedAt": "2026-12-24T04:27:08.310Z"
+  },
+  "production": {
+    "url": "https://tipsforyourgifts.web.app/",
+    "verifiedAt": "2026-12-24T04:27:08.310Z"
+  },
+  "publicationManifest": {
+    "manifestId": "publication-set-e43f376b10b62c99",
+    "path": "publication-manifest.json",
+    "sha256": "ef4a45a079d8b34d7eb5f04f75d3338bcd431900b83d4e5d4a78e65a0c6dafa2",
+    "contentSetSha256": "e43f376b10b62c9940983b92feb585ba1747c450bec4fba6a361ff2792e14312",
+    "articles": 16,
+    "independentReviews": 16,
+    "socialLaunchPacks": 9,
+    "socialDrafts": 60,
+    "missionBoundArticles": 0,
+    "affiliateLinks": 1
+  },
+  "rollbackTarget": {
+    "strategy": "firebase_channel_clone",
+    "projectId": "tipsforyourgifts",
+    "siteId": "tipsforyourgifts",
+    "sourceChannel": "live",
+    "targetChannel": "rollback-feb98c760cfb-51506159975-1",
+    "protectsReleaseSha": "feb98c760cfb2bedc6054e1f15788ee663f766d0",
+    "clonedAt": "2026-12-24T04:27:00.924Z",
+    "expiresAfter": "30d",
+    "firebaseToolsVersion": "15.26.0",
+    "rollbackCommand": "firebase hosting:clone tipsforyourgifts:rollback-feb98c760cfb-51506159975-1 tipsforyourgifts:live --project tipsforyourgifts",
+    "status": "verified_clone"
+  },
+  "gates": {
+    "exactMasterSha": true,
+    "independentQaReceipt": true,
+    "deterministicValidation": true,
+    "staticBuild": true,
+    "builtArtifactSmoke": true,
+    "publicationManifestValidated": true,
+    "firebaseExactShaPreview": true,
+    "previewSmoke": true,
+    "rollbackTargetRecorded": true,
+    "productionSmoke": true
+  },
+  "workflow": {
+    "repository": "lucasdmoyer/tipsforyourgifts",
+    "runId": "51506159975",
+    "runAttempt": 1,
+    "actor": "lucasdmoyer",
+    "eventName": "workflow_dispatch"
+  },
+  "createdAt": "2026-12-24T04:27:08.310Z",
+  "status": "verified_success"
+}
