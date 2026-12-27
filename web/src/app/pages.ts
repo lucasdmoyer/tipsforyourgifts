@@ -73,13 +73,18 @@ export class ProductCardComponent {
   selector: 'tfg-pair-card',
   template: `
     <article class="reader-pair-card" [id]="pair().id">
-      <p class="eyebrow">A thoughtful pair</p>
-      <h2>{{ pair().name }}</h2>
       @if (showArtwork()) {
         <figure class="pairing-context-visual">
           <img [src]="pairVisual().src" [alt]="pairVisual().alt" width="1536" height="1024" loading="lazy" decoding="async">
-          <figcaption>{{ display(pairVisual().caption) }} Original illustration of the gift idea—not product photography.</figcaption>
+          <figcaption>
+            <p class="eyebrow">A thoughtful pair</p>
+            <h2>{{ pair().name }}</h2>
+            <span>{{ display(pairVisual().caption) }} Original illustration of the gift idea—not product photography.</span>
+          </figcaption>
         </figure>
+      } @else {
+        <p class="eyebrow">A thoughtful pair</p>
+        <h2>{{ pair().name }}</h2>
       }
       <div class="reader-pair-products">
         @if (anchorProduct(); as product) {
@@ -103,16 +108,18 @@ export class ProductCardComponent {
           </section>
         }
       </div>
-      <section class="why-good-gift" [attr.aria-labelledby]="pair().id + '-why-good-gift'">
-        <h3 [id]="pair().id + '-why-good-gift'">Why this makes a good gift</h3>
-        <p>{{ display(pair().whyTogether) }}</p>
-        <p><strong>The moment it creates:</strong> {{ display(pair().interactionMoment) }}</p>
-      </section>
-      <section class="before-you-buy">
-        <h3>Before you buy</h3>
-        <p>{{ display(pair().preGiftCheck) }}</p>
-        <p><strong>If one gift is enough:</strong> {{ display(pair().bundleDrawback) }}</p>
-      </section>
+      <div class="pair-advice">
+        <section class="why-good-gift" [attr.aria-labelledby]="pair().id + '-why-good-gift'">
+          <h3 [id]="pair().id + '-why-good-gift'">Why this makes a good gift</h3>
+          <p>{{ display(pair().whyTogether) }}</p>
+          <p><strong>The moment it creates:</strong> {{ display(pair().interactionMoment) }}</p>
+        </section>
+        <section class="before-you-buy">
+          <h3>Before you buy</h3>
+          <p>{{ display(pair().preGiftCheck) }}</p>
+          <p><strong>If one gift is enough:</strong> {{ display(pair().bundleDrawback) }}</p>
+        </section>
+      </div>
     </article>
   `,
   changeDetection: ChangeDetectionStrategy.OnPush
@@ -356,7 +363,7 @@ export class BlogPage {
   imports: [DatePipe, RouterLink, ProductCardComponent, PairCardComponent],
   template: `
     @if (article) {
-      <article class="article-shell">
+      <article class="article-shell gift-guide">
         <p class="eyebrow">{{ article.occasion }} · {{ article.priceBand }}</p>
         <h1>{{ title(article) }}</h1>
         <p class="dek">{{ description(article) }}</p>
@@ -384,15 +391,17 @@ export class BlogPage {
             </div>
           </section>
         }
-        <figure class="article-hero-visual">
-          <img [src]="article.visual.hero.src" [alt]="article.visual.hero.alt" width="1536" height="1024" fetchpriority="high" decoding="async">
-          <figcaption>{{ display(article.visual.hero.caption) }} <span>Original illustration made for this guide.</span></figcaption>
-        </figure>
-        <aside class="panel gift-premise">
-          <p class="eyebrow">Start with the person</p>
-          <h2>{{ lead(article) }}</h2>
-          <p>{{ giftIdea(article) }}</p>
-        </aside>
+        <div class="guide-intro">
+          <figure class="article-hero-visual">
+            <img [src]="article.visual.hero.src" [alt]="article.visual.hero.alt" width="1536" height="1024" fetchpriority="high" decoding="async">
+            <figcaption>{{ display(article.visual.hero.caption) }} <span>Original illustration made for this guide.</span></figcaption>
+          </figure>
+          <aside class="gift-premise">
+            <p class="eyebrow">Start with the person</p>
+            <h2>{{ lead(article) }}</h2>
+            <p>{{ giftIdea(article) }}</p>
+          </aside>
+        </div>
         @if (article.specialtyLens; as lens) {
           <section class="specialty-lens" [attr.aria-labelledby]="article.slug + '-specialty-lens-title'">
             <p class="eyebrow">The quick version</p>
